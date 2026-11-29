@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/11/2026-11-28.md)
+[Open today's full issue →](digests/2026/11/2026-11-29.md)
 
 ## AI next move
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes)
+### [hikayat-alquds](https://github.com/Mr-Amir-Al-Rashayda/hikayat-alquds)
 
-Explore the source and documentation for this project.
+Arabic-first Jerusalem heritage guide and living-memory archive, built with React, NestJS and reviewed-content AI. Team prototype.
 
-**Stack:** C · **Stars:** 0
+**Stack:** TypeScript · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Asal-Backend-Tasks](https://github.com/Mr-Amir-Al-Rashayda/Asal-Backend-Tasks). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [AVL-Tree-and-Hash-Table](https://github.com/Mr-Amir-Al-Rashayda/AVL-Tree-and-Hash-Table). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Farewell](https://github.com/p-e-w/heretic/issues/601) — 628 points · [271 comments](https://news.ycombinator.com/item?id=50676672)
-- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) — 299 points · [131 comments](https://news.ycombinator.com/item?id=50676723)
-- [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html) — 366 points · [133 comments](https://news.ycombinator.com/item?id=50676390)
-- [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough) — 46 points · [8 comments](https://news.ycombinator.com/item?id=50678273)
-- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) — 101 points · [35 comments](https://news.ycombinator.com/item?id=50676752)
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) — 367 points · [180 comments](https://news.ycombinator.com/item?id=50686688)
+- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) — 86 points · [26 comments](https://news.ycombinator.com/item?id=50687538)
+- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) — 89 points · [25 comments](https://news.ycombinator.com/item?id=50687448)
+- [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581) — 311 points · [182 comments](https://news.ycombinator.com/item?id=50687973)
+- [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/) — 89 points · [35 comments](https://news.ycombinator.com/item?id=50678153)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Zero Repeat Regressions: The Golden Metric &amp; The Future of Agentic Trust](https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857) · 19 min read
-- [Building The Wisp Family: Local Sub-30ms Code-Autocomplete Models Trained on One Mac](https://dev.to/philipjohnbasile/building-the-wisp-family-local-sub-30ms-code-autocomplete-models-trained-on-one-mac-4718) · 8 min read
-- [C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes](https://dev.to/georgekobaidze/c-15-unpacked-closed-hierarchies-the-members-only-club-for-your-classes-58dc) · 6 min read
-- [Building More Than Projects: How We Can Grow Together as a Developer Community](https://dev.to/necoz/building-more-than-projects-how-we-can-grow-together-as-a-developer-community-3bgl) · 3 min read
-- [Give me 5 minutes per test and I'll show you if it can fail](https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749) · 5 min read
+- [Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.](https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5) · 8 min read
+- [Back to Programming: One Year, Three Continents, and a Little Rust](https://dev.to/bekbrace/back-to-programming-one-year-three-continents-and-a-little-rust-kd9) · 3 min read
+- [i rebuilt my old canvas 3D library as a WebGL 2 library for charts, diagrams and product viewers – phoria2](https://dev.to/kevinroast/i-rebuilt-my-old-canvas-3d-library-as-a-webgl-2-library-for-charts-diagrams-and-product-viewers--1abh) · 6 min read
+- [C# 15 Unpacked: Collection Expressions Finally Take Arguments](https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm) · 4 min read
+- [I killed my Python worker with kill -9. The job still finished.](https://dev.to/bzucker4/i-killed-my-python-worker-with-kill-9-the-job-still-finished-7no) · 3 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-11-28 16:10 UTC |
-| hacker_news | live | 2026-11-28 16:10 UTC |
-| dev | live | 2026-11-28 16:10 UTC |
+| github | live | 2026-11-29 16:15 UTC |
+| hacker_news | live | 2026-11-29 16:15 UTC |
+| dev | live | 2026-11-29 16:15 UTC |
 
 ## How it works
 

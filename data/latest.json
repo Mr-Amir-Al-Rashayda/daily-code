@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-11-28 16:10 UTC",
+      "fetched_at": "2026-11-29 16:15 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-11-27T23:27:44Z"
+          "pushed_at": "2026-11-28T16:10:08Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -163,73 +163,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-11-28 16:10 UTC",
+      "fetched_at": "2026-11-29 16:15 UTC",
       "data": [
         {
-          "title": "Farewell",
-          "url": "https://github.com/p-e-w/heretic/issues/601",
-          "discussion": "https://news.ycombinator.com/item?id=50676672",
-          "score": 628,
-          "comments": 271
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "discussion": "https://news.ycombinator.com/item?id=50686688",
+          "score": 367,
+          "comments": 180
         },
         {
-          "title": "Audible removes download option for purchased audiobooks",
-          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-          "discussion": "https://news.ycombinator.com/item?id=50676723",
-          "score": 299,
-          "comments": 131
+          "title": "Your family should have a shared two-factor authentication code",
+          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+          "discussion": "https://news.ycombinator.com/item?id=50687538",
+          "score": 86,
+          "comments": 26
         },
         {
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "discussion": "https://news.ycombinator.com/item?id=50676390",
-          "score": 366,
-          "comments": 133
+          "title": "Borland's DOS compilers, rebuilt from their own binaries",
+          "url": "https://github.com/abedegno/borland-reborn",
+          "discussion": "https://news.ycombinator.com/item?id=50687448",
+          "score": 89,
+          "comments": 25
         },
         {
-          "title": "Physics Breakthrough Simulator",
-          "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-          "discussion": "https://news.ycombinator.com/item?id=50678273",
-          "score": 46,
-          "comments": 8
+          "title": "Google account banned due to Gemini usage",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "discussion": "https://news.ycombinator.com/item?id=50687973",
+          "score": 311,
+          "comments": 182
         },
         {
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-          "discussion": "https://news.ycombinator.com/item?id=50676752",
-          "score": 101,
+          "title": "Disk Utility needs loving care and attention",
+          "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+          "discussion": "https://news.ycombinator.com/item?id=50678153",
+          "score": 89,
           "comments": 35
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-11-28 16:10 UTC",
+      "fetched_at": "2026-11-29 16:15 UTC",
       "data": [
         {
-          "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-          "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
-          "minutes": 19
-        },
-        {
-          "title": "Building The Wisp Family: Local Sub-30ms Code-Autocomplete Models Trained on One Mac",
-          "url": "https://dev.to/philipjohnbasile/building-the-wisp-family-local-sub-30ms-code-autocomplete-models-trained-on-one-mac-4718",
+          "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+          "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
           "minutes": 8
         },
         {
-          "title": "C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes",
-          "url": "https://dev.to/georgekobaidze/c-15-unpacked-closed-hierarchies-the-members-only-club-for-your-classes-58dc",
-          "minutes": 6
-        },
-        {
-          "title": "Building More Than Projects: How We Can Grow Together as a Developer Community",
-          "url": "https://dev.to/necoz/building-more-than-projects-how-we-can-grow-together-as-a-developer-community-3bgl",
+          "title": "Back to Programming: One Year, Three Continents, and a Little Rust",
+          "url": "https://dev.to/bekbrace/back-to-programming-one-year-three-continents-and-a-little-rust-kd9",
           "minutes": 3
         },
         {
-          "title": "Give me 5 minutes per test and I'll show you if it can fail",
-          "url": "https://dev.to/heinrichneb/my-ai-wrote-a-safety-check-it-stayed-green-without-the-feature-1749",
-          "minutes": 5
+          "title": "i rebuilt my old canvas 3D library as a WebGL 2 library for charts, diagrams and product viewers – phoria2",
+          "url": "https://dev.to/kevinroast/i-rebuilt-my-old-canvas-3d-library-as-a-webgl-2-library-for-charts-diagrams-and-product-viewers--1abh",
+          "minutes": 6
+        },
+        {
+          "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
+          "url": "https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm",
+          "minutes": 4
+        },
+        {
+          "title": "I killed my Python worker with kill -9. The job still finished.",
+          "url": "https://dev.to/bzucker4/i-killed-my-python-worker-with-kill-9-the-job-still-finished-7no",
+          "minutes": 3
         }
       ]
     }
