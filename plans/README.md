@@ -3,11 +3,18 @@
 Plans are proposals, not records of completed work. Catch-up entries show their actual review date.
 
 - [2026-11-30](2026-11-30.md)
+- [2026-11-29](2026-11-29.md) — catch-up reviewed 2026-11-30
 - [2026-11-28](2026-11-28.md)
+- [2026-11-27](2026-11-27.md) — catch-up reviewed 2026-11-30
 - [2026-11-26](2026-11-26.md)
+- [2026-11-25](2026-11-25.md) — catch-up reviewed 2026-11-30
+- [2026-11-24](2026-11-24.md) — catch-up reviewed 2026-11-30
+- [2026-11-23](2026-11-23.md) — catch-up reviewed 2026-11-30
+- [2026-11-22](2026-11-22.md) — catch-up reviewed 2026-11-30
 - [2026-11-21](2026-11-21.md)
 - [2026-11-20](2026-11-20.md)
 - [2026-11-19](2026-11-19.md)
+- [2026-11-18](2026-11-18.md) — catch-up reviewed 2026-11-30
 - [2026-11-17](2026-11-17.md)
 - [2026-11-16](2026-11-16.md)
 - [2026-11-15](2026-11-15.md) — catch-up reviewed 2026-11-16
@@ -18,5 +25,6 @@ Plans are proposals, not records of completed work. Catch-up entries show their 
 - [2026-11-10](2026-11-10.md) — catch-up reviewed 2026-11-12
 - [2026-11-09](2026-11-09.md)
 - [2026-11-08](2026-11-08.md)
+- [2026-11-07](2026-11-07.md) — catch-up reviewed 2026-11-30
 - [2026-11-06](2026-11-06.md)
 - [2026-11-05](2026-11-05.md)
