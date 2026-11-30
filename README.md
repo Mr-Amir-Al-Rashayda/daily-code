@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/11/2026-11-29.md)
+[Open today's full issue →](digests/2026/11/2026-11-30.md)
 
 ## AI next move
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [hikayat-alquds](https://github.com/Mr-Amir-Al-Rashayda/hikayat-alquds)
+### [jass-nabd-emergency-orchestration](https://github.com/Mr-Amir-Al-Rashayda/jass-nabd-emergency-orchestration)
 
-Arabic-first Jerusalem heritage guide and living-memory archive, built with React, NestJS and reviewed-content AI. Team prototype.
+MENA Ignite prototype exploring Nokia/CAMARA network APIs with deterministic eligibility checks and human-approved QoD.
 
-**Stack:** TypeScript · **Stars:** 0
+**Stack:** Not reported · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [AVL-Tree-and-Hash-Table](https://github.com/Mr-Amir-Al-Rashayda/AVL-Tree-and-Hash-Table). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Course-Prerequisite-Planner-and-Campus-Route-Finder](https://github.com/Mr-Amir-Al-Rashayda/Course-Prerequisite-Planner-and-Campus-Route-Finder). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) — 367 points · [180 comments](https://news.ycombinator.com/item?id=50686688)
-- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) — 86 points · [26 comments](https://news.ycombinator.com/item?id=50687538)
-- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) — 89 points · [25 comments](https://news.ycombinator.com/item?id=50687448)
-- [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581) — 311 points · [182 comments](https://news.ycombinator.com/item?id=50687973)
-- [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/) — 89 points · [35 comments](https://news.ycombinator.com/item?id=50678153)
+- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) — 208 points · [327 comments](https://news.ycombinator.com/item?id=50701252)
+- [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) — 81 points · [39 comments](https://news.ycombinator.com/item?id=50703563)
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) — 644 points · [351 comments](https://news.ycombinator.com/item?id=50698903)
+- [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) — 416 points · [142 comments](https://news.ycombinator.com/item?id=50699217)
+- [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) — 35 points · [14 comments](https://news.ycombinator.com/item?id=50704184)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.](https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5) · 8 min read
-- [Back to Programming: One Year, Three Continents, and a Little Rust](https://dev.to/bekbrace/back-to-programming-one-year-three-continents-and-a-little-rust-kd9) · 3 min read
-- [i rebuilt my old canvas 3D library as a WebGL 2 library for charts, diagrams and product viewers – phoria2](https://dev.to/kevinroast/i-rebuilt-my-old-canvas-3d-library-as-a-webgl-2-library-for-charts-diagrams-and-product-viewers--1abh) · 6 min read
-- [C# 15 Unpacked: Collection Expressions Finally Take Arguments](https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm) · 4 min read
-- [I killed my Python worker with kill -9. The job still finished.](https://dev.to/bzucker4/i-killed-my-python-worker-with-kill-9-the-job-still-finished-7no) · 3 min read
+- [🗓️ Monthly Dev Report: November 2026](https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml) · 2 min read
+- [The Third Cup: Still Unfinished Things](https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia) · 6 min read
+- [Everyone calls it MCP 2.0. The spec never does, and the real change is bigger.](https://dev.to/heinrichneb/everyone-calls-it-mcp-20-the-spec-never-does-and-the-real-change-is-bigger-1383) · 5 min read
+- [Your model upgrade is a dependency bump with a security surface. Stop shipping it like a config tweak.](https://dev.to/cyclopt_dimitrisk/your-model-upgrade-is-a-dependency-bump-with-a-security-surface-stop-shipping-it-like-a-config-18h9) · 3 min read
+- [wrfuzz Internals (Part 1): Guard-Page Heap &amp; Fault Recovery Without ASan](https://dev.to/mrcupcake/wrfuzz-internals-part-1-guard-page-heap-fault-recovery-without-asan-5684) · 3 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-11-29 16:15 UTC |
-| hacker_news | live | 2026-11-29 16:15 UTC |
-| dev | live | 2026-11-29 16:15 UTC |
+| github | live | 2026-11-30 20:13 UTC |
+| hacker_news | live | 2026-11-30 20:13 UTC |
+| dev | live | 2026-11-30 20:13 UTC |
 
 ## How it works
 

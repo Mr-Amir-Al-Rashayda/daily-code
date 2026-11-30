@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-11-29 16:15 UTC",
+      "fetched_at": "2026-11-30 20:13 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-11-28T16:10:08Z"
+          "pushed_at": "2026-11-30T19:46:11Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -163,72 +163,72 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-11-29 16:15 UTC",
+      "fetched_at": "2026-11-30 20:13 UTC",
       "data": [
         {
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-          "discussion": "https://news.ycombinator.com/item?id=50686688",
-          "score": 367,
-          "comments": 180
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "discussion": "https://news.ycombinator.com/item?id=50701252",
+          "score": 208,
+          "comments": 327
         },
         {
-          "title": "Your family should have a shared two-factor authentication code",
-          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-          "discussion": "https://news.ycombinator.com/item?id=50687538",
-          "score": 86,
-          "comments": 26
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+          "discussion": "https://news.ycombinator.com/item?id=50703563",
+          "score": 81,
+          "comments": 39
         },
         {
-          "title": "Borland's DOS compilers, rebuilt from their own binaries",
-          "url": "https://github.com/abedegno/borland-reborn",
-          "discussion": "https://news.ycombinator.com/item?id=50687448",
-          "score": 89,
-          "comments": 25
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "discussion": "https://news.ycombinator.com/item?id=50698903",
+          "score": 644,
+          "comments": 351
         },
         {
-          "title": "Google account banned due to Gemini usage",
-          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-          "discussion": "https://news.ycombinator.com/item?id=50687973",
-          "score": 311,
-          "comments": 182
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev/",
+          "discussion": "https://news.ycombinator.com/item?id=50699217",
+          "score": 416,
+          "comments": 142
         },
         {
-          "title": "Disk Utility needs loving care and attention",
-          "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
-          "discussion": "https://news.ycombinator.com/item?id=50678153",
-          "score": 89,
-          "comments": 35
+          "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+          "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+          "discussion": "https://news.ycombinator.com/item?id=50704184",
+          "score": 35,
+          "comments": 14
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-11-29 16:15 UTC",
+      "fetched_at": "2026-11-30 20:13 UTC",
       "data": [
         {
-          "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-          "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-          "minutes": 8
+          "title": "🗓️ Monthly Dev Report: November 2026",
+          "url": "https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml",
+          "minutes": 2
         },
         {
-          "title": "Back to Programming: One Year, Three Continents, and a Little Rust",
-          "url": "https://dev.to/bekbrace/back-to-programming-one-year-three-continents-and-a-little-rust-kd9",
-          "minutes": 3
-        },
-        {
-          "title": "i rebuilt my old canvas 3D library as a WebGL 2 library for charts, diagrams and product viewers – phoria2",
-          "url": "https://dev.to/kevinroast/i-rebuilt-my-old-canvas-3d-library-as-a-webgl-2-library-for-charts-diagrams-and-product-viewers--1abh",
+          "title": "The Third Cup: Still Unfinished Things",
+          "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
           "minutes": 6
         },
         {
-          "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
-          "url": "https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm",
-          "minutes": 4
+          "title": "Everyone calls it MCP 2.0. The spec never does, and the real change is bigger.",
+          "url": "https://dev.to/heinrichneb/everyone-calls-it-mcp-20-the-spec-never-does-and-the-real-change-is-bigger-1383",
+          "minutes": 5
         },
         {
-          "title": "I killed my Python worker with kill -9. The job still finished.",
-          "url": "https://dev.to/bzucker4/i-killed-my-python-worker-with-kill-9-the-job-still-finished-7no",
+          "title": "Your model upgrade is a dependency bump with a security surface. Stop shipping it like a config tweak.",
+          "url": "https://dev.to/cyclopt_dimitrisk/your-model-upgrade-is-a-dependency-bump-with-a-security-surface-stop-shipping-it-like-a-config-18h9",
+          "minutes": 3
+        },
+        {
+          "title": "wrfuzz Internals (Part 1): Guard-Page Heap & Fault Recovery Without ASan",
+          "url": "https://dev.to/mrcupcake/wrfuzz-internals-part-1-guard-page-heap-fault-recovery-without-asan-5684",
           "minutes": 3
         }
       ]
