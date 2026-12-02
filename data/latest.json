@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-11-30 20:13 UTC",
+      "fetched_at": "2026-12-02 04:27 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-11-30T19:46:11Z"
+          "pushed_at": "2026-12-01T21:06:14Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -67,6 +67,13 @@
           "language": "Jupyter Notebook",
           "stargazers_count": 0,
           "pushed_at": "2025-08-13T20:41:06Z"
+        },
+        {
+          "name": "ecg-qrs-detector",
+          "description": "Offline ECG QRS detection with a Pan-Tompkins-inspired DSP pipeline, separate-fit NLMS classifier, held-out MIT-BIH evaluation, plots and regression tests.",
+          "language": "Python",
+          "stargazers_count": 0,
+          "pushed_at": "2026-11-30T22:25:10Z"
         },
         {
           "name": "gsg_level_3_codes",
@@ -108,7 +115,7 @@
           "description": "Backend, systems and applied AI — Amir Al-Rashayda's projects, research and engineering journey.",
           "language": null,
           "stargazers_count": 0,
-          "pushed_at": "2026-11-12T21:28:34Z"
+          "pushed_at": "2026-11-30T21:49:09Z"
         },
         {
           "name": "NoteSpace",
@@ -123,6 +130,13 @@
           "language": null,
           "stargazers_count": 0,
           "pushed_at": "2026-03-10T14:14:12Z"
+        },
+        {
+          "name": "package-delivery-optimizer",
+          "description": "Capacity-safe package routing with simulated annealing and a genetic algorithm, seeded experiments, regression tests and an offline route explorer. ENCS3340 project.",
+          "language": "Python",
+          "stargazers_count": 0,
+          "pushed_at": "2026-11-30T22:06:18Z"
         },
         {
           "name": "Palestinian-District-Data-Management",
@@ -163,73 +177,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-11-30 20:13 UTC",
+      "fetched_at": "2026-12-02 04:27 UTC",
       "data": [
         {
-          "title": "Cryptanalytic result from Anthropic: paper title leaked",
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-          "discussion": "https://news.ycombinator.com/item?id=50701252",
-          "score": 208,
-          "comments": 327
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "discussion": "https://news.ycombinator.com/item?id=50718402",
+          "score": 1157,
+          "comments": 473
         },
         {
-          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-          "discussion": "https://news.ycombinator.com/item?id=50703563",
-          "score": 81,
-          "comments": 39
+          "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+          "discussion": "https://news.ycombinator.com/item?id=50723511",
+          "score": 112,
+          "comments": 58
         },
         {
-          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "url": "https://github.com/QuixiAI/nvdriver",
-          "discussion": "https://news.ycombinator.com/item?id=50698903",
-          "score": 644,
-          "comments": 351
+          "title": "Repository Is Maintained by the New Official Heretic Community",
+          "url": "https://github.com/Vinay-Umrethe/heretic",
+          "discussion": "https://news.ycombinator.com/item?id=50724245",
+          "score": 52,
+          "comments": 4
         },
         {
-          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-          "url": "https://weights-as-code.pages.dev/",
-          "discussion": "https://news.ycombinator.com/item?id=50699217",
-          "score": 416,
-          "comments": 142
+          "title": "OpenMono: The open-source mono font",
+          "url": "https://openmono.com/",
+          "discussion": "https://news.ycombinator.com/item?id=50724381",
+          "score": 26,
+          "comments": 7
         },
         {
-          "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-          "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-          "discussion": "https://news.ycombinator.com/item?id=50704184",
-          "score": 35,
-          "comments": 14
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/",
+          "discussion": "https://news.ycombinator.com/item?id=50698717",
+          "score": 430,
+          "comments": 536
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-11-30 20:13 UTC",
+      "fetched_at": "2026-12-02 04:27 UTC",
       "data": [
         {
-          "title": "🗓️ Monthly Dev Report: November 2026",
-          "url": "https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml",
-          "minutes": 2
+          "title": "The Third Cup: Where Do I Go From Here?",
+          "url": "https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d",
+          "minutes": 8
         },
         {
-          "title": "The Third Cup: Still Unfinished Things",
-          "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
+          "title": "A Practical Guide to Engineering with AI Agents",
+          "url": "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j",
           "minutes": 6
         },
         {
-          "title": "Everyone calls it MCP 2.0. The spec never does, and the real change is bigger.",
-          "url": "https://dev.to/heinrichneb/everyone-calls-it-mcp-20-the-spec-never-does-and-the-real-change-is-bigger-1383",
-          "minutes": 5
+          "title": "What broke when I turned the GIL off",
+          "url": "https://dev.to/piergiuseppe/what-broke-when-i-turned-the-gil-off-5ao4",
+          "minutes": 7
         },
         {
-          "title": "Your model upgrade is a dependency bump with a security surface. Stop shipping it like a config tweak.",
-          "url": "https://dev.to/cyclopt_dimitrisk/your-model-upgrade-is-a-dependency-bump-with-a-security-surface-stop-shipping-it-like-a-config-18h9",
-          "minutes": 3
+          "title": "AI Coding Tip 043 - Stop Speeding Up the Wrong Step",
+          "url": "https://dev.to/mcsee/ai-coding-tip-043-stop-speeding-up-the-wrong-step-19fp",
+          "minutes": 6
         },
         {
-          "title": "wrfuzz Internals (Part 1): Guard-Page Heap & Fault Recovery Without ASan",
-          "url": "https://dev.to/mrcupcake/wrfuzz-internals-part-1-guard-page-heap-fault-recovery-without-asan-5684",
-          "minutes": 3
+          "title": "The little-known way to code with AI agents: a factory, not a chat",
+          "url": "https://dev.to/heinrichneb/i-code-with-ai-agents-like-a-production-line-im-aiming-for-10x-27p9",
+          "minutes": 6
         }
       ]
     }

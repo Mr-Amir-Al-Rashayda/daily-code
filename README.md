@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/11/2026-11-30.md)
+[Open today's full issue →](digests/2026/12/2026-12-02.md)
 
 ## AI next move
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [jass-nabd-emergency-orchestration](https://github.com/Mr-Amir-Al-Rashayda/jass-nabd-emergency-orchestration)
+### [cloud-backup-system](https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system)
 
-MENA Ignite prototype exploring Nokia/CAMARA network APIs with deterministic eligibility checks and human-approved QoD.
+C/POSIX client-server backup project with a modular networking, synchronization and transfer architecture. Implementation in progress.
 
-**Stack:** Not reported · **Stars:** 0
+**Stack:** C · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Course-Prerequisite-Planner-and-Campus-Route-Finder](https://github.com/Mr-Amir-Al-Rashayda/Course-Prerequisite-Planner-and-Campus-Route-Finder). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-](https://github.com/Mr-Amir-Al-Rashayda/Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) — 208 points · [327 comments](https://news.ycombinator.com/item?id=50701252)
-- [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) — 81 points · [39 comments](https://news.ycombinator.com/item?id=50703563)
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) — 644 points · [351 comments](https://news.ycombinator.com/item?id=50698903)
-- [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) — 416 points · [142 comments](https://news.ycombinator.com/item?id=50699217)
-- [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da) — 35 points · [14 comments](https://news.ycombinator.com/item?id=50704184)
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) — 1157 points · [473 comments](https://news.ycombinator.com/item?id=50718402)
+- [Can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/) — 112 points · [58 comments](https://news.ycombinator.com/item?id=50723511)
+- [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic) — 52 points · [4 comments](https://news.ycombinator.com/item?id=50724245)
+- [OpenMono: The open-source mono font](https://openmono.com/) — 26 points · [7 comments](https://news.ycombinator.com/item?id=50724381)
+- [Advent of Code 2026](https://adventofcode.com/) — 430 points · [536 comments](https://news.ycombinator.com/item?id=50698717)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [🗓️ Monthly Dev Report: November 2026](https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml) · 2 min read
-- [The Third Cup: Still Unfinished Things](https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia) · 6 min read
-- [Everyone calls it MCP 2.0. The spec never does, and the real change is bigger.](https://dev.to/heinrichneb/everyone-calls-it-mcp-20-the-spec-never-does-and-the-real-change-is-bigger-1383) · 5 min read
-- [Your model upgrade is a dependency bump with a security surface. Stop shipping it like a config tweak.](https://dev.to/cyclopt_dimitrisk/your-model-upgrade-is-a-dependency-bump-with-a-security-surface-stop-shipping-it-like-a-config-18h9) · 3 min read
-- [wrfuzz Internals (Part 1): Guard-Page Heap &amp; Fault Recovery Without ASan](https://dev.to/mrcupcake/wrfuzz-internals-part-1-guard-page-heap-fault-recovery-without-asan-5684) · 3 min read
+- [The Third Cup: Where Do I Go From Here?](https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d) · 8 min read
+- [A Practical Guide to Engineering with AI Agents](https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j) · 6 min read
+- [What broke when I turned the GIL off](https://dev.to/piergiuseppe/what-broke-when-i-turned-the-gil-off-5ao4) · 7 min read
+- [AI Coding Tip 043 - Stop Speeding Up the Wrong Step](https://dev.to/mcsee/ai-coding-tip-043-stop-speeding-up-the-wrong-step-19fp) · 6 min read
+- [The little-known way to code with AI agents: a factory, not a chat](https://dev.to/heinrichneb/i-code-with-ai-agents-like-a-production-line-im-aiming-for-10x-27p9) · 6 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-11-30 20:13 UTC |
-| hacker_news | live | 2026-11-30 20:13 UTC |
-| dev | live | 2026-11-30 20:13 UTC |
+| github | live | 2026-12-02 04:27 UTC |
+| hacker_news | live | 2026-12-02 04:27 UTC |
+| dev | live | 2026-12-02 04:27 UTC |
 
 ## How it works
 
