@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-02 04:27 UTC",
+      "fetched_at": "2026-12-03 09:00 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-01T21:06:14Z"
+          "pushed_at": "2026-12-02T21:14:24Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -177,73 +177,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-02 04:27 UTC",
+      "fetched_at": "2026-12-03 09:00 UTC",
       "data": [
         {
-          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "discussion": "https://news.ycombinator.com/item?id=50718402",
-          "score": 1157,
-          "comments": 473
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "discussion": "https://news.ycombinator.com/item?id=50730738",
+          "score": 2190,
+          "comments": 1080
         },
         {
-          "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-          "discussion": "https://news.ycombinator.com/item?id=50723511",
-          "score": 112,
-          "comments": 58
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "discussion": "https://news.ycombinator.com/item?id=50736464",
+          "score": 756,
+          "comments": 162
         },
         {
-          "title": "Repository Is Maintained by the New Official Heretic Community",
-          "url": "https://github.com/Vinay-Umrethe/heretic",
-          "discussion": "https://news.ycombinator.com/item?id=50724245",
-          "score": 52,
-          "comments": 4
+          "title": "What to Make of the NSA Advisory",
+          "url": "https://words.filippo.io/nsa-advisory/",
+          "discussion": "https://news.ycombinator.com/item?id=50734452",
+          "score": 864,
+          "comments": 242
         },
         {
-          "title": "OpenMono: The open-source mono font",
-          "url": "https://openmono.com/",
-          "discussion": "https://news.ycombinator.com/item?id=50724381",
-          "score": 26,
-          "comments": 7
+          "title": "Agent harnesses need their eBPF",
+          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+          "discussion": "https://news.ycombinator.com/item?id=50740535",
+          "score": 135,
+          "comments": 29
         },
         {
-          "title": "Advent of Code 2026",
-          "url": "https://adventofcode.com/",
-          "discussion": "https://news.ycombinator.com/item?id=50698717",
-          "score": 430,
-          "comments": 536
+          "title": "The E-ink Computing Challenge",
+          "url": "https://riddle.press/the-e-ink-computing-challenge/",
+          "discussion": "https://news.ycombinator.com/item?id=50705804",
+          "score": 158,
+          "comments": 61
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-02 04:27 UTC",
+      "fetched_at": "2026-12-03 09:00 UTC",
       "data": [
         {
-          "title": "The Third Cup: Where Do I Go From Here?",
-          "url": "https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d",
-          "minutes": 8
-        },
-        {
-          "title": "A Practical Guide to Engineering with AI Agents",
-          "url": "https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j",
-          "minutes": 6
-        },
-        {
-          "title": "What broke when I turned the GIL off",
-          "url": "https://dev.to/piergiuseppe/what-broke-when-i-turned-the-gil-off-5ao4",
+          "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logic completely broke",
+          "url": "https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an",
           "minutes": 7
         },
         {
-          "title": "AI Coding Tip 043 - Stop Speeding Up the Wrong Step",
-          "url": "https://dev.to/mcsee/ai-coding-tip-043-stop-speeding-up-the-wrong-step-19fp",
+          "title": "Does FastAPI's own code still pass the type checker it adopted?",
+          "url": "https://dev.to/alexgeorgiev17/does-fastapis-own-code-still-pass-the-type-checker-it-adopted-33o7",
           "minutes": 6
         },
         {
-          "title": "The little-known way to code with AI agents: a factory, not a chat",
-          "url": "https://dev.to/heinrichneb/i-code-with-ai-agents-like-a-production-line-im-aiming-for-10x-27p9",
-          "minutes": 6
+          "title": "Building a Pantry Tracker, Part 3: Planning the Go Backend",
+          "url": "https://dev.to/hi_iam_chris/building-a-pantry-tracker-part-3-planning-the-go-backend-277e",
+          "minutes": 12
+        },
+        {
+          "title": "We're Building Cometflow IDE — But We Want Developers to Help Shape It.",
+          "url": "https://dev.to/necoz/were-building-cometflow-ide-but-we-want-developers-to-help-shape-it-4m0j",
+          "minutes": 1
+        },
+        {
+          "title": "Why I built my own networking card",
+          "url": "https://dev.to/michaeltruong/why-i-built-my-own-networking-card-3jja",
+          "minutes": 3
         }
       ]
     }

@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-02.md)
+[Open today's full issue →](digests/2026/12/2026-12-03.md)
 
 ## AI next move
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [cloud-backup-system](https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system)
+### [Course-Prerequisite-Planner-and-Campus-Route-Finder](https://github.com/Mr-Amir-Al-Rashayda/Course-Prerequisite-Planner-and-Campus-Route-Finder)
 
-C/POSIX client-server backup project with a modular networking, synchronization and transfer architecture. Implementation in progress.
+Explore the source and documentation for this project.
 
 **Stack:** C · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-](https://github.com/Mr-Amir-Al-Rashayda/Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) — 1157 points · [473 comments](https://news.ycombinator.com/item?id=50718402)
-- [Can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/) — 112 points · [58 comments](https://news.ycombinator.com/item?id=50723511)
-- [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic) — 52 points · [4 comments](https://news.ycombinator.com/item?id=50724245)
-- [OpenMono: The open-source mono font](https://openmono.com/) — 26 points · [7 comments](https://news.ycombinator.com/item?id=50724381)
-- [Advent of Code 2026](https://adventofcode.com/) — 430 points · [536 comments](https://news.ycombinator.com/item?id=50698717)
+- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) — 2190 points · [1080 comments](https://news.ycombinator.com/item?id=50730738)
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — 756 points · [162 comments](https://news.ycombinator.com/item?id=50736464)
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) — 864 points · [242 comments](https://news.ycombinator.com/item?id=50734452)
+- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) — 135 points · [29 comments](https://news.ycombinator.com/item?id=50740535)
+- [The E-ink Computing Challenge](https://riddle.press/the-e-ink-computing-challenge/) — 158 points · [61 comments](https://news.ycombinator.com/item?id=50705804)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [The Third Cup: Where Do I Go From Here?](https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d) · 8 min read
-- [A Practical Guide to Engineering with AI Agents](https://dev.to/javz/a-practical-guide-to-engineering-with-ai-agents-442j) · 6 min read
-- [What broke when I turned the GIL off](https://dev.to/piergiuseppe/what-broke-when-i-turned-the-gil-off-5ao4) · 7 min read
-- [AI Coding Tip 043 - Stop Speeding Up the Wrong Step](https://dev.to/mcsee/ai-coding-tip-043-stop-speeding-up-the-wrong-step-19fp) · 6 min read
-- [The little-known way to code with AI agents: a factory, not a chat](https://dev.to/heinrichneb/i-code-with-ai-agents-like-a-production-line-im-aiming-for-10x-27p9) · 6 min read
+- [Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logic completely broke](https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an) · 7 min read
+- [Does FastAPI's own code still pass the type checker it adopted?](https://dev.to/alexgeorgiev17/does-fastapis-own-code-still-pass-the-type-checker-it-adopted-33o7) · 6 min read
+- [Building a Pantry Tracker, Part 3: Planning the Go Backend](https://dev.to/hi_iam_chris/building-a-pantry-tracker-part-3-planning-the-go-backend-277e) · 12 min read
+- [We're Building Cometflow IDE — But We Want Developers to Help Shape It.](https://dev.to/necoz/were-building-cometflow-ide-but-we-want-developers-to-help-shape-it-4m0j) · 1 min read
+- [Why I built my own networking card](https://dev.to/michaeltruong/why-i-built-my-own-networking-card-3jja) · 3 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-02 04:27 UTC |
-| hacker_news | live | 2026-12-02 04:27 UTC |
-| dev | live | 2026-12-02 04:27 UTC |
+| github | live | 2026-12-03 09:00 UTC |
+| hacker_news | live | 2026-12-03 09:00 UTC |
+| dev | live | 2026-12-03 09:00 UTC |
 
 ## How it works
 
