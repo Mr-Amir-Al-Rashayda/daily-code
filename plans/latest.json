@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "generated_by": "Codex local",
   "status": "proposed",
   "project": "cloud-backup-system",
   "title": "Make the backup transport send bytes, with a real socket test",
   "value": "Turn one foundational networking stub into a working, verifiable transport primitive. A reliable send-all function is reusable by both file transfers and protocol headers, and gives the backup project an honest first end-to-end byte-transfer demonstration.",
-  "why_now": "December 2 source review compared three current public projects, including the newly available ECG and delivery repositories in today's API snapshot. Backup head adf40a00b1c806972c8dbd28acc7284f3ba19749 still reports success without sending bytes, and its network test never opens a socket or invokes that function. The last seven plans are proposals, not evidence of implementation. ECG head 861ed0ecdc094d4c600f8c5afa84b80663bdb95a explicitly limits results to within-record evaluation; delivery head 7eddaf69f292814f17100530d603fa22bf3196a7 exposes single-seed SA/GA runs rather than a seed-sweep report. Both alternatives have credible scientific/reproducibility value, but a functioning send-all primitive is the narrower prerequisite with an immediate independently observable benefit at about 2-3 hours. Carry forward the unfinished task instead of implying that a new date completed it. No candidate-project tests or experiments ran in this source review. The December 2 API snapshot and original source collection timestamps are preserved. Both protected projects were excluded.",
+  "why_now": "December 3 review rechecked public main through Git and read current READMEs plus relevant source/test files for backup, ECG and delivery projects. Heads are unchanged: backup adf40a00b1c806972c8dbd28acc7284f3ba19749, ECG 861ed0ecdc094d4c600f8c5afa84b80663bdb95a and delivery 7eddaf69f292814f17100530d603fa22bf3196a7. The backup send-all function still ignores every input and returns success, while its test only checks an empty receive buffer. The last seven journal entries do not establish implementation. Preserve this bounded unfinished prerequisite rather than treating repetition as completion or forcing a new idea. Independent socket reception provides a more immediate functional gain in about 2-3 hours than a broader ECG separate-record protocol or a delivery seed-sweep report. Both alternatives remain useful, with strong source evidence but greater validation/reporting scope. No candidate-project tests or experiments ran during this review. Today's API snapshot remains intact with its recorded December 3 09:00 UTC collection time. Both protected projects were excluded.",
   "effort": "About 2-3 hours on Linux or WSL, including focused socket tests",
   "carry_forward": true,
   "steps": [
@@ -23,31 +23,31 @@
   "evidence": [
     {
       "url": "https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/src/common/network.c",
-      "observation": "Read December 2 at the current public head: network_send_all discards its socket, data and count and returns zero unconditionally. This is explicitly marked as a stub."
+      "observation": "Read December 3 at the current public head: network_send_all discards its socket, data and count and returns zero unconditionally. This is explicitly marked as a stub."
     },
     {
       "url": "https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/tests/test_network.c",
-      "observation": "Read December 2: test_network initializes recv_buf_t and asserts empty state; it does not open sockets or call network_send_all."
+      "observation": "Read December 3: test_network initializes recv_buf_t and asserts empty state; it does not open sockets or call network_send_all."
     },
     {
       "url": "https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/README.md",
-      "observation": "Read December 2: the README labels src as implementation skeletons and stubs and documents POSIX networking plus make test."
+      "observation": "Read December 3: the README labels src as implementation skeletons and stubs and documents POSIX networking plus make test."
     },
     {
       "url": "https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector/blob/861ed0ecdc094d4c600f8c5afa84b80663bdb95a/README.md",
-      "observation": "Read December 2 at the current public head: the README reports record-100 and synthetic results, explicitly disclaims unseen-patient generalization, and says the record-100 experiments overlap."
+      "observation": "Read December 3 at the current public head: the README reports record-100 and synthetic results, explicitly disclaims unseen-patient generalization, and says the record-100 experiments overlap."
     },
     {
       "url": "https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector/blob/861ed0ecdc094d4c600f8c5afa84b80663bdb95a/ecg_qrs/experiment.py",
-      "observation": "Read December 2: experiment slices one input into a training prefix and test suffix and fits a new NLMSDetector on that prefix, so the exported protocol is within-record contiguous holdout rather than a separate-record evaluation."
+      "observation": "Read December 3: experiment slices one input into a training prefix and test suffix and fits a new NLMSDetector on that prefix, so the exported protocol is within-record contiguous holdout rather than a separate-record evaluation."
     },
     {
       "url": "https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer/blob/7eddaf69f292814f17100530d603fa22bf3196a7/README.md",
-      "observation": "Read December 2; the local reference was checked against public main with git ls-remote. The README documents seeded SA/GA comparisons and distinguishes complete assignments from partial schedules without claiming optimality."
+      "observation": "Read December 3 from the verified current public commit: the README documents seeded SA/GA comparisons and distinguishes complete assignments from partial schedules without claiming optimality."
     },
     {
       "url": "https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer/blob/7eddaf69f292814f17100530d603fa22bf3196a7/delivery_optimizer/__main__.py",
-      "observation": "Read December 2 at the verified public main commit: the CLI accepts one integer --seed and calls SA and/or GA once, exporting those individual results; it does not aggregate a seed sweep."
+      "observation": "Read December 3 at the verified public main commit: the CLI accepts one integer --seed and calls SA and/or GA once, exporting those individual results; it does not aggregate a seed sweep."
     }
   ],
   "alternatives": [
