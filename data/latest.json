@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-03 09:00 UTC",
+      "fetched_at": "2026-12-04 15:56 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-02T21:14:24Z"
+          "pushed_at": "2026-12-03T21:01:44Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -177,73 +177,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-03 09:00 UTC",
+      "fetched_at": "2026-12-04 15:56 UTC",
       "data": [
         {
-          "title": "NSA advises immediate transition to post-quantum cryptography",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "discussion": "https://news.ycombinator.com/item?id=50730738",
-          "score": 2190,
-          "comments": 1080
+          "title": "Got PQC?",
+          "url": "https://www.gotpqc.com",
+          "discussion": "https://news.ycombinator.com/item?id=50759568",
+          "score": 130,
+          "comments": 79
         },
         {
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "discussion": "https://news.ycombinator.com/item?id=50736464",
-          "score": 756,
-          "comments": 162
+          "title": "How I almost found the eMudhra d=4 Private Key",
+          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+          "discussion": "https://news.ycombinator.com/item?id=50758376",
+          "score": 260,
+          "comments": 46
         },
         {
-          "title": "What to Make of the NSA Advisory",
-          "url": "https://words.filippo.io/nsa-advisory/",
-          "discussion": "https://news.ycombinator.com/item?id=50734452",
-          "score": 864,
-          "comments": 242
+          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "discussion": "https://news.ycombinator.com/item?id=50760520",
+          "score": 263,
+          "comments": 114
         },
         {
-          "title": "Agent harnesses need their eBPF",
-          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-          "discussion": "https://news.ycombinator.com/item?id=50740535",
-          "score": 135,
-          "comments": 29
+          "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+          "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+          "discussion": "https://news.ycombinator.com/item?id=50746915",
+          "score": 29,
+          "comments": 5
         },
         {
-          "title": "The E-ink Computing Challenge",
-          "url": "https://riddle.press/the-e-ink-computing-challenge/",
-          "discussion": "https://news.ycombinator.com/item?id=50705804",
-          "score": 158,
-          "comments": 61
+          "title": "An OS with no threads: The Actor Model",
+          "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+          "discussion": "https://news.ycombinator.com/item?id=50758542",
+          "score": 191,
+          "comments": 87
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-03 09:00 UTC",
+      "fetched_at": "2026-12-04 15:56 UTC",
       "data": [
         {
-          "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logic completely broke",
-          "url": "https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an",
-          "minutes": 7
+          "title": "The More I Learn About Programming, the Less I Feel I Know",
+          "url": "https://dev.to/yunkhngn/the-more-i-learn-about-programming-the-less-i-feel-i-know-2n88",
+          "minutes": 4
         },
         {
-          "title": "Does FastAPI's own code still pass the type checker it adopted?",
-          "url": "https://dev.to/alexgeorgiev17/does-fastapis-own-code-still-pass-the-type-checker-it-adopted-33o7",
-          "minutes": 6
-        },
-        {
-          "title": "Building a Pantry Tracker, Part 3: Planning the Go Backend",
-          "url": "https://dev.to/hi_iam_chris/building-a-pantry-tracker-part-3-planning-the-go-backend-277e",
-          "minutes": 12
-        },
-        {
-          "title": "We're Building Cometflow IDE — But We Want Developers to Help Shape It.",
-          "url": "https://dev.to/necoz/were-building-cometflow-ide-but-we-want-developers-to-help-shape-it-4m0j",
+          "title": "Are We Still Building Software to Solve Problems, or Just to Add More Features?",
+          "url": "https://dev.to/necoz/are-we-still-building-software-to-solve-problems-or-just-to-add-more-features-362m",
           "minutes": 1
         },
         {
-          "title": "Why I built my own networking card",
-          "url": "https://dev.to/michaeltruong/why-i-built-my-own-networking-card-3jja",
-          "minutes": 3
+          "title": "Stop Reading Every File. Trace One Request Instead.",
+          "url": "https://dev.to/jaideepparashar/stop-reading-every-file-trace-one-request-instead-227e",
+          "minutes": 8
+        },
+        {
+          "title": "Ten rounds with a sharp reader: how approval memory ages in a single-user AI coding agent",
+          "url": "https://dev.to/xknk/ten-rounds-with-a-sharp-reader-how-approval-memory-ages-in-a-single-user-ai-coding-agent-468c",
+          "minutes": 7
+        },
+        {
+          "title": "My favorite post from November",
+          "url": "https://dev.to/canro91/my-favorite-post-from-november-4bj7",
+          "minutes": 1
         }
       ]
     }

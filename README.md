@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-03.md)
+[Open today's full issue →](digests/2026/12/2026-12-04.md)
 
 ## AI next move
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Course-Prerequisite-Planner-and-Campus-Route-Finder](https://github.com/Mr-Amir-Al-Rashayda/Course-Prerequisite-Planner-and-Campus-Route-Finder)
+### [CPU-Scheduler-Simulation](https://github.com/Mr-Amir-Al-Rashayda/CPU-Scheduler-Simulation)
 
 Explore the source and documentation for this project.
 
-**Stack:** C · **Stars:** 0
+**Stack:** Python · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) — 2190 points · [1080 comments](https://news.ycombinator.com/item?id=50730738)
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — 756 points · [162 comments](https://news.ycombinator.com/item?id=50736464)
-- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) — 864 points · [242 comments](https://news.ycombinator.com/item?id=50734452)
-- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) — 135 points · [29 comments](https://news.ycombinator.com/item?id=50740535)
-- [The E-ink Computing Challenge](https://riddle.press/the-e-ink-computing-challenge/) — 158 points · [61 comments](https://news.ycombinator.com/item?id=50705804)
+- [Got PQC?](https://www.gotpqc.com) — 130 points · [79 comments](https://news.ycombinator.com/item?id=50759568)
+- [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) — 260 points · [46 comments](https://news.ycombinator.com/item?id=50758376)
+- [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) — 263 points · [114 comments](https://news.ycombinator.com/item?id=50760520)
+- [Examining a vintage RAM chip, I find a counterfeit with a different die (2017)](https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html) — 29 points · [5 comments](https://news.ycombinator.com/item?id=50746915)
+- [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) — 191 points · [87 comments](https://news.ycombinator.com/item?id=50758542)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logic completely broke](https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an) · 7 min read
-- [Does FastAPI's own code still pass the type checker it adopted?](https://dev.to/alexgeorgiev17/does-fastapis-own-code-still-pass-the-type-checker-it-adopted-33o7) · 6 min read
-- [Building a Pantry Tracker, Part 3: Planning the Go Backend](https://dev.to/hi_iam_chris/building-a-pantry-tracker-part-3-planning-the-go-backend-277e) · 12 min read
-- [We're Building Cometflow IDE — But We Want Developers to Help Shape It.](https://dev.to/necoz/were-building-cometflow-ide-but-we-want-developers-to-help-shape-it-4m0j) · 1 min read
-- [Why I built my own networking card](https://dev.to/michaeltruong/why-i-built-my-own-networking-card-3jja) · 3 min read
+- [The More I Learn About Programming, the Less I Feel I Know](https://dev.to/yunkhngn/the-more-i-learn-about-programming-the-less-i-feel-i-know-2n88) · 4 min read
+- [Are We Still Building Software to Solve Problems, or Just to Add More Features?](https://dev.to/necoz/are-we-still-building-software-to-solve-problems-or-just-to-add-more-features-362m) · 1 min read
+- [Stop Reading Every File. Trace One Request Instead.](https://dev.to/jaideepparashar/stop-reading-every-file-trace-one-request-instead-227e) · 8 min read
+- [Ten rounds with a sharp reader: how approval memory ages in a single-user AI coding agent](https://dev.to/xknk/ten-rounds-with-a-sharp-reader-how-approval-memory-ages-in-a-single-user-ai-coding-agent-468c) · 7 min read
+- [My favorite post from November](https://dev.to/canro91/my-favorite-post-from-november-4bj7) · 1 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-03 09:00 UTC |
-| hacker_news | live | 2026-12-03 09:00 UTC |
-| dev | live | 2026-12-03 09:00 UTC |
+| github | live | 2026-12-04 15:56 UTC |
+| hacker_news | live | 2026-12-04 15:56 UTC |
+| dev | live | 2026-12-04 15:56 UTC |
 
 ## How it works
 
