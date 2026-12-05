@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-04.md)
+[Open today's full issue →](digests/2026/12/2026-12-05.md)
 
 ## AI next move
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [CPU-Scheduler-Simulation](https://github.com/Mr-Amir-Al-Rashayda/CPU-Scheduler-Simulation)
+### [Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-](https://github.com/Mr-Amir-Al-Rashayda/Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-)
 
 Explore the source and documentation for this project.
 
-**Stack:** Python · **Stars:** 0
+**Stack:** Jupyter Notebook · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Got PQC?](https://www.gotpqc.com) — 130 points · [79 comments](https://news.ycombinator.com/item?id=50759568)
-- [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) — 260 points · [46 comments](https://news.ycombinator.com/item?id=50758376)
-- [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) — 263 points · [114 comments](https://news.ycombinator.com/item?id=50760520)
-- [Examining a vintage RAM chip, I find a counterfeit with a different die (2017)](https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html) — 29 points · [5 comments](https://news.ycombinator.com/item?id=50746915)
-- [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) — 191 points · [87 comments](https://news.ycombinator.com/item?id=50758542)
+- [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) — 704 points · [325 comments](https://news.ycombinator.com/item?id=50772169)
+- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) — 192 points · [80 comments](https://news.ycombinator.com/item?id=50772977)
+- [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278) — 398 points · [238 comments](https://news.ycombinator.com/item?id=50771319)
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) — 538 points · [244 comments](https://news.ycombinator.com/item?id=50770970)
+- [Cryptography changes in OpenSSH (in OpenBSD -current)](https://www.undeadly.org/cgi?action=article%3Bsid=20261205121940) — 9 points · [0 comments](https://news.ycombinator.com/item?id=50774635)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [The More I Learn About Programming, the Less I Feel I Know](https://dev.to/yunkhngn/the-more-i-learn-about-programming-the-less-i-feel-i-know-2n88) · 4 min read
-- [Are We Still Building Software to Solve Problems, or Just to Add More Features?](https://dev.to/necoz/are-we-still-building-software-to-solve-problems-or-just-to-add-more-features-362m) · 1 min read
-- [Stop Reading Every File. Trace One Request Instead.](https://dev.to/jaideepparashar/stop-reading-every-file-trace-one-request-instead-227e) · 8 min read
-- [Ten rounds with a sharp reader: how approval memory ages in a single-user AI coding agent](https://dev.to/xknk/ten-rounds-with-a-sharp-reader-how-approval-memory-ages-in-a-single-user-ai-coding-agent-468c) · 7 min read
-- [My favorite post from November](https://dev.to/canro91/my-favorite-post-from-november-4bj7) · 1 min read
+- [Before AI, we made our slop by hand: a brief museum tour](https://dev.to/copyleftdev/before-ai-we-made-our-slop-by-hand-a-brief-museum-tour-3blh) · 5 min read
+- [Regrouping a review diff by execution path](https://dev.to/puritanic/regrouping-a-review-diff-by-execution-path-2g46) · 6 min read
+- [Your side project broke. Good. Write about it.](https://dev.to/bootloop/your-side-project-broke-good-write-about-it-341n) · 2 min read
+- [Clearing per-request ThreadLocal state in a Java web app](https://dev.to/puritanic/clearing-per-request-threadlocal-state-in-a-java-web-app-hai) · 5 min read
+- [Adopting Xcode's Enhanced Security in an app with a Rust core](https://dev.to/puritanic/adopting-xcodes-enhanced-security-in-an-app-with-a-rust-core-63d) · 12 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-04 15:56 UTC |
-| hacker_news | live | 2026-12-04 15:56 UTC |
-| dev | live | 2026-12-04 15:56 UTC |
+| github | live | 2026-12-05 16:21 UTC |
+| hacker_news | live | 2026-12-05 16:21 UTC |
+| dev | live | 2026-12-05 16:21 UTC |
 
 ## How it works
 

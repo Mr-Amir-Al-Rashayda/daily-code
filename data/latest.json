@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-04 15:56 UTC",
+      "fetched_at": "2026-12-05 16:21 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-03T21:01:44Z"
+          "pushed_at": "2026-12-04T21:02:52Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -177,73 +177,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-04 15:56 UTC",
+      "fetched_at": "2026-12-05 16:21 UTC",
       "data": [
         {
-          "title": "Got PQC?",
-          "url": "https://www.gotpqc.com",
-          "discussion": "https://news.ycombinator.com/item?id=50759568",
-          "score": 130,
-          "comments": 79
+          "title": "Attention Costs $100k",
+          "url": "https://tornikeo.com/your-attention-costs-100k/",
+          "discussion": "https://news.ycombinator.com/item?id=50772169",
+          "score": 704,
+          "comments": 325
         },
         {
-          "title": "How I almost found the eMudhra d=4 Private Key",
-          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-          "discussion": "https://news.ycombinator.com/item?id=50758376",
-          "score": 260,
-          "comments": 46
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "discussion": "https://news.ycombinator.com/item?id=50772977",
+          "score": 192,
+          "comments": 80
         },
         {
-          "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-          "discussion": "https://news.ycombinator.com/item?id=50760520",
-          "score": 263,
-          "comments": 114
+          "title": "California to require businesses to provide customers with human support",
+          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+          "discussion": "https://news.ycombinator.com/item?id=50771319",
+          "score": 398,
+          "comments": 238
         },
         {
-          "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-          "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
-          "discussion": "https://news.ycombinator.com/item?id=50746915",
-          "score": 29,
-          "comments": 5
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "discussion": "https://news.ycombinator.com/item?id=50770970",
+          "score": 538,
+          "comments": 244
         },
         {
-          "title": "An OS with no threads: The Actor Model",
-          "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-          "discussion": "https://news.ycombinator.com/item?id=50758542",
-          "score": 191,
-          "comments": 87
+          "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+          "url": "https://www.undeadly.org/cgi?action=article%3Bsid=20261205121940",
+          "discussion": "https://news.ycombinator.com/item?id=50774635",
+          "score": 9,
+          "comments": 0
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-04 15:56 UTC",
+      "fetched_at": "2026-12-05 16:21 UTC",
       "data": [
         {
-          "title": "The More I Learn About Programming, the Less I Feel I Know",
-          "url": "https://dev.to/yunkhngn/the-more-i-learn-about-programming-the-less-i-feel-i-know-2n88",
-          "minutes": 4
+          "title": "Before AI, we made our slop by hand: a brief museum tour",
+          "url": "https://dev.to/copyleftdev/before-ai-we-made-our-slop-by-hand-a-brief-museum-tour-3blh",
+          "minutes": 5
         },
         {
-          "title": "Are We Still Building Software to Solve Problems, or Just to Add More Features?",
-          "url": "https://dev.to/necoz/are-we-still-building-software-to-solve-problems-or-just-to-add-more-features-362m",
-          "minutes": 1
+          "title": "Regrouping a review diff by execution path",
+          "url": "https://dev.to/puritanic/regrouping-a-review-diff-by-execution-path-2g46",
+          "minutes": 6
         },
         {
-          "title": "Stop Reading Every File. Trace One Request Instead.",
-          "url": "https://dev.to/jaideepparashar/stop-reading-every-file-trace-one-request-instead-227e",
-          "minutes": 8
+          "title": "Your side project broke. Good. Write about it.",
+          "url": "https://dev.to/bootloop/your-side-project-broke-good-write-about-it-341n",
+          "minutes": 2
         },
         {
-          "title": "Ten rounds with a sharp reader: how approval memory ages in a single-user AI coding agent",
-          "url": "https://dev.to/xknk/ten-rounds-with-a-sharp-reader-how-approval-memory-ages-in-a-single-user-ai-coding-agent-468c",
-          "minutes": 7
+          "title": "Clearing per-request ThreadLocal state in a Java web app",
+          "url": "https://dev.to/puritanic/clearing-per-request-threadlocal-state-in-a-java-web-app-hai",
+          "minutes": 5
         },
         {
-          "title": "My favorite post from November",
-          "url": "https://dev.to/canro91/my-favorite-post-from-november-4bj7",
-          "minutes": 1
+          "title": "Adopting Xcode's Enhanced Security in an app with a Rust core",
+          "url": "https://dev.to/puritanic/adopting-xcodes-enhanced-security-in-an-app-with-a-rust-core-63d",
+          "minutes": 12
         }
       ]
     }
