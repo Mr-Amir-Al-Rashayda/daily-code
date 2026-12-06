@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-05 16:21 UTC",
+      "fetched_at": "2026-12-06 16:21 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-04T21:02:52Z"
+          "pushed_at": "2026-12-06T14:01:05Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -177,73 +177,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-05 16:21 UTC",
+      "fetched_at": "2026-12-06 16:21 UTC",
       "data": [
         {
-          "title": "Attention Costs $100k",
-          "url": "https://tornikeo.com/your-attention-costs-100k/",
-          "discussion": "https://news.ycombinator.com/item?id=50772169",
-          "score": 704,
-          "comments": 325
+          "title": "Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "discussion": "https://news.ycombinator.com/item?id=50783316",
+          "score": 254,
+          "comments": 176
         },
         {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-          "discussion": "https://news.ycombinator.com/item?id=50772977",
-          "score": 192,
-          "comments": 80
-        },
-        {
-          "title": "California to require businesses to provide customers with human support",
-          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-          "discussion": "https://news.ycombinator.com/item?id=50771319",
-          "score": 398,
-          "comments": 238
-        },
-        {
-          "title": "Google Play Integrity locks out alternative operating systems",
-          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-          "discussion": "https://news.ycombinator.com/item?id=50770970",
-          "score": 538,
-          "comments": 244
-        },
-        {
-          "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
-          "url": "https://www.undeadly.org/cgi?action=article%3Bsid=20261205121940",
-          "discussion": "https://news.ycombinator.com/item?id=50774635",
-          "score": 9,
+          "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "discussion": "https://news.ycombinator.com/item?id=50784883",
+          "score": 11,
           "comments": 0
+        },
+        {
+          "title": "How Hot Are Mitochondria?",
+          "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+          "discussion": "https://news.ycombinator.com/item?id=50716565",
+          "score": 166,
+          "comments": 43
+        },
+        {
+          "title": "LLM UI Smells and How to Avoid Them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "discussion": "https://news.ycombinator.com/item?id=50783703",
+          "score": 195,
+          "comments": 94
+        },
+        {
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "discussion": "https://news.ycombinator.com/item?id=50781297",
+          "score": 320,
+          "comments": 96
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-05 16:21 UTC",
+      "fetched_at": "2026-12-06 16:21 UTC",
       "data": [
         {
-          "title": "Before AI, we made our slop by hand: a brief museum tour",
-          "url": "https://dev.to/copyleftdev/before-ai-we-made-our-slop-by-hand-a-brief-museum-tour-3blh",
-          "minutes": 5
+          "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+          "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+          "minutes": 17
         },
         {
-          "title": "Regrouping a review diff by execution path",
-          "url": "https://dev.to/puritanic/regrouping-a-review-diff-by-execution-path-2g46",
+          "title": "C# 15 Unpacked: Extension Indexers, or How to Teach Old Types New Tricks",
+          "url": "https://dev.to/georgekobaidze/c-15-unpacked-extension-indexers-or-how-to-teach-old-types-new-tricks-2epa",
           "minutes": 6
         },
         {
-          "title": "Your side project broke. Good. Write about it.",
-          "url": "https://dev.to/bootloop/your-side-project-broke-good-write-about-it-341n",
-          "minutes": 2
+          "title": "Illusionist reveal their cards! The mysterry of the 3 words CV!",
+          "url": "https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0",
+          "minutes": 4
         },
         {
-          "title": "Clearing per-request ThreadLocal state in a Java web app",
-          "url": "https://dev.to/puritanic/clearing-per-request-threadlocal-state-in-a-java-web-app-hai",
-          "minutes": 5
+          "title": "Running MSW v2 under Jest and JSDOM",
+          "url": "https://dev.to/puritanic/running-msw-v2-under-jest-and-jsdom-n1p",
+          "minutes": 3
         },
         {
-          "title": "Adopting Xcode's Enhanced Security in an app with a Rust core",
-          "url": "https://dev.to/puritanic/adopting-xcodes-enhanced-security-in-an-app-with-a-rust-core-63d",
-          "minutes": 12
+          "title": "Model-checking a credential lifecycle with TLA+",
+          "url": "https://dev.to/puritanic/model-checking-a-credential-lifecycle-with-tla-349j",
+          "minutes": 7
         }
       ]
     }
