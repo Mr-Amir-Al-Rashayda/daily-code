@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-06.md)
+[Open today's full issue →](digests/2026/12/2026-12-07.md)
 
 ## AI next move
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [ecg-qrs-detector](https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector)
+### [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes)
 
-Offline ECG QRS detection with a Pan-Tompkins-inspired DSP pipeline, separate-fit NLMS classifier, held-out MIT-BIH evaluation, plots and regression tests.
+Explore the source and documentation for this project.
 
-**Stack:** Python · **Stars:** 0
+**Stack:** C · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [P2](https://github.com/Mr-Amir-Al-Rashayda/P2). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) — 254 points · [176 comments](https://news.ycombinator.com/item?id=50783316)
-- [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en) — 11 points · [0 comments](https://news.ycombinator.com/item?id=50784883)
-- [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) — 166 points · [43 comments](https://news.ycombinator.com/item?id=50716565)
-- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — 195 points · [94 comments](https://news.ycombinator.com/item?id=50783703)
-- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) — 320 points · [96 comments](https://news.ycombinator.com/item?id=50781297)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 149 points · [25 comments](https://news.ycombinator.com/item?id=50798828)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) — 52 points · [17 comments](https://news.ycombinator.com/item?id=50799662)
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) — 245 points · [155 comments](https://news.ycombinator.com/item?id=50797510)
+- [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t) — 45 points · [18 comments](https://news.ycombinator.com/item?id=50799396)
+- [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives) — 141 points · [64 comments](https://news.ycombinator.com/item?id=50797440)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D &lt; N \* C Law, and Keeping Agent Guardrails Fresh After Compaction](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4) · 17 min read
-- [C# 15 Unpacked: Extension Indexers, or How to Teach Old Types New Tricks](https://dev.to/georgekobaidze/c-15-unpacked-extension-indexers-or-how-to-teach-old-types-new-tricks-2epa) · 6 min read
-- [Illusionist reveal their cards! The mysterry of the 3 words CV!](https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0) · 4 min read
-- [Running MSW v2 under Jest and JSDOM](https://dev.to/puritanic/running-msw-v2-under-jest-and-jsdom-n1p) · 3 min read
-- [Model-checking a credential lifecycle with TLA+](https://dev.to/puritanic/model-checking-a-credential-lifecycle-with-tla-349j) · 7 min read
+- [The latent heat of developer tools](https://blog.mlh.com/the-latent-heat-of-developer-tools-529b) · 5 min read
+- [Testing bug reports that never touched a SQLite database](https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak) · 8 min read
+- [Steer Your Coding Agents, Don't Babysit Them](https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m) · 13 min read
+- [Since TCA 1.9.3, Effect.cancel(id:) cancels when the effect is built](https://dev.to/puritanic/since-tca-193-effectcancelid-cancels-when-the-effect-is-built-23cf) · 4 min read
+- [7 Things I'd Check Before Giving an AI Agent Production Access](https://dev.to/jaideepparashar/7-things-id-check-before-giving-an-ai-agent-production-access-51hn) · 8 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-06 16:21 UTC |
-| hacker_news | live | 2026-12-06 16:21 UTC |
-| dev | live | 2026-12-06 16:21 UTC |
+| github | live | 2026-12-07 20:45 UTC |
+| hacker_news | live | 2026-12-07 20:45 UTC |
+| dev | live | 2026-12-07 20:45 UTC |
 
 ## How it works
 
