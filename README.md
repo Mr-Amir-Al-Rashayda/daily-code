@@ -7,7 +7,7 @@
 
 ## AI next move
 
-**Reviewed 2026-12-06 by local Codex · Proposed, not implemented**
+**Reviewed 2026-12-07 by local Codex · Proposed, not implemented**
 
 ### Make the backup transport send bytes, with a real socket test
 
@@ -15,7 +15,7 @@
 
 Turn one foundational networking stub into a working, verifiable transport primitive. A reliable send-all function is reusable by both file transfers and protocol headers, and gives the backup project an honest first end-to-end byte-transfer demonstration.
 
-**Why this next:** December 6 review verified public main commits with Git and freshly read READMEs plus relevant source/test evidence for three eligible projects. Heads remain backup adf40a00b1c806972c8dbd28acc7284f3ba19749, ECG 861ed0ecdc094d4c600f8c5afa84b80663bdb95a and delivery 7eddaf69f292814f17100530d603fa22bf3196a7. network\_send\_all still discards its arguments and reports success, and test\_network only checks buffer initialization. Seven recent journal entries are proposals, not implementation evidence. Carry forward the latest unfinished transport prerequisite: independently received bytes give a direct functional benefit in about 2-3 hours. Separate-record ECG evaluation remains a broader scientific validation task, while completion-aware delivery seed sweeps improve reproducibility of existing searches. Strong source evidence supports all three, but neither alternative presents a newly verified defect that outweighs this basic missing functionality. No candidate-project tests or experiments ran during source review. The latest API snapshot remains December 5, fetched at 16:21 UTC; its original collection timestamp is preserved. Both protected projects were excluded.
+**Why this next:** December 7 source review verified current public main through Git and read READMEs plus relevant implementation/test files for three eligible projects. Heads remain backup adf40a00b1c806972c8dbd28acc7284f3ba19749, ECG 861ed0ecdc094d4c600f8c5afa84b80663bdb95a and delivery 7eddaf69f292814f17100530d603fa22bf3196a7. network\_send\_all still ignores its arguments and reports success; its test still only verifies receive-buffer initialization. Seven recent planning entries do not establish implementation. Carry forward the unfinished send-all task: an independent socket receiver provides a concrete functional acceptance check for a bounded 2-3 hour change. ECG separate-record evaluation remains valuable but needs broader scientific protocol work, while delivery seed sweeps mainly strengthen reproducibility of existing searches. Neither alternative has newly inspected evidence that outweighs the transport prerequisite. No candidate-project tests or experiments ran in this source review. The December 7 API snapshot and its 20:45 UTC source timestamp are preserved. Both protected projects were excluded.
 
 *Carried forward after reviewing the previous recommendation.*
 
@@ -35,13 +35,13 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 **Evidence inspected**
 
-- [Source 1](https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/src/common/network.c): Read December 6 at the current public head: network\_send\_all discards its socket, data and count and returns zero unconditionally. This is explicitly marked as a stub.
-- [Source 2](https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/tests/test_network.c): Read December 6: test\_network initializes recv\_buf\_t and asserts empty state; it does not open sockets or call network\_send\_all.
-- [Source 3](https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/README.md): Read December 6: the README labels src as implementation skeletons and stubs and documents POSIX networking plus make test.
-- [Source 4](https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector/blob/861ed0ecdc094d4c600f8c5afa84b80663bdb95a/README.md): Read December 6 at the current public head: the README reports record-100 and synthetic results, explicitly disclaims unseen-patient generalization, and says the record-100 experiments overlap.
-- [Source 5](https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector/blob/861ed0ecdc094d4c600f8c5afa84b80663bdb95a/ecg_qrs/experiment.py): Read December 6: experiment slices one input into a training prefix and test suffix and fits a new NLMSDetector on that prefix, so the exported protocol is within-record contiguous holdout rather than a separate-record evaluation.
-- [Source 6](https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer/blob/7eddaf69f292814f17100530d603fa22bf3196a7/README.md): Read December 6 from the verified current public commit: the README documents seeded SA/GA comparisons and distinguishes complete assignments from partial schedules without claiming optimality.
-- [Source 7](https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer/blob/7eddaf69f292814f17100530d603fa22bf3196a7/delivery_optimizer/__main__.py): Read December 6 at the verified public main commit: the CLI accepts one integer --seed and calls SA and/or GA once, exporting those individual results; it does not aggregate a seed sweep.
+- [Source 1](https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/src/common/network.c): Read December 7 at the current public head: network\_send\_all discards its socket, data and count and returns zero unconditionally. This is explicitly marked as a stub.
+- [Source 2](https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/tests/test_network.c): Read December 7: test\_network initializes recv\_buf\_t and asserts empty state; it does not open sockets or call network\_send\_all.
+- [Source 3](https://github.com/Mr-Amir-Al-Rashayda/cloud-backup-system/blob/adf40a00b1c806972c8dbd28acc7284f3ba19749/README.md): Read December 7: the README labels src as implementation skeletons and stubs and documents POSIX networking plus make test.
+- [Source 4](https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector/blob/861ed0ecdc094d4c600f8c5afa84b80663bdb95a/README.md): Read December 7 at the current public head: the README reports record-100 and synthetic results, explicitly disclaims unseen-patient generalization, and says the record-100 experiments overlap.
+- [Source 5](https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector/blob/861ed0ecdc094d4c600f8c5afa84b80663bdb95a/ecg_qrs/experiment.py): Read December 7: experiment slices one input into a training prefix and test suffix and fits a new NLMSDetector on that prefix, so the exported protocol is within-record contiguous holdout rather than a separate-record evaluation.
+- [Source 6](https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer/blob/7eddaf69f292814f17100530d603fa22bf3196a7/README.md): Read December 7 from the verified current public commit: the README documents seeded SA/GA comparisons and distinguishes complete assignments from partial schedules without claiming optimality.
+- [Source 7](https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer/blob/7eddaf69f292814f17100530d603fa22bf3196a7/delivery_optimizer/__main__.py): Read December 7 at the verified public main commit: the CLI accepts one integer --seed and calls SA and/or GA once, exporting those individual results; it does not aggregate a seed sweep.
 
 **Other ideas considered**
 
