@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-07 20:45 UTC",
+      "fetched_at": "2026-12-08 19:30 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-06T16:21:54Z"
+          "pushed_at": "2026-12-07T20:58:53Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -177,73 +177,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-07 20:45 UTC",
+      "fetched_at": "2026-12-08 19:30 UTC",
       "data": [
         {
-          "title": "Thank You HN: Six Years of Mathematics",
-          "url": "https://news.ycombinator.com/item?id=50798828",
-          "discussion": "https://news.ycombinator.com/item?id=50798828",
-          "score": 149,
-          "comments": 25
+          "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+          "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+          "discussion": "https://news.ycombinator.com/item?id=50812001",
+          "score": 386,
+          "comments": 170
         },
         {
-          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-          "url": "https://cohere.com/blog/transcribe-2",
-          "discussion": "https://news.ycombinator.com/item?id=50799662",
-          "score": 52,
-          "comments": 17
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "discussion": "https://news.ycombinator.com/item?id=50810966",
+          "score": 450,
+          "comments": 225
         },
         {
-          "title": "They are vibecoding in the field",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-          "discussion": "https://news.ycombinator.com/item?id=50797510",
-          "score": 245,
-          "comments": 155
+          "title": "Security Update Regarding HashiCorp CI Systems",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+          "discussion": "https://news.ycombinator.com/item?id=50807594",
+          "score": 696,
+          "comments": 281
         },
         {
-          "title": "Disruption with GitHub Actions",
-          "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-          "discussion": "https://news.ycombinator.com/item?id=50799396",
-          "score": 45,
-          "comments": 18
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "discussion": "https://news.ycombinator.com/item?id=50809071",
+          "score": 400,
+          "comments": 289
         },
         {
-          "title": "GitHub needs collective moderation primitives",
-          "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-          "discussion": "https://news.ycombinator.com/item?id=50797440",
-          "score": 141,
-          "comments": 64
+          "title": "State of AI 2026 by OpenRouter",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "discussion": "https://news.ycombinator.com/item?id=50810899",
+          "score": 115,
+          "comments": 36
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-07 20:45 UTC",
+      "fetched_at": "2026-12-08 19:30 UTC",
       "data": [
         {
-          "title": "The latent heat of developer tools",
-          "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
-          "minutes": 5
-        },
-        {
-          "title": "Testing bug reports that never touched a SQLite database",
-          "url": "https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak",
-          "minutes": 8
-        },
-        {
-          "title": "Steer Your Coding Agents, Don't Babysit Them",
-          "url": "https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m",
-          "minutes": 13
-        },
-        {
-          "title": "Since TCA 1.9.3, Effect.cancel(id:) cancels when the effect is built",
-          "url": "https://dev.to/puritanic/since-tca-193-effectcancelid-cancels-when-the-effect-is-built-23cf",
+          "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
+          "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
           "minutes": 4
         },
         {
-          "title": "7 Things I'd Check Before Giving an AI Agent Production Access",
-          "url": "https://dev.to/jaideepparashar/7-things-id-check-before-giving-an-ai-agent-production-access-51hn",
-          "minutes": 8
+          "title": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕",
+          "url": "https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l",
+          "minutes": 7
+        },
+        {
+          "title": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
+          "url": "https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-extension-indexers-and-finding-a-static-method-4i74",
+          "minutes": 5
+        },
+        {
+          "title": "Why Your Date Formatter Will Silently Print 2026 in January 2027",
+          "url": "https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem",
+          "minutes": 4
+        },
+        {
+          "title": "Is it still worth to code or should I learn to use AI instead? Short answer: Learn to code!",
+          "url": "https://dev.to/canro91/is-it-still-worth-to-code-or-should-i-learn-to-use-ai-instead-short-answer-learn-to-code-4ap9",
+          "minutes": 1
         }
       ]
     }

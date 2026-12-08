@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-07.md)
+[Open today's full issue →](digests/2026/12/2026-12-08.md)
 
 ## AI next move
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes)
+### [hikayat-alquds](https://github.com/Mr-Amir-Al-Rashayda/hikayat-alquds)
 
-Explore the source and documentation for this project.
+Arabic-first Jerusalem heritage guide and living-memory archive, built with React, NestJS and reviewed-content AI. Team prototype.
 
-**Stack:** C · **Stars:** 0
+**Stack:** TypeScript · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Parallel-Word-Frequency-Analysis](https://github.com/Mr-Amir-Al-Rashayda/Parallel-Word-Frequency-Analysis). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 149 points · [25 comments](https://news.ycombinator.com/item?id=50798828)
-- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) — 52 points · [17 comments](https://news.ycombinator.com/item?id=50799662)
-- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) — 245 points · [155 comments](https://news.ycombinator.com/item?id=50797510)
-- [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t) — 45 points · [18 comments](https://news.ycombinator.com/item?id=50799396)
-- [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives) — 141 points · [64 comments](https://news.ycombinator.com/item?id=50797440)
+- [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations) — 386 points · [170 comments](https://news.ycombinator.com/item?id=50812001)
+- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — 450 points · [225 comments](https://news.ycombinator.com/item?id=50810966)
+- [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) — 696 points · [281 comments](https://news.ycombinator.com/item?id=50807594)
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) — 400 points · [289 comments](https://news.ycombinator.com/item?id=50809071)
+- [State of AI 2026 by OpenRouter](https://openrouter.ai/state-of-ai/2026) — 115 points · [36 comments](https://news.ycombinator.com/item?id=50810899)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [The latent heat of developer tools](https://blog.mlh.com/the-latent-heat-of-developer-tools-529b) · 5 min read
-- [Testing bug reports that never touched a SQLite database](https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak) · 8 min read
-- [Steer Your Coding Agents, Don't Babysit Them](https://dev.to/helderberto/steer-your-coding-agents-dont-babysit-them-3l0m) · 13 min read
-- [Since TCA 1.9.3, Effect.cancel(id:) cancels when the effect is built](https://dev.to/puritanic/since-tca-193-effectcancelid-cancels-when-the-effect-is-built-23cf) · 4 min read
-- [7 Things I'd Check Before Giving an AI Agent Production Access](https://dev.to/jaideepparashar/7-things-id-check-before-giving-an-ai-agent-production-access-51hn) · 8 min read
+- [What's the One Thing You Never Let AI Touch in Your Codebase?](https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken) · 4 min read
+- [I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕](https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l) · 7 min read
+- [C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method](https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-extension-indexers-and-finding-a-static-method-4i74) · 5 min read
+- [Why Your Date Formatter Will Silently Print 2026 in January 2027](https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem) · 4 min read
+- [Is it still worth to code or should I learn to use AI instead? Short answer: Learn to code!](https://dev.to/canro91/is-it-still-worth-to-code-or-should-i-learn-to-use-ai-instead-short-answer-learn-to-code-4ap9) · 1 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-07 20:45 UTC |
-| hacker_news | live | 2026-12-07 20:45 UTC |
-| dev | live | 2026-12-07 20:45 UTC |
+| github | live | 2026-12-08 19:30 UTC |
+| hacker_news | live | 2026-12-08 19:30 UTC |
+| dev | live | 2026-12-08 19:30 UTC |
 
 ## How it works
 
