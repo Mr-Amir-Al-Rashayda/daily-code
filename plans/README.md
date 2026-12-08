@@ -2,6 +2,7 @@
 
 Plans are proposals, not records of completed work. Catch-up entries show their actual review date.
 
+- [2026-12-08](2026-12-08.md)
 - [2026-12-07](2026-12-07.md)
 - [2026-12-06](2026-12-06.md)
 - [2026-12-04](2026-12-04.md)
