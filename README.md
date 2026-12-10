@@ -1,11 +1,11 @@
 <p align="center"><img src="assets/banner.svg" alt="Daily Signal — Amir Al-Rashayda" width="960"></p>
 
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
-<p align="center"><a href="digests/README.md">Daily issues</a> · <a href="plans/README.md">AI planning journal</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
+<p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
 [Open today's full issue →](digests/2026/12/2026-12-10.md)
 
-## AI next move
+## Historical planning recommendation
 
 **Reviewed 2026-12-10 by local Codex · Proposed, not implemented**
 
@@ -108,12 +108,12 @@ python3 -m unittest discover -s tests -v
 
 Python 3.10+ and an IANA timezone database are required (included on GitHub's Ubuntu runner). Windows users may need `pip install tzdata`. No paid APIs or external API keys are required. The workflow uses its built-in token only for GitHub requests and pushing to this repository.
 
-### Local AI planner
+### Daily project improvements
 
-Local Codex reviews real project documentation and code, compares three possible tasks, and publishes one evidence-backed recommendation with an implementation outline and acceptance checks. It reads the planning journal before deciding, so an unfinished useful task can be carried forward instead of inventing a new one every day. Proposals are dated and never presented as completed work.
+Since December 10, 2026 local Codex implements useful, tested changes to eligible projects instead of publishing repeated proposals. It checks integration branches as well as main, verifies the published commit and CI, and records concrete behavior changes in [the implementation journal](updates/README.md). Earlier recommendations remain historical proposals and must not be treated as completed work. See [DEVELOPMENT.md](DEVELOPMENT.md).
 
-The AI review runs daily at **23:00 Asia/Hebron (11 PM)** through a local Codex scheduled task. **This computer must be awake and Codex running.** It uses the existing Codex session, with no separate model API key. The GitHub-hosted daily brief continues independently. If the local planner misses a run, the last proposal keeps its original review date. See [PLANNER.md](PLANNER.md) for the procedure and publication format.
+The local task runs at **23:00 Asia/Hebron (11 PM)**. **This computer must be awake and Codex running.** No separate paid model API key is used. The GitHub-hosted API briefing continues independently. Protected projects stay excluded until Amir explicitly lifts their restrictions.
 
 **API references:** [GitHub](https://docs.github.com/en/rest/repos/repos), [Hacker News](https://github.com/HackerNews/API), [DEV / Forem](https://developers.forem.com/api).
 
-**Controls:** Run the workflow manually from Actions; check its refresh option to rebuild today's issue after recovering an API. Disable the workflow there to stop updates. Other projects are only read; portfolio suggestions do not edit them. The original Python exercises remain in [examples/](examples/).
+**Controls:** Run the workflow manually from Actions; check its refresh option to rebuild today's issue after recovering an API. Disable the workflow there to stop updates. The API briefing only reads public metadata; the separate local development task can publish tested changes to eligible projects. The original Python exercises remain in [examples/](examples/).

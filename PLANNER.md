@@ -1,3 +1,5 @@
+> Historical proposal-only procedure. On December 10, 2026 Amir requested actual project improvements. Use [DEVELOPMENT.md](DEVELOPMENT.md) for daily work; preserve existing plans as historical proposals.
+
 # Local Codex planning procedure
 
 The model in the scheduled Codex chat does the reasoning. Python validates and publishes its proposal; the publisher is not itself an AI and does not execute proposed work. No OpenAI API key is required.
