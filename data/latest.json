@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-09 22:25 UTC",
+      "fetched_at": "2026-12-11 00:09 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-08T21:13:04Z"
+          "pushed_at": "2026-12-10T19:24:26Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -115,7 +115,7 @@
           "description": "Backend, systems and applied AI — Amir Al-Rashayda's projects, research and engineering journey.",
           "language": null,
           "stargazers_count": 0,
-          "pushed_at": "2026-12-06T19:06:04Z"
+          "pushed_at": "2026-12-10T20:28:59Z"
         },
         {
           "name": "NoteSpace",
@@ -136,7 +136,7 @@
           "description": "Capacity-safe package routing with simulated annealing and a genetic algorithm, seeded experiments, regression tests and an offline route explorer. ENCS3340 project.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-11-30T22:06:18Z"
+          "pushed_at": "2026-12-10T19:21:52Z"
         },
         {
           "name": "Palestinian-District-Data-Management",
@@ -177,73 +177,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-09 22:25 UTC",
+      "fetched_at": "2026-12-11 00:09 UTC",
       "data": [
         {
-          "title": "The internet needs new locks. Don't let NSA pick them",
-          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-          "discussion": "https://news.ycombinator.com/item?id=50826306",
-          "score": 505,
-          "comments": 155
+          "title": "GitLab pushes a prompt injection to every instance",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+          "discussion": "https://news.ycombinator.com/item?id=50843712",
+          "score": 331,
+          "comments": 193
         },
         {
-          "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-          "url": "https://olo-desktop.com/",
-          "discussion": "https://news.ycombinator.com/item?id=50829167",
-          "score": 49,
-          "comments": 18
+          "title": "Gemini Transcribe 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "discussion": "https://news.ycombinator.com/item?id=50841026",
+          "score": 388,
+          "comments": 222
         },
         {
-          "title": "After Oakland installed classroom air purifiers, kids missed less school",
-          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-          "discussion": "https://news.ycombinator.com/item?id=50828982",
-          "score": 52,
-          "comments": 13
+          "title": "Bring back netbooks please",
+          "url": "https://jetgirl.art/bring-back-netbooks-please/",
+          "discussion": "https://news.ycombinator.com/item?id=50844197",
+          "score": 117,
+          "comments": 130
         },
         {
-          "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-          "discussion": "https://news.ycombinator.com/item?id=50825254",
-          "score": 315,
-          "comments": 106
+          "title": "Attention really is all you need",
+          "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+          "discussion": "https://news.ycombinator.com/item?id=50843521",
+          "score": 257,
+          "comments": 111
         },
         {
-          "title": "Theta – A foundation model trained on neural network weights directly",
-          "url": "https://weightspacelabs.ai/theta/",
-          "discussion": "https://news.ycombinator.com/item?id=50823377",
-          "score": 438,
-          "comments": 154
+          "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+          "url": "https://thanosapollo.org/posts/romacs-intro/",
+          "discussion": "https://news.ycombinator.com/item?id=50823234",
+          "score": 44,
+          "comments": 12
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-09 22:25 UTC",
+      "fetched_at": "2026-12-11 00:09 UTC",
       "data": [
         {
-          "title": "The Third Cup: Our Stories, So Far",
-          "url": "https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi",
-          "minutes": 12
-        },
-        {
-          "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
-          "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
+          "title": "The 36 Stratagems: Beyond the Final Page",
+          "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
           "minutes": 5
         },
         {
-          "title": "What Actually Determines AI Agent Runtime",
-          "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
-          "minutes": 5
+          "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+          "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+          "minutes": 8
         },
         {
-          "title": "Why my developer agent never runs tests, and the rules that keep it on task",
-          "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
-          "minutes": 9
+          "title": "If You Had to Build a Website Today, What Would You Build — and Why?",
+          "url": "https://dev.to/necoz/if-you-had-to-build-a-website-today-what-would-you-build-and-why-2lfd",
+          "minutes": 1
         },
         {
-          "title": "Writing a fuzz oracle as the specification, not a copy of the code",
-          "url": "https://dev.to/puritanic/writing-a-fuzz-oracle-as-the-specification-not-a-copy-of-the-code-2on",
-          "minutes": 5
+          "title": "What's one thing you're figuring out this week? #02",
+          "url": "https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1elk",
+          "minutes": 1
+        },
+        {
+          "title": "TCA's TestStore cancel doesn't wait for the effect's catch",
+          "url": "https://dev.to/puritanic/tcas-teststore-cancel-doesnt-wait-for-the-effects-catch-4kbj",
+          "minutes": 6
         }
       ]
     }

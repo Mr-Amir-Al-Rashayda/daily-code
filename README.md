@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-10.md)
+[Open today's full issue →](digests/2026/12/2026-12-11.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System)
+### [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver)
 
 Explore the source and documentation for this project.
 
-**Stack:** Python · **Stars:** 0
+**Stack:** Assembly · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [-6-bit-Signed-Unsigned-Comparator-in-Verilog](https://github.com/Mr-Amir-Al-Rashayda/-6-bit-Signed-Unsigned-Comparator-in-Verilog). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Asal-Backend-Tasks](https://github.com/Mr-Amir-Al-Rashayda/Asal-Backend-Tasks). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 505 points · [155 comments](https://news.ycombinator.com/item?id=50826306)
-- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) — 49 points · [18 comments](https://news.ycombinator.com/item?id=50829167)
-- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — 52 points · [13 comments](https://news.ycombinator.com/item?id=50828982)
-- [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) — 315 points · [106 comments](https://news.ycombinator.com/item?id=50825254)
-- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) — 438 points · [154 comments](https://news.ycombinator.com/item?id=50823377)
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) — 331 points · [193 comments](https://news.ycombinator.com/item?id=50843712)
+- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) — 388 points · [222 comments](https://news.ycombinator.com/item?id=50841026)
+- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) — 117 points · [130 comments](https://news.ycombinator.com/item?id=50844197)
+- [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) — 257 points · [111 comments](https://news.ycombinator.com/item?id=50843521)
+- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/) — 44 points · [12 comments](https://news.ycombinator.com/item?id=50823234)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [The Third Cup: Our Stories, So Far](https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi) · 12 min read
-- [Cozy Bytes 🍺 \| Rust::How Long Can I Borrow Your Cat? 🐈🦀](https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i) · 5 min read
-- [What Actually Determines AI Agent Runtime](https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8) · 5 min read
-- [Why my developer agent never runs tests, and the rules that keep it on task](https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg) · 9 min read
-- [Writing a fuzz oracle as the specification, not a copy of the code](https://dev.to/puritanic/writing-a-fuzz-oracle-as-the-specification-not-a-copy-of-the-code-2on) · 5 min read
+- [The 36 Stratagems: Beyond the Final Page](https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0) · 5 min read
+- [More Tests, Less Confidence: Unit Testing in the AI Age](https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp) · 8 min read
+- [If You Had to Build a Website Today, What Would You Build — and Why?](https://dev.to/necoz/if-you-had-to-build-a-website-today-what-would-you-build-and-why-2lfd) · 1 min read
+- [What's one thing you're figuring out this week? #02](https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1elk) · 1 min read
+- [TCA's TestStore cancel doesn't wait for the effect's catch](https://dev.to/puritanic/tcas-teststore-cancel-doesnt-wait-for-the-effects-catch-4kbj) · 6 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-09 22:25 UTC |
-| hacker_news | live | 2026-12-09 22:25 UTC |
-| dev | live | 2026-12-09 22:25 UTC |
+| github | live | 2026-12-11 00:09 UTC |
+| hacker_news | live | 2026-12-11 00:09 UTC |
+| dev | live | 2026-12-11 00:09 UTC |
 
 ## How it works
 
