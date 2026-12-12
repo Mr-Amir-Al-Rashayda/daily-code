@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-11.md)
+[Open today's full issue →](digests/2026/12/2026-12-12.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver)
+### [NoteSpace](https://github.com/Mr-Amir-Al-Rashayda/NoteSpace)
 
-Explore the source and documentation for this project.
+Android notes app with user-scoped SQLite storage, search, tags, favorites and email sharing. Java, AndroidX and Material 3.
 
-**Stack:** Assembly · **Stars:** 0
+**Stack:** Java · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Asal-Backend-Tasks](https://github.com/Mr-Amir-Al-Rashayda/Asal-Backend-Tasks). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [AVL-Tree-and-Hash-Table](https://github.com/Mr-Amir-Al-Rashayda/AVL-Tree-and-Hash-Table). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) — 331 points · [193 comments](https://news.ycombinator.com/item?id=50843712)
-- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) — 388 points · [222 comments](https://news.ycombinator.com/item?id=50841026)
-- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) — 117 points · [130 comments](https://news.ycombinator.com/item?id=50844197)
-- [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) — 257 points · [111 comments](https://news.ycombinator.com/item?id=50843521)
-- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/) — 44 points · [12 comments](https://news.ycombinator.com/item?id=50823234)
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) — 1021 points · [569 comments](https://news.ycombinator.com/item?id=50857431)
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) — 58 points · [11 comments](https://news.ycombinator.com/item?id=50860580)
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) — 149 points · [70 comments](https://news.ycombinator.com/item?id=50859578)
+- [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) — 55 points · [11 comments](https://news.ycombinator.com/item?id=50838363)
+- [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) — 266 points · [51 comments](https://news.ycombinator.com/item?id=50857365)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [The 36 Stratagems: Beyond the Final Page](https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0) · 5 min read
-- [More Tests, Less Confidence: Unit Testing in the AI Age](https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp) · 8 min read
-- [If You Had to Build a Website Today, What Would You Build — and Why?](https://dev.to/necoz/if-you-had-to-build-a-website-today-what-would-you-build-and-why-2lfd) · 1 min read
-- [What's one thing you're figuring out this week? #02](https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1elk) · 1 min read
-- [TCA's TestStore cancel doesn't wait for the effect's catch](https://dev.to/puritanic/tcas-teststore-cancel-doesnt-wait-for-the-effects-catch-4kbj) · 6 min read
+- [Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics](https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e) · 6 min read
+- [Making a Rust EPUB metadata reader agree with Readium's](https://dev.to/puritanic/making-a-rust-epub-metadata-reader-agree-with-readiums-30ak) · 8 min read
+- [When Agents Write the Code, Lint Rules Enforce the](https://dev.to/helderberto/when-agents-write-the-code-lint-rules-enforce-the-31pi) · 6 min read
+- [Your Tests Pass. So Why Does the App Still Break?](https://dev.to/sneha_kumari/your-tests-pass-so-why-does-the-app-still-break-22kn) · 3 min read
+- [How Do You Break the Query Ticket Queue? AI Coding Cannot Fix It Either](https://dev.to/esproc_spl/how-do-you-break-the-query-ticket-queue-ai-coding-cannot-fix-it-either-4l21) · 2 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-11 00:09 UTC |
-| hacker_news | live | 2026-12-11 00:09 UTC |
-| dev | live | 2026-12-11 00:09 UTC |
+| github | live | 2026-12-12 00:29 UTC |
+| hacker_news | live | 2026-12-12 00:29 UTC |
+| dev | live | 2026-12-12 00:29 UTC |
 
 ## How it works
 
