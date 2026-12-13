@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-13.md)
+[Open today's full issue →](digests/2026/12/2026-12-14.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [P2](https://github.com/Mr-Amir-Al-Rashayda/P2)
+### [package-delivery-optimizer](https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer)
 
-Explore the source and documentation for this project.
+Capacity-safe package routing with simulated annealing and a genetic algorithm, seeded experiments, regression tests and an offline route explorer. ENCS3340 project.
 
-**Stack:** Not reported · **Stars:** 0
+**Stack:** Python · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Course-Prerequisite-Planner-and-Campus-Route-Finder](https://github.com/Mr-Amir-Al-Rashayda/Course-Prerequisite-Planner-and-Campus-Route-Finder). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [CPU-Scheduler-Simulation](https://github.com/Mr-Amir-Al-Rashayda/CPU-Scheduler-Simulation). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) — 134 points · [51 comments](https://news.ycombinator.com/item?id=50870018)
-- [The abc conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) — 427 points · [426 comments](https://news.ycombinator.com/item?id=50867875)
-- [OpenAI claims a proof of Schanuel's conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) — 91 points · [39 comments](https://news.ycombinator.com/item?id=50869920)
-- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) — 44 points · [0 comments](https://news.ycombinator.com/item?id=50869674)
-- [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) — 229 points · [51 comments](https://news.ycombinator.com/item?id=50867196)
+- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) — 225 points · [101 comments](https://news.ycombinator.com/item?id=50880229)
+- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — 258 points · [204 comments](https://news.ycombinator.com/item?id=50879862)
+- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) — 282 points · [72 comments](https://news.ycombinator.com/item?id=50869724)
+- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) — 97 points · [329 comments](https://news.ycombinator.com/item?id=50880426)
+- [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md) — 46 points · [20 comments](https://news.ycombinator.com/item?id=50881180)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Python without the GIL on a 10-core laptop](https://dev.to/remdore/python-without-the-gil-on-a-10-core-laptop-m4p) · 6 min read
-- [Making a Core Data check-then-delete safe against another context's save](https://dev.to/puritanic/making-a-core-data-check-then-delete-safe-against-another-contexts-save-3319) · 7 min read
-- [The Cognitive Reallocation Hypothesis: When Machines Learn to Think With Us](https://dev.to/copyleftdev/the-cognitive-reallocation-hypothesis-when-machines-learn-to-think-with-us-m6) · 10 min read
-- [An oldie but goodie...](https://dev.to/canro91/an-oldie-but-goodie-4fb8) · 1 min read
-- [System Design Basics- API Gateway (Visually Explained)](https://dev.to/somadevtoo/system-design-basics-api-gateway-visually-explained-4mlf) · 6 min read
+- [Claude Code Auto Mode: why .claudeignore fails and how to lock it](https://dev.to/axrisi/claude-code-auto-mode-why-claudeignore-fails-and-how-to-lock-it-2fl0) · 7 min read
+- [Why my QA agent says INVALID when the tests pass, and what it caught](https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f) · 8 min read
+- [693 MB to Match a Dozen Feature Flags](https://dev.to/ssukhpinder/693-mb-to-match-a-dozen-feature-flags-4ddd) · 5 min read
+- [Provenance Can Certify a Poisoned Release. I Poisoned One and Watched It Pass.](https://dev.to/aheadkit/provenance-can-certify-a-poisoned-release-i-poisoned-one-and-watched-it-pass-2m5g) · 4 min read
+- [The Handover Worked at All 11 Steps. The Truncated One Lied Quietly.](https://dev.to/aheadkit/the-handover-worked-at-all-11-steps-the-truncated-one-lied-quietly-335i) · 4 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-12 23:05 UTC |
-| hacker_news | live | 2026-12-12 23:05 UTC |
-| dev | live | 2026-12-12 23:05 UTC |
+| github | live | 2026-12-13 22:50 UTC |
+| hacker_news | live | 2026-12-13 22:50 UTC |
+| dev | live | 2026-12-13 22:50 UTC |
 
 ## How it works
 

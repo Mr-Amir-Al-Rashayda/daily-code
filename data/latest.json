@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-12 23:05 UTC",
+      "fetched_at": "2026-12-13 22:50 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-12T00:29:19Z"
+          "pushed_at": "2026-12-12T23:05:21Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -177,73 +177,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-12 23:05 UTC",
+      "fetched_at": "2026-12-13 22:50 UTC",
       "data": [
         {
-          "title": "I found re-used images in Alzheimer's papers",
-          "url": "https://science.caseyhandmer.com/alzheimers/",
-          "discussion": "https://news.ycombinator.com/item?id=50870018",
-          "score": 134,
-          "comments": 51
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://gravitylinux.org/blog/m4-release/",
+          "discussion": "https://news.ycombinator.com/item?id=50880229",
+          "score": 225,
+          "comments": 101
         },
         {
-          "title": "The abc conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-          "discussion": "https://news.ycombinator.com/item?id=50867875",
-          "score": 427,
-          "comments": 426
+          "title": "AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "discussion": "https://news.ycombinator.com/item?id=50879862",
+          "score": 258,
+          "comments": 204
         },
         {
-          "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-          "discussion": "https://news.ycombinator.com/item?id=50869920",
-          "score": 91,
-          "comments": 39
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "discussion": "https://news.ycombinator.com/item?id=50869724",
+          "score": 282,
+          "comments": 72
         },
         {
-          "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-          "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-          "discussion": "https://news.ycombinator.com/item?id=50869674",
-          "score": 44,
-          "comments": 0
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "url": "https://news.ycombinator.com/item?id=50880426",
+          "discussion": "https://news.ycombinator.com/item?id=50880426",
+          "score": 97,
+          "comments": 329
         },
         {
-          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-          "url": "https://github.com/McFredward/TableTop-Beamer",
-          "discussion": "https://news.ycombinator.com/item?id=50867196",
-          "score": 229,
-          "comments": 51
+          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+          "discussion": "https://news.ycombinator.com/item?id=50881180",
+          "score": 46,
+          "comments": 20
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-12 23:05 UTC",
+      "fetched_at": "2026-12-13 22:50 UTC",
       "data": [
         {
-          "title": "Python without the GIL on a 10-core laptop",
-          "url": "https://dev.to/remdore/python-without-the-gil-on-a-10-core-laptop-m4p",
-          "minutes": 6
-        },
-        {
-          "title": "Making a Core Data check-then-delete safe against another context's save",
-          "url": "https://dev.to/puritanic/making-a-core-data-check-then-delete-safe-against-another-contexts-save-3319",
+          "title": "Claude Code Auto Mode: why .claudeignore fails and how to lock it",
+          "url": "https://dev.to/axrisi/claude-code-auto-mode-why-claudeignore-fails-and-how-to-lock-it-2fl0",
           "minutes": 7
         },
         {
-          "title": "The Cognitive Reallocation Hypothesis: When Machines Learn to Think With Us",
-          "url": "https://dev.to/copyleftdev/the-cognitive-reallocation-hypothesis-when-machines-learn-to-think-with-us-m6",
-          "minutes": 10
+          "title": "Why my QA agent says INVALID when the tests pass, and what it caught",
+          "url": "https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f",
+          "minutes": 8
         },
         {
-          "title": "An oldie but goodie...",
-          "url": "https://dev.to/canro91/an-oldie-but-goodie-4fb8",
-          "minutes": 1
+          "title": "693 MB to Match a Dozen Feature Flags",
+          "url": "https://dev.to/ssukhpinder/693-mb-to-match-a-dozen-feature-flags-4ddd",
+          "minutes": 5
         },
         {
-          "title": "System Design Basics- API Gateway (Visually Explained)",
-          "url": "https://dev.to/somadevtoo/system-design-basics-api-gateway-visually-explained-4mlf",
-          "minutes": 6
+          "title": "Provenance Can Certify a Poisoned Release. I Poisoned One and Watched It Pass.",
+          "url": "https://dev.to/aheadkit/provenance-can-certify-a-poisoned-release-i-poisoned-one-and-watched-it-pass-2m5g",
+          "minutes": 4
+        },
+        {
+          "title": "The Handover Worked at All 11 Steps. The Truncated One Lied Quietly.",
+          "url": "https://dev.to/aheadkit/the-handover-worked-at-all-11-steps-the-truncated-one-lied-quietly-335i",
+          "minutes": 4
         }
       ]
     }
