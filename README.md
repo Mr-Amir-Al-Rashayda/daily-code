@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-14.md)
+[Open today's full issue →](digests/2026/12/2026-12-15.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [package-delivery-optimizer](https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer)
+### [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management)
 
-Capacity-safe package routing with simulated annealing and a genetic algorithm, seeded experiments, regression tests and an offline route explorer. ENCS3340 project.
+Explore the source and documentation for this project.
 
-**Stack:** Python · **Stars:** 0
+**Stack:** C · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [CPU-Scheduler-Simulation](https://github.com/Mr-Amir-Al-Rashayda/CPU-Scheduler-Simulation). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-](https://github.com/Mr-Amir-Al-Rashayda/Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) — 225 points · [101 comments](https://news.ycombinator.com/item?id=50880229)
-- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — 258 points · [204 comments](https://news.ycombinator.com/item?id=50879862)
-- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) — 282 points · [72 comments](https://news.ycombinator.com/item?id=50869724)
-- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) — 97 points · [329 comments](https://news.ycombinator.com/item?id=50880426)
-- [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md) — 46 points · [20 comments](https://news.ycombinator.com/item?id=50881180)
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — 230 points · [103 comments](https://news.ycombinator.com/item?id=50899404)
+- [Skydive](https://openai.com/index/meet-skydive/) — 1149 points · [1037 comments](https://news.ycombinator.com/item?id=50895017)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) — 1948 points · [837 comments](https://news.ycombinator.com/item?id=50889013)
+- [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801) — 236 points · [69 comments](https://news.ycombinator.com/item?id=50895419)
+- [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026) — 29 points · [7 comments](https://news.ycombinator.com/item?id=50899849)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Claude Code Auto Mode: why .claudeignore fails and how to lock it](https://dev.to/axrisi/claude-code-auto-mode-why-claudeignore-fails-and-how-to-lock-it-2fl0) · 7 min read
-- [Why my QA agent says INVALID when the tests pass, and what it caught](https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f) · 8 min read
-- [693 MB to Match a Dozen Feature Flags](https://dev.to/ssukhpinder/693-mb-to-match-a-dozen-feature-flags-4ddd) · 5 min read
-- [Provenance Can Certify a Poisoned Release. I Poisoned One and Watched It Pass.](https://dev.to/aheadkit/provenance-can-certify-a-poisoned-release-i-poisoned-one-and-watched-it-pass-2m5g) · 4 min read
-- [The Handover Worked at All 11 Steps. The Truncated One Lied Quietly.](https://dev.to/aheadkit/the-handover-worked-at-all-11-steps-the-truncated-one-lied-quietly-335i) · 4 min read
+- [I Just Wanted a Browser Translator That Felt Right ☕](https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki) · 8 min read
+- [How big a map has to get before Go's sync.Map rewrite pays off](https://dev.to/alexgeorgiev17/how-big-a-map-has-to-get-before-gos-syncmap-rewrite-pays-off-20mi) · 7 min read
+- [9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️](https://dev.to/akhourianmolkumar/9-small-desktop-tools-to-build-that-will-teach-you-real-programming-51o3) · 6 min read
+- [The Learner's Point #02: Pydantic — The Incredible Laxity of Pydantic](https://dev.to/_yourbrainbuffer_/the-learners-point-02-pydantic-the-incredible-laxity-of-pydantic-3439) · 5 min read
+- [\[Kalamos Dev Log\] Reliability with pstack: From the 0.15.0 Incident to 0.15.3 &amp; 0.16.0 via /correct, TLA+, and the verify skill](https://dev.to/evanlin/kalamos-dev-log-reliability-with-pstack-from-the-0150-incident-to-0153-0160-via-1aop) · 31 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-13 22:50 UTC |
-| hacker_news | live | 2026-12-13 22:50 UTC |
-| dev | live | 2026-12-13 22:50 UTC |
+| github | live | 2026-12-15 03:36 UTC |
+| hacker_news | live | 2026-12-15 03:36 UTC |
+| dev | live | 2026-12-15 03:36 UTC |
 
 ## How it works
 
