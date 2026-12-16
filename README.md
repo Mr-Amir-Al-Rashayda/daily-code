@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-15.md)
+[Open today's full issue →](digests/2026/12/2026-12-16.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management)
+### [Parallel-Word-Frequency-Analysis](https://github.com/Mr-Amir-Al-Rashayda/Parallel-Word-Frequency-Analysis)
 
 Explore the source and documentation for this project.
 
-**Stack:** C · **Stars:** 0
+**Stack:** Not reported · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-](https://github.com/Mr-Amir-Al-Rashayda/Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — 230 points · [103 comments](https://news.ycombinator.com/item?id=50899404)
-- [Skydive](https://openai.com/index/meet-skydive/) — 1149 points · [1037 comments](https://news.ycombinator.com/item?id=50895017)
-- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) — 1948 points · [837 comments](https://news.ycombinator.com/item?id=50889013)
-- [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801) — 236 points · [69 comments](https://news.ycombinator.com/item?id=50895419)
-- [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026) — 29 points · [7 comments](https://news.ycombinator.com/item?id=50899849)
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 213 points · [40 comments](https://news.ycombinator.com/item?id=50912948)
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 1830 points · [943 comments](https://news.ycombinator.com/item?id=50906571)
+- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) — 338 points · [100 comments](https://news.ycombinator.com/item?id=50910525)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — 627 points · [234 comments](https://news.ycombinator.com/item?id=50909348)
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) — 222 points · [75 comments](https://news.ycombinator.com/item?id=50911482)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [I Just Wanted a Browser Translator That Felt Right ☕](https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki) · 8 min read
-- [How big a map has to get before Go's sync.Map rewrite pays off](https://dev.to/alexgeorgiev17/how-big-a-map-has-to-get-before-gos-syncmap-rewrite-pays-off-20mi) · 7 min read
-- [9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️](https://dev.to/akhourianmolkumar/9-small-desktop-tools-to-build-that-will-teach-you-real-programming-51o3) · 6 min read
-- [The Learner's Point #02: Pydantic — The Incredible Laxity of Pydantic](https://dev.to/_yourbrainbuffer_/the-learners-point-02-pydantic-the-incredible-laxity-of-pydantic-3439) · 5 min read
-- [\[Kalamos Dev Log\] Reliability with pstack: From the 0.15.0 Incident to 0.15.3 &amp; 0.16.0 via /correct, TLA+, and the verify skill](https://dev.to/evanlin/kalamos-dev-log-reliability-with-pstack-from-the-0150-incident-to-0153-0160-via-1aop) · 31 min read
+- [Nobody Talks About the Boring Parts of Being a Developer](https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3) · 8 min read
+- [The Third Cup: My AI Fixed the Test by Skipping It](https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5) · 8 min read
+- [I kept running git commands after its disk filled up](https://dev.to/alexgeorgiev17/i-kept-running-git-commands-after-its-disk-filled-up-41b7) · 8 min read
+- [OpenAI Skydive on macOS: 26x speed, 2.7h/wk quotas, and Terra red-team numbers](https://dev.to/axrisi/openai-skydive-on-macos-26x-speed-27hwk-quotas-and-terra-red-team-numbers-5fj4) · 8 min read
+- [287 GB of Writes to Remember 25 MB: Inside a Coding Agent's Logger](https://dev.to/kartalioai/287-gb-of-writes-to-remember-25-mb-inside-a-coding-agents-logger-2dm5) · 9 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-15 03:36 UTC |
-| hacker_news | live | 2026-12-15 03:36 UTC |
-| dev | live | 2026-12-15 03:36 UTC |
+| github | live | 2026-12-16 02:56 UTC |
+| hacker_news | live | 2026-12-16 02:56 UTC |
+| dev | live | 2026-12-16 02:56 UTC |
 
 ## How it works
 
