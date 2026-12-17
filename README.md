@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-16.md)
+[Open today's full issue →](digests/2026/12/2026-12-17.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Parallel-Word-Frequency-Analysis](https://github.com/Mr-Amir-Al-Rashayda/Parallel-Word-Frequency-Analysis)
+### [jass-nabd-emergency-orchestration](https://github.com/Mr-Amir-Al-Rashayda/jass-nabd-emergency-orchestration)
 
-Explore the source and documentation for this project.
+MENA Ignite prototype exploring Nokia/CAMARA network APIs with deterministic eligibility checks and human-approved QoD.
 
 **Stack:** Not reported · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74) — 213 points · [40 comments](https://news.ycombinator.com/item?id=50912948)
-- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 1830 points · [943 comments](https://news.ycombinator.com/item?id=50906571)
-- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) — 338 points · [100 comments](https://news.ycombinator.com/item?id=50910525)
-- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — 627 points · [234 comments](https://news.ycombinator.com/item?id=50909348)
-- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) — 222 points · [75 comments](https://news.ycombinator.com/item?id=50911482)
+- [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists) — 34 points · [21 comments](https://news.ycombinator.com/item?id=50935665)
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — 2046 points · [804 comments](https://news.ycombinator.com/item?id=50927980)
+- [The end of Anna's Archive](https://annas-archive.gl/) — 3549 points · [890 comments](https://news.ycombinator.com/item?id=50924202)
+- [Christianity as an Alignment Technology](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology) — 25 points · [7 comments](https://news.ycombinator.com/item?id=50935726)
+- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107) — 369 points · [157 comments](https://news.ycombinator.com/item?id=50933107)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Nobody Talks About the Boring Parts of Being a Developer](https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3) · 8 min read
-- [The Third Cup: My AI Fixed the Test by Skipping It](https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5) · 8 min read
-- [I kept running git commands after its disk filled up](https://dev.to/alexgeorgiev17/i-kept-running-git-commands-after-its-disk-filled-up-41b7) · 8 min read
-- [OpenAI Skydive on macOS: 26x speed, 2.7h/wk quotas, and Terra red-team numbers](https://dev.to/axrisi/openai-skydive-on-macos-26x-speed-27hwk-quotas-and-terra-red-team-numbers-5fj4) · 8 min read
-- [287 GB of Writes to Remember 25 MB: Inside a Coding Agent's Logger](https://dev.to/kartalioai/287-gb-of-writes-to-remember-25-mb-inside-a-coding-agents-logger-2dm5) · 9 min read
+- [The Third Cup: Less Is More](https://dev.to/thethirdcup/the-third-cup-less-is-more-2005) · 11 min read
+- [Understanding Debt: Are We Shipping Faster Than We Understand?](https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h) · 5 min read
+- [How to Make ANY Free Chatbot Work With Your Multi-File Codebase](https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n) · 2 min read
+- [Your Type Is Not Your Contract](https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j) · 10 min read
+- [The Most Dangerous Bug Is the One That Looks Like a Successful Operation](https://dev.to/alexcodebytes/the-most-dangerous-bug-is-the-one-that-looks-like-a-successful-operation-26ba) · 3 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-16 02:56 UTC |
-| hacker_news | live | 2026-12-16 02:56 UTC |
-| dev | live | 2026-12-16 02:56 UTC |
+| github | live | 2026-12-17 14:20 UTC |
+| hacker_news | live | 2026-12-17 14:20 UTC |
+| dev | live | 2026-12-17 14:20 UTC |
 
 ## How it works
 

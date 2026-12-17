@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-16 02:56 UTC",
+      "fetched_at": "2026-12-17 14:20 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-15T03:36:07Z"
+          "pushed_at": "2026-12-16T02:56:12Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -167,6 +167,13 @@
           "pushed_at": "2025-04-26T17:13:16Z"
         },
         {
+          "name": "sure-zakat-review",
+          "description": "Individual Sure Zakat follow-up based on the FTS Hackathon team project",
+          "language": "Ruby",
+          "stargazers_count": 0,
+          "pushed_at": "2026-12-17T06:56:18Z"
+        },
+        {
           "name": "Text-Editor-with-Undo-Redo",
           "description": "C text editor using two stacks and a queue for insertion, removal, undo/redo and file persistence.",
           "language": "C",
@@ -177,73 +184,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-16 02:56 UTC",
+      "fetched_at": "2026-12-17 14:20 UTC",
       "data": [
         {
-          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-          "discussion": "https://news.ycombinator.com/item?id=50912948",
-          "score": 213,
-          "comments": 40
+          "title": "Thailand to charge $13 entry fee",
+          "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+          "discussion": "https://news.ycombinator.com/item?id=50935665",
+          "score": 34,
+          "comments": 21
         },
         {
-          "title": "Researcher releases iOS zero-day after no response from Apple",
-          "url": "https://github.com/lostfnm/hotd0g",
-          "discussion": "https://news.ycombinator.com/item?id=50906571",
-          "score": 1830,
-          "comments": 943
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "discussion": "https://news.ycombinator.com/item?id=50927980",
+          "score": 2046,
+          "comments": 804
         },
         {
-          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-          "url": "https://www.health100.com/phr_privacy_policy",
-          "discussion": "https://news.ycombinator.com/item?id=50910525",
-          "score": 338,
-          "comments": 100
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "discussion": "https://news.ycombinator.com/item?id=50924202",
+          "score": 3549,
+          "comments": 890
         },
         {
-          "title": "OpenPilot 1.0",
-          "url": "https://blog.comma.ai/openpilot1.0/",
-          "discussion": "https://news.ycombinator.com/item?id=50909348",
-          "score": 627,
-          "comments": 234
+          "title": "Christianity as an Alignment Technology",
+          "url": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
+          "discussion": "https://news.ycombinator.com/item?id=50935726",
+          "score": 25,
+          "comments": 7
         },
         {
-          "title": "Gemini Decision 2",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "discussion": "https://news.ycombinator.com/item?id=50911482",
-          "score": 222,
-          "comments": 75
+          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+          "url": "https://news.ycombinator.com/item?id=50933107",
+          "discussion": "https://news.ycombinator.com/item?id=50933107",
+          "score": 369,
+          "comments": 157
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-16 02:56 UTC",
+      "fetched_at": "2026-12-17 14:20 UTC",
       "data": [
         {
-          "title": "Nobody Talks About the Boring Parts of Being a Developer",
-          "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
-          "minutes": 8
+          "title": "The Third Cup: Less Is More",
+          "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+          "minutes": 11
         },
         {
-          "title": "The Third Cup: My AI Fixed the Test by Skipping It",
-          "url": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
-          "minutes": 8
+          "title": "Understanding Debt: Are We Shipping Faster Than We Understand?",
+          "url": "https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h",
+          "minutes": 5
         },
         {
-          "title": "I kept running git commands after its disk filled up",
-          "url": "https://dev.to/alexgeorgiev17/i-kept-running-git-commands-after-its-disk-filled-up-41b7",
-          "minutes": 8
+          "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+          "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+          "minutes": 2
         },
         {
-          "title": "OpenAI Skydive on macOS: 26x speed, 2.7h/wk quotas, and Terra red-team numbers",
-          "url": "https://dev.to/axrisi/openai-skydive-on-macos-26x-speed-27hwk-quotas-and-terra-red-team-numbers-5fj4",
-          "minutes": 8
+          "title": "Your Type Is Not Your Contract",
+          "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+          "minutes": 10
         },
         {
-          "title": "287 GB of Writes to Remember 25 MB: Inside a Coding Agent's Logger",
-          "url": "https://dev.to/kartalioai/287-gb-of-writes-to-remember-25-mb-inside-a-coding-agents-logger-2dm5",
-          "minutes": 9
+          "title": "The Most Dangerous Bug Is the One That Looks Like a Successful Operation",
+          "url": "https://dev.to/alexcodebytes/the-most-dangerous-bug-is-the-one-that-looks-like-a-successful-operation-26ba",
+          "minutes": 3
         }
       ]
     }
