@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-17.md)
+[Open today's full issue →](digests/2026/12/2026-12-18.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [jass-nabd-emergency-orchestration](https://github.com/Mr-Amir-Al-Rashayda/jass-nabd-emergency-orchestration)
+### [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System)
 
-MENA Ignite prototype exploring Nokia/CAMARA network APIs with deterministic eligibility checks and human-approved QoD.
+Explore the source and documentation for this project.
 
-**Stack:** Not reported · **Stars:** 0
+**Stack:** Python · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists) — 34 points · [21 comments](https://news.ycombinator.com/item?id=50935665)
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — 2046 points · [804 comments](https://news.ycombinator.com/item?id=50927980)
-- [The end of Anna's Archive](https://annas-archive.gl/) — 3549 points · [890 comments](https://news.ycombinator.com/item?id=50924202)
-- [Christianity as an Alignment Technology](https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology) — 25 points · [7 comments](https://news.ycombinator.com/item?id=50935726)
-- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107) — 369 points · [157 comments](https://news.ycombinator.com/item?id=50933107)
+- [Show HN: Everything Is Shit Now](https://enshittification.peng.ly/) — 305 points · [131 comments](https://news.ycombinator.com/item?id=50950460)
+- [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) — 228 points · [167 comments](https://news.ycombinator.com/item?id=50950000)
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) — 199 points · [78 comments](https://news.ycombinator.com/item?id=50948647)
+- [The Hacker News community in your city](https://meet.hn) — 568 points · [202 comments](https://news.ycombinator.com/item?id=50947153)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) — 380 points · [107 comments](https://news.ycombinator.com/item?id=50947421)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [The Third Cup: Less Is More](https://dev.to/thethirdcup/the-third-cup-less-is-more-2005) · 11 min read
-- [Understanding Debt: Are We Shipping Faster Than We Understand?](https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h) · 5 min read
-- [How to Make ANY Free Chatbot Work With Your Multi-File Codebase](https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n) · 2 min read
 - [Your Type Is Not Your Contract](https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j) · 10 min read
-- [The Most Dangerous Bug Is the One That Looks Like a Successful Operation](https://dev.to/alexcodebytes/the-most-dangerous-bug-is-the-one-that-looks-like-a-successful-operation-26ba) · 3 min read
+- [Execution Is Cheap Now. Attention Isn't.](https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl) · 2 min read
+- [OpenCode 2.6 Drops Electron for Rust: 40 MB UI Memory, Plugin Breakage and the Upgrade Checklist](https://dev.to/paullovelace/opencode-26-drops-electron-for-rust-40-mb-ui-memory-plugin-breakage-and-the-upgrade-checklist-1i7p) · 6 min read
+- [I replaced a motor's driver 100 times while it balanced a pole. The pole never fell.](https://dev.to/codeswithroh/i-replaced-a-motors-driver-100-times-while-it-balanced-a-pole-the-pole-never-fell-4nbm) · 7 min read
+- [Thinking Machines Inkling Interaction Is Live in Preview: 0.55 Second Voice Replies, 15 Free Sessions a Day, No API Price Yet](https://dev.to/paullovelace/thinking-machines-inkling-interaction-is-live-in-preview-055-second-voice-replies-15-free-561g) · 5 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-17 14:20 UTC |
-| hacker_news | live | 2026-12-17 14:20 UTC |
-| dev | live | 2026-12-17 14:20 UTC |
+| github | live | 2026-12-18 13:50 UTC |
+| hacker_news | live | 2026-12-18 13:50 UTC |
+| dev | live | 2026-12-18 13:50 UTC |
 
 ## How it works
 

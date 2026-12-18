@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-17 14:20 UTC",
+      "fetched_at": "2026-12-18 13:50 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-16T02:56:12Z"
+          "pushed_at": "2026-12-17T14:20:29Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -184,73 +184,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-17 14:20 UTC",
+      "fetched_at": "2026-12-18 13:50 UTC",
       "data": [
         {
-          "title": "Thailand to charge $13 entry fee",
-          "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
-          "discussion": "https://news.ycombinator.com/item?id=50935665",
-          "score": 34,
-          "comments": 21
+          "title": "Show HN: Everything Is Shit Now",
+          "url": "https://enshittification.peng.ly/",
+          "discussion": "https://news.ycombinator.com/item?id=50950460",
+          "score": 305,
+          "comments": 131
         },
         {
-          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-          "url": "https://news.ycombinator.com/item?id=50927980",
-          "discussion": "https://news.ycombinator.com/item?id=50927980",
-          "score": 2046,
-          "comments": 804
+          "title": "IP address retention by ISPs approved in Germany",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+          "discussion": "https://news.ycombinator.com/item?id=50950000",
+          "score": 228,
+          "comments": 167
         },
         {
-          "title": "The end of Anna's Archive",
-          "url": "https://annas-archive.gl/",
-          "discussion": "https://news.ycombinator.com/item?id=50924202",
-          "score": 3549,
-          "comments": 890
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "discussion": "https://news.ycombinator.com/item?id=50948647",
+          "score": 199,
+          "comments": 78
         },
         {
-          "title": "Christianity as an Alignment Technology",
-          "url": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
-          "discussion": "https://news.ycombinator.com/item?id=50935726",
-          "score": 25,
-          "comments": 7
+          "title": "The Hacker News community in your city",
+          "url": "https://meet.hn",
+          "discussion": "https://news.ycombinator.com/item?id=50947153",
+          "score": 568,
+          "comments": 202
         },
         {
-          "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-          "url": "https://news.ycombinator.com/item?id=50933107",
-          "discussion": "https://news.ycombinator.com/item?id=50933107",
-          "score": 369,
-          "comments": 157
+          "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "discussion": "https://news.ycombinator.com/item?id=50947421",
+          "score": 380,
+          "comments": 107
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-17 14:20 UTC",
+      "fetched_at": "2026-12-18 13:50 UTC",
       "data": [
-        {
-          "title": "The Third Cup: Less Is More",
-          "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
-          "minutes": 11
-        },
-        {
-          "title": "Understanding Debt: Are We Shipping Faster Than We Understand?",
-          "url": "https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h",
-          "minutes": 5
-        },
-        {
-          "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
-          "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
-          "minutes": 2
-        },
         {
           "title": "Your Type Is Not Your Contract",
           "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
           "minutes": 10
         },
         {
-          "title": "The Most Dangerous Bug Is the One That Looks Like a Successful Operation",
-          "url": "https://dev.to/alexcodebytes/the-most-dangerous-bug-is-the-one-that-looks-like-a-successful-operation-26ba",
-          "minutes": 3
+          "title": "Execution Is Cheap Now. Attention Isn't.",
+          "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+          "minutes": 2
+        },
+        {
+          "title": "OpenCode 2.6 Drops Electron for Rust: 40 MB UI Memory, Plugin Breakage and the Upgrade Checklist",
+          "url": "https://dev.to/paullovelace/opencode-26-drops-electron-for-rust-40-mb-ui-memory-plugin-breakage-and-the-upgrade-checklist-1i7p",
+          "minutes": 6
+        },
+        {
+          "title": "I replaced a motor's driver 100 times while it balanced a pole. The pole never fell.",
+          "url": "https://dev.to/codeswithroh/i-replaced-a-motors-driver-100-times-while-it-balanced-a-pole-the-pole-never-fell-4nbm",
+          "minutes": 7
+        },
+        {
+          "title": "Thinking Machines Inkling Interaction Is Live in Preview: 0.55 Second Voice Replies, 15 Free Sessions a Day, No API Price Yet",
+          "url": "https://dev.to/paullovelace/thinking-machines-inkling-interaction-is-live-in-preview-055-second-voice-replies-15-free-561g",
+          "minutes": 5
         }
       ]
     }
