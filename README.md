@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-18.md)
+[Open today's full issue →](digests/2026/12/2026-12-19.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System)
+### [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver)
 
 Explore the source and documentation for this project.
 
-**Stack:** Python · **Stars:** 0
+**Stack:** Assembly · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [P2](https://github.com/Mr-Amir-Al-Rashayda/P2). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Show HN: Everything Is Shit Now](https://enshittification.peng.ly/) — 305 points · [131 comments](https://news.ycombinator.com/item?id=50950460)
-- [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) — 228 points · [167 comments](https://news.ycombinator.com/item?id=50950000)
-- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) — 199 points · [78 comments](https://news.ycombinator.com/item?id=50948647)
-- [The Hacker News community in your city](https://meet.hn) — 568 points · [202 comments](https://news.ycombinator.com/item?id=50947153)
-- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) — 380 points · [107 comments](https://news.ycombinator.com/item?id=50947421)
+- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) — 379 points · [72 comments](https://news.ycombinator.com/item?id=50962809)
+- [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) — 67 points · [34 comments](https://news.ycombinator.com/item?id=50920154)
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 1263 points · [340 comments](https://news.ycombinator.com/item?id=50955002)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — 610 points · [180 comments](https://news.ycombinator.com/item?id=50957517)
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) — 305 points · [164 comments](https://news.ycombinator.com/item?id=50960211)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Your Type Is Not Your Contract](https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j) · 10 min read
-- [Execution Is Cheap Now. Attention Isn't.](https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl) · 2 min read
-- [OpenCode 2.6 Drops Electron for Rust: 40 MB UI Memory, Plugin Breakage and the Upgrade Checklist](https://dev.to/paullovelace/opencode-26-drops-electron-for-rust-40-mb-ui-memory-plugin-breakage-and-the-upgrade-checklist-1i7p) · 6 min read
-- [I replaced a motor's driver 100 times while it balanced a pole. The pole never fell.](https://dev.to/codeswithroh/i-replaced-a-motors-driver-100-times-while-it-balanced-a-pole-the-pole-never-fell-4nbm) · 7 min read
-- [Thinking Machines Inkling Interaction Is Live in Preview: 0.55 Second Voice Replies, 15 Free Sessions a Day, No API Price Yet](https://dev.to/paullovelace/thinking-machines-inkling-interaction-is-live-in-preview-055-second-voice-replies-15-free-561g) · 5 min read
+- [Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI](https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9) · 4 min read
+- [When You Forget What You Coded Yesterday (A Small Chat Between Me and Claude)](https://dev.to/thethirdcup/when-you-forget-what-you-coded-yesterday-a-small-chat-between-me-and-claude-4jf5) · 2 min read
+- [Introducing Cometflow IDE — An Open-Source AI Development Workspace Built for Developers](https://dev.to/necoz/introducing-cometflow-ide-an-open-source-ai-development-workspace-built-for-developers-5490) · 2 min read
+- [AI Code Review in the Terminal 🧑‍💻](https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm) · 12 min read
+- [Streaming graphemes](https://dev.to/puritanic/streaming-graphemes-2o6n) · 3 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-18 13:50 UTC |
-| hacker_news | live | 2026-12-18 13:50 UTC |
-| dev | live | 2026-12-18 13:50 UTC |
+| github | live | 2026-12-19 13:13 UTC |
+| hacker_news | live | 2026-12-19 13:13 UTC |
+| dev | live | 2026-12-19 13:13 UTC |
 
 ## How it works
 
