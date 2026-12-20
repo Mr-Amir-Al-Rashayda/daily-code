@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-19.md)
+[Open today's full issue →](digests/2026/12/2026-12-20.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver)
+### [NoteSpace](https://github.com/Mr-Amir-Al-Rashayda/NoteSpace)
 
-Explore the source and documentation for this project.
+Android notes app with user-scoped SQLite storage, search, tags, favorites and email sharing. Java, AndroidX and Material 3.
 
-**Stack:** Assembly · **Stars:** 0
+**Stack:** Java · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [P2](https://github.com/Mr-Amir-Al-Rashayda/P2). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) — 379 points · [72 comments](https://news.ycombinator.com/item?id=50962809)
-- [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/) — 67 points · [34 comments](https://news.ycombinator.com/item?id=50920154)
-- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 1263 points · [340 comments](https://news.ycombinator.com/item?id=50955002)
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — 610 points · [180 comments](https://news.ycombinator.com/item?id=50957517)
-- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) — 305 points · [164 comments](https://news.ycombinator.com/item?id=50960211)
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — 124 points · [47 comments](https://news.ycombinator.com/item?id=50976255)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) — 129 points · [71 comments](https://news.ycombinator.com/item?id=50975131)
+- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) — 255 points · [64 comments](https://news.ycombinator.com/item?id=50974454)
+- [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt) — 80 points · [43 comments](https://news.ycombinator.com/item?id=50945257)
+- [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628) — 102 points · [8 comments](https://news.ycombinator.com/item?id=50929628)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI](https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9) · 4 min read
-- [When You Forget What You Coded Yesterday (A Small Chat Between Me and Claude)](https://dev.to/thethirdcup/when-you-forget-what-you-coded-yesterday-a-small-chat-between-me-and-claude-4jf5) · 2 min read
-- [Introducing Cometflow IDE — An Open-Source AI Development Workspace Built for Developers](https://dev.to/necoz/introducing-cometflow-ide-an-open-source-ai-development-workspace-built-for-developers-5490) · 2 min read
-- [AI Code Review in the Terminal 🧑‍💻](https://dev.to/dev_kiran/ai-code-review-in-the-terminal-3nnm) · 12 min read
-- [Streaming graphemes](https://dev.to/puritanic/streaming-graphemes-2o6n) · 3 min read
+- [Can you prove why your AI declined a customer?](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00) · 4 min read
+- [Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead](https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb) · 6 min read
+- [Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)](https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h) · 2 min read
+- [Show me your open-source project (Second Edition)](https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209) · 3 min read
+- [What's the biggest project you've ever built based on Lines of Code (LOC)?](https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii) · 2 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-19 13:13 UTC |
-| hacker_news | live | 2026-12-19 13:13 UTC |
-| dev | live | 2026-12-19 13:13 UTC |
+| github | live | 2026-12-20 13:17 UTC |
+| hacker_news | live | 2026-12-20 13:17 UTC |
+| dev | live | 2026-12-20 13:17 UTC |
 
 ## How it works
 
