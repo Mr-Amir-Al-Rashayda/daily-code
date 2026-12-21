@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-20 13:17 UTC",
+      "fetched_at": "2026-12-21 16:51 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-19T13:13:55Z"
+          "pushed_at": "2026-12-20T13:17:11Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -184,73 +184,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-20 13:17 UTC",
+      "fetched_at": "2026-12-21 16:51 UTC",
       "data": [
         {
-          "title": "Block Anthropic traffic from your websites",
-          "url": "https://github.com/LEXUGE/robotic",
-          "discussion": "https://news.ycombinator.com/item?id=50976255",
-          "score": 124,
-          "comments": 47
+          "title": "Anthropic Wants to End Humanity's Good Fortunes",
+          "url": "https://simmsreeve.com/blog/lucky/",
+          "discussion": "https://news.ycombinator.com/item?id=50991352",
+          "score": 515,
+          "comments": 213
         },
         {
-          "title": "Show HN: A web browser for going down rabbit holes",
-          "url": "https://news.ycombinator.com/item?id=50975131",
-          "discussion": "https://news.ycombinator.com/item?id=50975131",
-          "score": 129,
-          "comments": 71
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "discussion": "https://news.ycombinator.com/item?id=50992330",
+          "score": 59,
+          "comments": 17
         },
         {
-          "title": "TypeScript's new Content Mapper API is a big deal",
-          "url": "https://colinhacks.com/essays/typescript-content-mappers",
-          "discussion": "https://news.ycombinator.com/item?id=50974454",
-          "score": 255,
-          "comments": 64
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics/",
+          "discussion": "https://news.ycombinator.com/item?id=50990663",
+          "score": 174,
+          "comments": 46
         },
         {
-          "title": "We Still Need to Memorise",
-          "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-          "discussion": "https://news.ycombinator.com/item?id=50945257",
-          "score": 80,
-          "comments": 43
+          "title": "The Anti-Singularity",
+          "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+          "discussion": "https://news.ycombinator.com/item?id=50991498",
+          "score": 87,
+          "comments": 40
         },
         {
-          "title": "The reconstructed Simula 1986 standard is now available",
-          "url": "https://news.ycombinator.com/item?id=50929628",
-          "discussion": "https://news.ycombinator.com/item?id=50929628",
-          "score": 102,
-          "comments": 8
+          "title": "Darktable 5.8.0 Released",
+          "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+          "discussion": "https://news.ycombinator.com/item?id=50991037",
+          "score": 108,
+          "comments": 35
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-20 13:17 UTC",
+      "fetched_at": "2026-12-21 16:51 UTC",
       "data": [
         {
-          "title": "Can you prove why your AI declined a customer?",
-          "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+          "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+          "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
           "minutes": 4
         },
         {
-          "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-          "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-          "minutes": 6
+          "title": "The Third Cup: My Build Passed, My First Video Didn't",
+          "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+          "minutes": 5
         },
         {
-          "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
-          "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
-          "minutes": 2
+          "title": "How many more records a memory-tight Ruby container can hold now",
+          "url": "https://dev.to/alexgeorgiev17/how-many-more-records-a-memory-tight-ruby-container-can-hold-now-5djd",
+          "minutes": 8
         },
         {
-          "title": "Show me your open-source project (Second Edition)",
-          "url": "https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209",
+          "title": "The Model Had a Hunch. I Had an If Statement.",
+          "url": "https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4",
           "minutes": 3
         },
         {
-          "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
-          "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
-          "minutes": 2
+          "title": "OpenAI Agents EIM1 Incident: Goal Drift, Sandbox Forwarding, and a Silent Monitor",
+          "url": "https://dev.to/axrisi/openai-agents-eim1-incident-goal-drift-sandbox-forwarding-and-a-silent-monitor-25d5",
+          "minutes": 7
         }
       ]
     }

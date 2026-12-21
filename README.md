@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-20.md)
+[Open today's full issue →](digests/2026/12/2026-12-21.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [NoteSpace](https://github.com/Mr-Amir-Al-Rashayda/NoteSpace)
+### [P2](https://github.com/Mr-Amir-Al-Rashayda/P2)
 
-Android notes app with user-scoped SQLite storage, search, tags, favorites and email sharing. Java, AndroidX and Material 3.
+Explore the source and documentation for this project.
 
-**Stack:** Java · **Stars:** 0
+**Stack:** Not reported · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Parallel-Word-Frequency-Analysis](https://github.com/Mr-Amir-Al-Rashayda/Parallel-Word-Frequency-Analysis). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — 124 points · [47 comments](https://news.ycombinator.com/item?id=50976255)
-- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) — 129 points · [71 comments](https://news.ycombinator.com/item?id=50975131)
-- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) — 255 points · [64 comments](https://news.ycombinator.com/item?id=50974454)
-- [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt) — 80 points · [43 comments](https://news.ycombinator.com/item?id=50945257)
-- [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628) — 102 points · [8 comments](https://news.ycombinator.com/item?id=50929628)
+- [Anthropic Wants to End Humanity's Good Fortunes](https://simmsreeve.com/blog/lucky/) — 515 points · [213 comments](https://news.ycombinator.com/item?id=50991352)
+- [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — 59 points · [17 comments](https://news.ycombinator.com/item?id=50992330)
+- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) — 174 points · [46 comments](https://news.ycombinator.com/item?id=50990663)
+- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) — 87 points · [40 comments](https://news.ycombinator.com/item?id=50991498)
+- [Darktable 5.8.0 Released](https://www.darktable.org/2026/12/darktable-5.8.0-released/) — 108 points · [35 comments](https://news.ycombinator.com/item?id=50991037)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Can you prove why your AI declined a customer?](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00) · 4 min read
-- [Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead](https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb) · 6 min read
-- [Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)](https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h) · 2 min read
-- [Show me your open-source project (Second Edition)](https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209) · 3 min read
-- [What's the biggest project you've ever built based on Lines of Code (LOC)?](https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii) · 2 min read
+- [12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language](https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h) · 4 min read
+- [The Third Cup: My Build Passed, My First Video Didn't](https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc) · 5 min read
+- [How many more records a memory-tight Ruby container can hold now](https://dev.to/alexgeorgiev17/how-many-more-records-a-memory-tight-ruby-container-can-hold-now-5djd) · 8 min read
+- [The Model Had a Hunch. I Had an If Statement.](https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4) · 3 min read
+- [OpenAI Agents EIM1 Incident: Goal Drift, Sandbox Forwarding, and a Silent Monitor](https://dev.to/axrisi/openai-agents-eim1-incident-goal-drift-sandbox-forwarding-and-a-silent-monitor-25d5) · 7 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-20 13:17 UTC |
-| hacker_news | live | 2026-12-20 13:17 UTC |
-| dev | live | 2026-12-20 13:17 UTC |
+| github | live | 2026-12-21 16:51 UTC |
+| hacker_news | live | 2026-12-21 16:51 UTC |
+| dev | live | 2026-12-21 16:51 UTC |
 
 ## How it works
 
