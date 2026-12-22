@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-21.md)
+[Open today's full issue →](digests/2026/12/2026-12-22.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [P2](https://github.com/Mr-Amir-Al-Rashayda/P2)
+### [package-delivery-optimizer](https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer)
 
-Explore the source and documentation for this project.
+Capacity-safe package routing with simulated annealing and a genetic algorithm, seeded experiments, regression tests and an offline route explorer. ENCS3340 project.
 
-**Stack:** Not reported · **Stars:** 0
+**Stack:** Python · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Parallel-Word-Frequency-Analysis](https://github.com/Mr-Amir-Al-Rashayda/Parallel-Word-Frequency-Analysis). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [pruebaRep](https://github.com/Mr-Amir-Al-Rashayda/pruebaRep). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Anthropic Wants to End Humanity's Good Fortunes](https://simmsreeve.com/blog/lucky/) — 515 points · [213 comments](https://news.ycombinator.com/item?id=50991352)
-- [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) — 59 points · [17 comments](https://news.ycombinator.com/item?id=50992330)
-- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) — 174 points · [46 comments](https://news.ycombinator.com/item?id=50990663)
-- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) — 87 points · [40 comments](https://news.ycombinator.com/item?id=50991498)
-- [Darktable 5.8.0 Released](https://www.darktable.org/2026/12/darktable-5.8.0-released/) — 108 points · [35 comments](https://news.ycombinator.com/item?id=50991037)
+- [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) — 130 points · [67 comments](https://news.ycombinator.com/item?id=51006486)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) — 1193 points · [333 comments](https://news.ycombinator.com/item?id=51002442)
+- [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764) — 84 points · [9 comments](https://news.ycombinator.com/item?id=51006911)
+- [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/) — 187 points · [89 comments](https://news.ycombinator.com/item?id=51005157)
+- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) — 800 points · [346 comments](https://news.ycombinator.com/item?id=51004044)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language](https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h) · 4 min read
-- [The Third Cup: My Build Passed, My First Video Didn't](https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc) · 5 min read
-- [How many more records a memory-tight Ruby container can hold now](https://dev.to/alexgeorgiev17/how-many-more-records-a-memory-tight-ruby-container-can-hold-now-5djd) · 8 min read
-- [The Model Had a Hunch. I Had an If Statement.](https://dev.to/copyleftdev/the-model-had-a-hunch-i-had-an-if-statement-39a4) · 3 min read
-- [OpenAI Agents EIM1 Incident: Goal Drift, Sandbox Forwarding, and a Silent Monitor](https://dev.to/axrisi/openai-agents-eim1-incident-goal-drift-sandbox-forwarding-and-a-silent-monitor-25d5) · 7 min read
+- [ReptClip got a browser extension. No more Ctrl+C &amp; Ctrl+V. 🦎](https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib) · 2 min read
+- [My first core dump, caused by one word](https://dev.to/yashksaini/my-first-core-dump-caused-by-one-word-2mpo) · 8 min read
+- [Homebrew Bash segfaults in subshells when LANG is unset on macOS](https://dev.to/puritanic/homebrew-bash-segfaults-in-subshells-when-lang-is-unset-on-macos-c7j) · 6 min read
+- [Cometflow Code IDE: Built for Developers, By Developers — Let's Build It Together](https://dev.to/pratyush_ranjan_roul/cometflow-code-ide-built-for-developers-by-developers-lets-build-it-together-43on) · 2 min read
+- [Timing Git's new way to fold commits against the old one](https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848) · 6 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-21 16:51 UTC |
-| hacker_news | live | 2026-12-21 16:51 UTC |
-| dev | live | 2026-12-21 16:51 UTC |
+| github | live | 2026-12-22 14:58 UTC |
+| hacker_news | live | 2026-12-22 14:58 UTC |
+| dev | live | 2026-12-22 14:58 UTC |
 
 ## How it works
 
