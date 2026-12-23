@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-22 14:58 UTC",
+      "fetched_at": "2026-12-23 14:52 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-21T16:51:34Z"
+          "pushed_at": "2026-12-22T22:09:39Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -136,7 +136,7 @@
           "description": "Capacity-safe package routing with simulated annealing and a genetic algorithm, seeded experiments, regression tests and an offline route explorer. ENCS3340 project.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-10T19:21:52Z"
+          "pushed_at": "2026-12-22T21:59:57Z"
         },
         {
           "name": "Palestinian-District-Data-Management",
@@ -184,72 +184,72 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-22 14:58 UTC",
+      "fetched_at": "2026-12-23 14:52 UTC",
       "data": [
         {
-          "title": "Linux on Apple Silicon M1-M6",
-          "url": "https://aurorasilicon.org/",
-          "discussion": "https://news.ycombinator.com/item?id=51006486",
-          "score": 130,
-          "comments": 67
+          "title": "Undocumented Hacker News Features",
+          "url": "https://github.com/minimaxir/hacker-news-undocumented",
+          "discussion": "https://news.ycombinator.com/item?id=51022690",
+          "score": 157,
+          "comments": 55
         },
         {
-          "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-          "discussion": "https://news.ycombinator.com/item?id=51002442",
-          "score": 1193,
-          "comments": 333
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "discussion": "https://news.ycombinator.com/item?id=51022963",
+          "score": 47,
+          "comments": 12
         },
         {
-          "title": "Endometriosis: A Cancer-Like Phenomenon",
-          "url": "https://www.intechopen.com/chapters/1241764",
-          "discussion": "https://news.ycombinator.com/item?id=51006911",
-          "score": 84,
-          "comments": 9
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "url": "https://news.ycombinator.com/item?id=51019938",
+          "discussion": "https://news.ycombinator.com/item?id=51019938",
+          "score": 941,
+          "comments": 358
         },
         {
-          "title": "Bosch launches official heat pump APIs for local and remote access",
-          "url": "https://developer.bosch-homecomfortgroup.com/",
-          "discussion": "https://news.ycombinator.com/item?id=51005157",
-          "score": 187,
-          "comments": 89
+          "title": "Companies Race to Make Their Cochlear Implants Invisible",
+          "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+          "discussion": "https://news.ycombinator.com/item?id=51022222",
+          "score": 32,
+          "comments": 8
         },
         {
-          "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-          "url": "https://news.ycombinator.com/item?id=51004044",
-          "discussion": "https://news.ycombinator.com/item?id=51004044",
-          "score": 800,
-          "comments": 346
+          "title": "Moonshot Kimi 3.2 Flash",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "discussion": "https://news.ycombinator.com/item?id=51019176",
+          "score": 288,
+          "comments": 90
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-22 14:58 UTC",
+      "fetched_at": "2026-12-23 14:52 UTC",
       "data": [
         {
-          "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
-          "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
-          "minutes": 2
+          "title": "I run four agents from four files. Here is every line of the setup.",
+          "url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
+          "minutes": 14
         },
         {
-          "title": "My first core dump, caused by one word",
-          "url": "https://dev.to/yashksaini/my-first-core-dump-caused-by-one-word-2mpo",
-          "minutes": 8
-        },
-        {
-          "title": "Homebrew Bash segfaults in subshells when LANG is unset on macOS",
-          "url": "https://dev.to/puritanic/homebrew-bash-segfaults-in-subshells-when-lang-is-unset-on-macos-c7j",
+          "title": "The 30 seconds Compose made me wait for an already-fine container",
+          "url": "https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3",
           "minutes": 6
         },
         {
-          "title": "Cometflow Code IDE: Built for Developers, By Developers — Let's Build It Together",
-          "url": "https://dev.to/pratyush_ranjan_roul/cometflow-code-ide-built-for-developers-by-developers-lets-build-it-together-43on",
-          "minutes": 2
+          "title": "Linting Swift catch blocks that log a cancelled task as a failure",
+          "url": "https://dev.to/puritanic/linting-swift-catch-blocks-that-log-a-cancelled-task-as-a-failure-3249",
+          "minutes": 5
         },
         {
-          "title": "Timing Git's new way to fold commits against the old one",
-          "url": "https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848",
+          "title": "Claude Opus 5.6 Safeguards: Tokenizer Blocks, API Fallbacks & MITNC",
+          "url": "https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe",
+          "minutes": 11
+        },
+        {
+          "title": "Telling whether an iCloud file is downloaded without downloading it",
+          "url": "https://dev.to/puritanic/telling-whether-an-icloud-file-is-downloaded-without-downloading-it-4o6p",
           "minutes": 6
         }
       ]

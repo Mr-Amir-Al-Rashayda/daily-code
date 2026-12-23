@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-22.md)
+[Open today's full issue →](digests/2026/12/2026-12-23.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [package-delivery-optimizer](https://github.com/Mr-Amir-Al-Rashayda/package-delivery-optimizer)
+### [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management)
 
-Capacity-safe package routing with simulated annealing and a genetic algorithm, seeded experiments, regression tests and an offline route explorer. ENCS3340 project.
+Explore the source and documentation for this project.
 
-**Stack:** Python · **Stars:** 0
+**Stack:** C · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [pruebaRep](https://github.com/Mr-Amir-Al-Rashayda/pruebaRep). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [-6-bit-Signed-Unsigned-Comparator-in-Verilog](https://github.com/Mr-Amir-Al-Rashayda/-6-bit-Signed-Unsigned-Comparator-in-Verilog). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) — 130 points · [67 comments](https://news.ycombinator.com/item?id=51006486)
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) — 1193 points · [333 comments](https://news.ycombinator.com/item?id=51002442)
-- [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764) — 84 points · [9 comments](https://news.ycombinator.com/item?id=51006911)
-- [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/) — 187 points · [89 comments](https://news.ycombinator.com/item?id=51005157)
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) — 800 points · [346 comments](https://news.ycombinator.com/item?id=51004044)
+- [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented) — 157 points · [55 comments](https://news.ycombinator.com/item?id=51022690)
+- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) — 47 points · [12 comments](https://news.ycombinator.com/item?id=51022963)
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) — 941 points · [358 comments](https://news.ycombinator.com/item?id=51019938)
+- [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device) — 32 points · [8 comments](https://news.ycombinator.com/item?id=51022222)
+- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) — 288 points · [90 comments](https://news.ycombinator.com/item?id=51019176)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [ReptClip got a browser extension. No more Ctrl+C &amp; Ctrl+V. 🦎](https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib) · 2 min read
-- [My first core dump, caused by one word](https://dev.to/yashksaini/my-first-core-dump-caused-by-one-word-2mpo) · 8 min read
-- [Homebrew Bash segfaults in subshells when LANG is unset on macOS](https://dev.to/puritanic/homebrew-bash-segfaults-in-subshells-when-lang-is-unset-on-macos-c7j) · 6 min read
-- [Cometflow Code IDE: Built for Developers, By Developers — Let's Build It Together](https://dev.to/pratyush_ranjan_roul/cometflow-code-ide-built-for-developers-by-developers-lets-build-it-together-43on) · 2 min read
-- [Timing Git's new way to fold commits against the old one](https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848) · 6 min read
+- [I run four agents from four files. Here is every line of the setup.](https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og) · 14 min read
+- [The 30 seconds Compose made me wait for an already-fine container](https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3) · 6 min read
+- [Linting Swift catch blocks that log a cancelled task as a failure](https://dev.to/puritanic/linting-swift-catch-blocks-that-log-a-cancelled-task-as-a-failure-3249) · 5 min read
+- [Claude Opus 5.6 Safeguards: Tokenizer Blocks, API Fallbacks &amp; MITNC](https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe) · 11 min read
+- [Telling whether an iCloud file is downloaded without downloading it](https://dev.to/puritanic/telling-whether-an-icloud-file-is-downloaded-without-downloading-it-4o6p) · 6 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-22 14:58 UTC |
-| hacker_news | live | 2026-12-22 14:58 UTC |
-| dev | live | 2026-12-22 14:58 UTC |
+| github | live | 2026-12-23 14:52 UTC |
+| hacker_news | live | 2026-12-23 14:52 UTC |
+| dev | live | 2026-12-23 14:52 UTC |
 
 ## How it works
 
