@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-23.md)
+[Open today's full issue →](digests/2026/12/2026-12-24.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management)
+### [Parallel-Word-Frequency-Analysis](https://github.com/Mr-Amir-Al-Rashayda/Parallel-Word-Frequency-Analysis)
 
 Explore the source and documentation for this project.
 
-**Stack:** C · **Stars:** 0
+**Stack:** Not reported · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [-6-bit-Signed-Unsigned-Comparator-in-Verilog](https://github.com/Mr-Amir-Al-Rashayda/-6-bit-Signed-Unsigned-Comparator-in-Verilog). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Asal-Backend-Tasks](https://github.com/Mr-Amir-Al-Rashayda/Asal-Backend-Tasks). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented) — 157 points · [55 comments](https://news.ycombinator.com/item?id=51022690)
-- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) — 47 points · [12 comments](https://news.ycombinator.com/item?id=51022963)
-- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) — 941 points · [358 comments](https://news.ycombinator.com/item?id=51019938)
-- [Companies Race to Make Their Cochlear Implants Invisible](https://spectrum.ieee.org/fully-implantable-cochlear-implant-device) — 32 points · [8 comments](https://news.ycombinator.com/item?id=51022222)
-- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) — 288 points · [90 comments](https://news.ycombinator.com/item?id=51019176)
+- [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) — 687 points · [319 comments](https://news.ycombinator.com/item?id=51036197)
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) — 437 points · [267 comments](https://news.ycombinator.com/item?id=51036170)
+- [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) — 385 points · [59 comments](https://news.ycombinator.com/item?id=51036267)
+- [Loyal Puli 1.5](https://loyal.ai/puli1.5) — 35 points · [12 comments](https://news.ycombinator.com/item?id=51037432)
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) — 522 points · [252 comments](https://news.ycombinator.com/item?id=51033885)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [I run four agents from four files. Here is every line of the setup.](https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og) · 14 min read
-- [The 30 seconds Compose made me wait for an already-fine container](https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3) · 6 min read
-- [Linting Swift catch blocks that log a cancelled task as a failure](https://dev.to/puritanic/linting-swift-catch-blocks-that-log-a-cancelled-task-as-a-failure-3249) · 5 min read
-- [Claude Opus 5.6 Safeguards: Tokenizer Blocks, API Fallbacks &amp; MITNC](https://dev.to/axrisi/claude-opus-56-safeguards-tokenizer-blocks-api-fallbacks-mitnc-16fe) · 11 min read
-- [Telling whether an iCloud file is downloaded without downloading it](https://dev.to/puritanic/telling-whether-an-icloud-file-is-downloaded-without-downloading-it-4o6p) · 6 min read
+- [How I made a Python file locker that fights back](https://dev.to/startupcafe/how-i-made-a-python-file-locker-that-fights-back-3gd8) · 4 min read
+- [When a SwiftUI container identifier replaces its buttons' identifiers](https://dev.to/puritanic/when-a-swiftui-container-identifier-replaces-its-buttons-identifiers-3e78) · 5 min read
+- [Your Agent Gets Dumber at a Specific Turn. Here's How to Find It.](https://dev.to/debashish_ghosal/your-agent-gets-dumber-at-a-specific-turn-heres-how-to-find-it-5ajj) · 3 min read
+- [Prompt injection in AI agents: PewDiePie's Odysseus RCE explained](https://dev.to/axrisi/prompt-injection-in-ai-agents-pewdiepies-odysseus-rce-explained-4cpd) · 8 min read
+- [When Core Data raises an optimistic-locking conflict](https://dev.to/puritanic/when-core-data-raises-an-optimistic-locking-conflict-2jnk) · 7 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-23 14:52 UTC |
-| hacker_news | live | 2026-12-23 14:52 UTC |
-| dev | live | 2026-12-23 14:52 UTC |
+| github | live | 2026-12-24 14:49 UTC |
+| hacker_news | live | 2026-12-24 14:49 UTC |
+| dev | live | 2026-12-24 14:49 UTC |
 
 ## How it works
 
