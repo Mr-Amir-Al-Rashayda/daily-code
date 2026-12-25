@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-24 14:49 UTC",
+      "fetched_at": "2026-12-25 14:45 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-23T14:52:43Z"
+          "pushed_at": "2026-12-24T14:49:47Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -184,73 +184,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-24 14:49 UTC",
+      "fetched_at": "2026-12-25 14:45 UTC",
       "data": [
         {
-          "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-          "discussion": "https://news.ycombinator.com/item?id=51036197",
-          "score": 687,
-          "comments": 319
+          "title": "The Grug Brained Developer",
+          "url": "https://grugbrain.dev/",
+          "discussion": "https://news.ycombinator.com/item?id=51049398",
+          "score": 137,
+          "comments": 40
         },
         {
-          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "discussion": "https://news.ycombinator.com/item?id=51036170",
-          "score": 437,
-          "comments": 267
+          "title": "Ruby 4.1.0 Released",
+          "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+          "discussion": "https://news.ycombinator.com/item?id=51049178",
+          "score": 98,
+          "comments": 18
         },
         {
-          "title": "Meta Glasses Banned in the Netherlands",
-          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-          "discussion": "https://news.ycombinator.com/item?id=51036267",
-          "score": 385,
-          "comments": 59
+          "title": "KFC Japan breach exposes up to 17.45M app accounts",
+          "url": "https://japan.kfc.co.jp/news_release/8208",
+          "discussion": "https://news.ycombinator.com/item?id=51048325",
+          "score": 76,
+          "comments": 24
         },
         {
-          "title": "Loyal Puli 1.5",
-          "url": "https://loyal.ai/puli1.5",
-          "discussion": "https://news.ycombinator.com/item?id=51037432",
-          "score": 35,
-          "comments": 12
+          "title": "Opus disagreed with my decisions changed my project and lied about it",
+          "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+          "discussion": "https://news.ycombinator.com/item?id=51048937",
+          "score": 250,
+          "comments": 84
         },
         {
-          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-          "url": "https://www.fermionresearch.com/research/neutrino-2/",
-          "discussion": "https://news.ycombinator.com/item?id=51033885",
-          "score": 522,
-          "comments": 252
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "discussion": "https://news.ycombinator.com/item?id=51027595",
+          "score": 1756,
+          "comments": 618
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-24 14:49 UTC",
+      "fetched_at": "2026-12-25 14:45 UTC",
       "data": [
         {
-          "title": "How I made a Python file locker that fights back",
-          "url": "https://dev.to/startupcafe/how-i-made-a-python-file-locker-that-fights-back-3gd8",
+          "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+          "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+          "minutes": 7
+        },
+        {
+          "title": "AI Dev: Specs Don't Work",
+          "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+          "minutes": 7
+        },
+        {
+          "title": "We're Using StoreString on the Wire Here",
+          "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+          "minutes": 6
+        },
+        {
+          "title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
+          "url": "https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj",
           "minutes": 4
         },
         {
-          "title": "When a SwiftUI container identifier replaces its buttons' identifiers",
-          "url": "https://dev.to/puritanic/when-a-swiftui-container-identifier-replaces-its-buttons-identifiers-3e78",
-          "minutes": 5
-        },
-        {
-          "title": "Your Agent Gets Dumber at a Specific Turn. Here's How to Find It.",
-          "url": "https://dev.to/debashish_ghosal/your-agent-gets-dumber-at-a-specific-turn-heres-how-to-find-it-5ajj",
-          "minutes": 3
-        },
-        {
-          "title": "Prompt injection in AI agents: PewDiePie's Odysseus RCE explained",
-          "url": "https://dev.to/axrisi/prompt-injection-in-ai-agents-pewdiepies-odysseus-rce-explained-4cpd",
-          "minutes": 8
-        },
-        {
-          "title": "When Core Data raises an optimistic-locking conflict",
-          "url": "https://dev.to/puritanic/when-core-data-raises-an-optimistic-locking-conflict-2jnk",
-          "minutes": 7
+          "title": "AI Wrote 33.5% of My Backend. Am I Actually Shipping Faster?",
+          "url": "https://dev.to/frezyx/ai-wrote-335-of-my-backend-am-i-actually-shipping-faster-3lb9",
+          "minutes": 6
         }
       ]
     }

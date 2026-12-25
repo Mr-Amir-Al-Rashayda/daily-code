@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-24.md)
+[Open today's full issue →](digests/2026/12/2026-12-25.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Parallel-Word-Frequency-Analysis](https://github.com/Mr-Amir-Al-Rashayda/Parallel-Word-Frequency-Analysis)
+### [pruebaRep](https://github.com/Mr-Amir-Al-Rashayda/pruebaRep)
 
 Explore the source and documentation for this project.
 
-**Stack:** Not reported · **Stars:** 0
+**Stack:** Java · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Asal-Backend-Tasks](https://github.com/Mr-Amir-Al-Rashayda/Asal-Backend-Tasks). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [AVL-Tree-and-Hash-Table](https://github.com/Mr-Amir-Al-Rashayda/AVL-Tree-and-Hash-Table). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) — 687 points · [319 comments](https://news.ycombinator.com/item?id=51036197)
-- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) — 437 points · [267 comments](https://news.ycombinator.com/item?id=51036170)
-- [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) — 385 points · [59 comments](https://news.ycombinator.com/item?id=51036267)
-- [Loyal Puli 1.5](https://loyal.ai/puli1.5) — 35 points · [12 comments](https://news.ycombinator.com/item?id=51037432)
-- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) — 522 points · [252 comments](https://news.ycombinator.com/item?id=51033885)
+- [The Grug Brained Developer](https://grugbrain.dev/) — 137 points · [40 comments](https://news.ycombinator.com/item?id=51049398)
+- [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/) — 98 points · [18 comments](https://news.ycombinator.com/item?id=51049178)
+- [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) — 76 points · [24 comments](https://news.ycombinator.com/item?id=51048325)
+- [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847) — 250 points · [84 comments](https://news.ycombinator.com/item?id=51048937)
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — 1756 points · [618 comments](https://news.ycombinator.com/item?id=51027595)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [How I made a Python file locker that fights back](https://dev.to/startupcafe/how-i-made-a-python-file-locker-that-fights-back-3gd8) · 4 min read
-- [When a SwiftUI container identifier replaces its buttons' identifiers](https://dev.to/puritanic/when-a-swiftui-container-identifier-replaces-its-buttons-identifiers-3e78) · 5 min read
-- [Your Agent Gets Dumber at a Specific Turn. Here's How to Find It.](https://dev.to/debashish_ghosal/your-agent-gets-dumber-at-a-specific-turn-heres-how-to-find-it-5ajj) · 3 min read
-- [Prompt injection in AI agents: PewDiePie's Odysseus RCE explained](https://dev.to/axrisi/prompt-injection-in-ai-agents-pewdiepies-odysseus-rce-explained-4cpd) · 8 min read
-- [When Core Data raises an optimistic-locking conflict](https://dev.to/puritanic/when-core-data-raises-an-optimistic-locking-conflict-2jnk) · 7 min read
+- [Elon Musk's Advice on Learning Finally Made Sense to Me.](https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh) · 7 min read
+- [AI Dev: Specs Don't Work](https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d) · 7 min read
+- [We're Using StoreString on the Wire Here](https://dev.to/gde/were-using-storestring-on-the-wire-here-1051) · 6 min read
+- [The Third Cup: Stop-Motion All-Nighters vs. Chapter 3](https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj) · 4 min read
+- [AI Wrote 33.5% of My Backend. Am I Actually Shipping Faster?](https://dev.to/frezyx/ai-wrote-335-of-my-backend-am-i-actually-shipping-faster-3lb9) · 6 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-24 14:49 UTC |
-| hacker_news | live | 2026-12-24 14:49 UTC |
-| dev | live | 2026-12-24 14:49 UTC |
+| github | live | 2026-12-25 14:45 UTC |
+| hacker_news | live | 2026-12-25 14:45 UTC |
+| dev | live | 2026-12-25 14:45 UTC |
 
 ## How it works
 
