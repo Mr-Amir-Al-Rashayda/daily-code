@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-25.md)
+[Open today's full issue →](digests/2026/12/2026-12-26.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [pruebaRep](https://github.com/Mr-Amir-Al-Rashayda/pruebaRep)
+### [Shell-Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Shell-Medical-Test-Management-System)
 
-Explore the source and documentation for this project.
+Shell-based coursework for storing, searching and managing laboratory test records from the command line.
 
-**Stack:** Java · **Stars:** 0
+**Stack:** Shell · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [AVL-Tree-and-Hash-Table](https://github.com/Mr-Amir-Al-Rashayda/AVL-Tree-and-Hash-Table). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Course-Prerequisite-Planner-and-Campus-Route-Finder](https://github.com/Mr-Amir-Al-Rashayda/Course-Prerequisite-Planner-and-Campus-Route-Finder). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [The Grug Brained Developer](https://grugbrain.dev/) — 137 points · [40 comments](https://news.ycombinator.com/item?id=51049398)
-- [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/) — 98 points · [18 comments](https://news.ycombinator.com/item?id=51049178)
-- [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) — 76 points · [24 comments](https://news.ycombinator.com/item?id=51048325)
-- [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847) — 250 points · [84 comments](https://news.ycombinator.com/item?id=51048937)
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — 1756 points · [618 comments](https://news.ycombinator.com/item?id=51027595)
+- [Simpler, Faster, Alternative to Nix](https://namios.dev/#) — 52 points · [19 comments](https://news.ycombinator.com/item?id=51060641)
+- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) — 120 points · [22 comments](https://news.ycombinator.com/item?id=51059526)
+- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) — 1268 points · [443 comments](https://news.ycombinator.com/item?id=51052051)
+- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) — 499 points · [746 comments](https://news.ycombinator.com/item?id=51053147)
+- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) — 640 points · [552 comments](https://news.ycombinator.com/item?id=51054158)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Elon Musk's Advice on Learning Finally Made Sense to Me.](https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh) · 7 min read
-- [AI Dev: Specs Don't Work](https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d) · 7 min read
-- [We're Using StoreString on the Wire Here](https://dev.to/gde/were-using-storestring-on-the-wire-here-1051) · 6 min read
 - [The Third Cup: Stop-Motion All-Nighters vs. Chapter 3](https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj) · 4 min read
-- [AI Wrote 33.5% of My Backend. Am I Actually Shipping Faster?](https://dev.to/frezyx/ai-wrote-335-of-my-backend-am-i-actually-shipping-faster-3lb9) · 6 min read
+- [When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd) · 3 min read
+- [Fixing "can't find crate" for Rust proc macros on macOS 27](https://dev.to/puritanic/fixing-cant-find-crate-for-rust-proc-macros-on-macos-27-14oj) · 4 min read
+- [4.6 GB of Scratch Buffers I Could Have Rented](https://dev.to/ssukhpinder/46-gb-of-scratch-buffers-i-could-have-rented-24ci) · 5 min read
+- [Why your orchestration layer needs a task ledger, not just a message queue](https://dev.to/alex_aslam/why-your-orchestration-layer-needs-a-task-ledger-not-just-a-message-queue-edj) · 7 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-25 14:45 UTC |
-| hacker_news | live | 2026-12-25 14:45 UTC |
-| dev | live | 2026-12-25 14:45 UTC |
+| github | live | 2026-12-26 14:09 UTC |
+| hacker_news | live | 2026-12-26 14:09 UTC |
+| dev | live | 2026-12-26 14:09 UTC |
 
 ## How it works
 
