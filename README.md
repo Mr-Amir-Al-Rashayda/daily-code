@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-26.md)
+[Open today's full issue →](digests/2026/12/2026-12-27.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Shell-Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Shell-Medical-Test-Management-System)
+### [ecg-qrs-detector](https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector)
 
-Shell-based coursework for storing, searching and managing laboratory test records from the command line.
+Offline ECG QRS detection with a Pan-Tompkins-inspired DSP pipeline, separate-fit NLMS classifier, held-out MIT-BIH evaluation, plots and regression tests.
 
-**Stack:** Shell · **Stars:** 0
+**Stack:** Python · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Course-Prerequisite-Planner-and-Campus-Route-Finder](https://github.com/Mr-Amir-Al-Rashayda/Course-Prerequisite-Planner-and-Campus-Route-Finder). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [CPU-Scheduler-Simulation](https://github.com/Mr-Amir-Al-Rashayda/CPU-Scheduler-Simulation). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Simpler, Faster, Alternative to Nix](https://namios.dev/#) — 52 points · [19 comments](https://news.ycombinator.com/item?id=51060641)
-- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) — 120 points · [22 comments](https://news.ycombinator.com/item?id=51059526)
-- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) — 1268 points · [443 comments](https://news.ycombinator.com/item?id=51052051)
-- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) — 499 points · [746 comments](https://news.ycombinator.com/item?id=51053147)
-- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) — 640 points · [552 comments](https://news.ycombinator.com/item?id=51054158)
+- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) — 196 points · [55 comments](https://news.ycombinator.com/item?id=51072633)
+- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) — 176 points · [74 comments](https://news.ycombinator.com/item?id=51072336)
+- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) — 190 points · [39 comments](https://news.ycombinator.com/item?id=51071146)
+- [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement) — 100 points · [37 comments](https://news.ycombinator.com/item?id=51035710)
+- [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) — 431 points · [31 comments](https://news.ycombinator.com/item?id=51065904)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [The Third Cup: Stop-Motion All-Nighters vs. Chapter 3](https://dev.to/thethirdcup/the-third-cup-stop-motion-all-nighters-vs-chapter-3-2okj) · 4 min read
-- [When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?](https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd) · 3 min read
-- [Fixing "can't find crate" for Rust proc macros on macOS 27](https://dev.to/puritanic/fixing-cant-find-crate-for-rust-proc-macros-on-macos-27-14oj) · 4 min read
-- [4.6 GB of Scratch Buffers I Could Have Rented](https://dev.to/ssukhpinder/46-gb-of-scratch-buffers-i-could-have-rented-24ci) · 5 min read
-- [Why your orchestration layer needs a task ledger, not just a message queue](https://dev.to/alex_aslam/why-your-orchestration-layer-needs-a-task-ledger-not-just-a-message-queue-edj) · 7 min read
+- [What Website Should We Build? We Want to Build Something People Actually Use.](https://dev.to/necoz/what-website-should-we-build-we-want-to-build-something-people-actually-use-bj) · 2 min read
+- [CATMAN: A Little Experiment with Rust and Ratatui 🦀](https://dev.to/bekbrace/catman-a-little-experiment-with-rust-and-ratatui-3bi3) · 1 min read
+- [You Stored the Meeting in UTC. The Government Moved It Anyway 🕰️](https://dev.to/aheadkit/you-stored-the-meeting-in-utc-the-government-moved-it-anyway-165m) · 8 min read
+- [The User Clicked Once. You Charged Them Twice 💳](https://dev.to/aheadkit/the-user-clicked-once-you-charged-them-twice-378f) · 8 min read
+- [I built an MCP server before I knew that's what it was called](https://dev.to/shannonianthe/i-built-an-mcp-server-before-i-knew-thats-what-it-was-called-56lh) · 6 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-26 14:09 UTC |
-| hacker_news | live | 2026-12-26 14:09 UTC |
-| dev | live | 2026-12-26 14:09 UTC |
+| github | live | 2026-12-27 14:33 UTC |
+| hacker_news | live | 2026-12-27 14:33 UTC |
+| dev | live | 2026-12-27 14:33 UTC |
 
 ## How it works
 
