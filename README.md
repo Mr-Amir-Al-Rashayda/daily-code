@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-27.md)
+[Open today's full issue →](digests/2026/12/2026-12-28.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [ecg-qrs-detector](https://github.com/Mr-Amir-Al-Rashayda/ecg-qrs-detector)
+### [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes)
 
-Offline ECG QRS detection with a Pan-Tompkins-inspired DSP pipeline, separate-fit NLMS classifier, held-out MIT-BIH evaluation, plots and regression tests.
+Explore the source and documentation for this project.
 
-**Stack:** Python · **Stars:** 0
+**Stack:** C · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [CPU-Scheduler-Simulation](https://github.com/Mr-Amir-Al-Rashayda/CPU-Scheduler-Simulation). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-](https://github.com/Mr-Amir-Al-Rashayda/Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) — 196 points · [55 comments](https://news.ycombinator.com/item?id=51072633)
-- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) — 176 points · [74 comments](https://news.ycombinator.com/item?id=51072336)
-- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) — 190 points · [39 comments](https://news.ycombinator.com/item?id=51071146)
-- [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement) — 100 points · [37 comments](https://news.ycombinator.com/item?id=51035710)
-- [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) — 431 points · [31 comments](https://news.ycombinator.com/item?id=51065904)
+- [Claymation with Three.js](https://github.com/fournarin/claymation) — 101 points · [12 comments](https://news.ycombinator.com/item?id=51090336)
+- [OpenSSH 10.7](https://www.openssh.org/releasenotes.html) — 337 points · [76 comments](https://news.ycombinator.com/item?id=51087429)
+- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) — 153 points · [20 comments](https://news.ycombinator.com/item?id=51086990)
+- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) — 1000 points · [304 comments](https://news.ycombinator.com/item?id=51086611)
+- [A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html) — 87 points · [38 comments](https://news.ycombinator.com/item?id=51036649)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [What Website Should We Build? We Want to Build Something People Actually Use.](https://dev.to/necoz/what-website-should-we-build-we-want-to-build-something-people-actually-use-bj) · 2 min read
-- [CATMAN: A Little Experiment with Rust and Ratatui 🦀](https://dev.to/bekbrace/catman-a-little-experiment-with-rust-and-ratatui-3bi3) · 1 min read
-- [You Stored the Meeting in UTC. The Government Moved It Anyway 🕰️](https://dev.to/aheadkit/you-stored-the-meeting-in-utc-the-government-moved-it-anyway-165m) · 8 min read
-- [The User Clicked Once. You Charged Them Twice 💳](https://dev.to/aheadkit/the-user-clicked-once-you-charged-them-twice-378f) · 8 min read
-- [I built an MCP server before I knew that's what it was called](https://dev.to/shannonianthe/i-built-an-mcp-server-before-i-knew-thats-what-it-was-called-56lh) · 6 min read
+- [The Third Cup: Uneventful Days](https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac) · 6 min read
+- [Nobody Writes Epitaphs Anymore](https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9) · 2 min read
+- [Fixing slow Swift tests that sleep on ImmediateClock](https://dev.to/puritanic/fixing-slow-swift-tests-that-sleep-on-immediateclock-529k) · 7 min read
+- [JavaScript \`Array.fromAsync\`: Collecting Paginated Streams Without a Manual Loop](https://dev.to/jsmanifest/javascript-arrayfromasync-collecting-paginated-streams-without-a-manual-loop-1ahf) · 10 min read
+- [When SwiftUI's dismiss() closes the test app's window](https://dev.to/puritanic/when-swiftuis-dismiss-closes-the-test-apps-window-2c3d) · 7 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-27 14:33 UTC |
-| hacker_news | live | 2026-12-27 14:33 UTC |
-| dev | live | 2026-12-27 14:33 UTC |
+| github | live | 2026-12-28 17:46 UTC |
+| hacker_news | live | 2026-12-28 17:46 UTC |
+| dev | live | 2026-12-28 17:46 UTC |
 
 ## How it works
 

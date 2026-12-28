@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-27 14:33 UTC",
+      "fetched_at": "2026-12-28 17:46 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-26T14:10:01Z"
+          "pushed_at": "2026-12-27T14:33:10Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -191,73 +191,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-27 14:33 UTC",
+      "fetched_at": "2026-12-28 17:46 UTC",
       "data": [
         {
-          "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-          "url": "https://eprint.iacr.org/2026/3595",
-          "discussion": "https://news.ycombinator.com/item?id=51072633",
-          "score": 196,
-          "comments": 55
+          "title": "Claymation with Three.js",
+          "url": "https://github.com/fournarin/claymation",
+          "discussion": "https://news.ycombinator.com/item?id=51090336",
+          "score": 101,
+          "comments": 12
         },
         {
-          "title": "Asahi Linux Progress Linux 7.4",
-          "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-          "discussion": "https://news.ycombinator.com/item?id=51072336",
-          "score": 176,
-          "comments": 74
+          "title": "OpenSSH 10.7",
+          "url": "https://www.openssh.org/releasenotes.html",
+          "discussion": "https://news.ycombinator.com/item?id=51087429",
+          "score": 337,
+          "comments": 76
         },
         {
-          "title": "Dav1d 1.6.0 Concorde",
-          "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-          "discussion": "https://news.ycombinator.com/item?id=51071146",
-          "score": 190,
-          "comments": 39
+          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+          "discussion": "https://news.ycombinator.com/item?id=51086990",
+          "score": 153,
+          "comments": 20
         },
         {
-          "title": "I spent 4 days trying to fake a human mouse",
-          "url": "https://sylvestre.dev/blog/human-mouse-movement",
-          "discussion": "https://news.ycombinator.com/item?id=51035710",
-          "score": 100,
-          "comments": 37
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "discussion": "https://news.ycombinator.com/item?id=51086611",
+          "score": 1000,
+          "comments": 304
         },
         {
-          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-          "discussion": "https://news.ycombinator.com/item?id=51065904",
-          "score": 431,
-          "comments": 31
+          "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+          "discussion": "https://news.ycombinator.com/item?id=51036649",
+          "score": 87,
+          "comments": 38
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-27 14:33 UTC",
+      "fetched_at": "2026-12-28 17:46 UTC",
       "data": [
         {
-          "title": "What Website Should We Build? We Want to Build Something People Actually Use.",
-          "url": "https://dev.to/necoz/what-website-should-we-build-we-want-to-build-something-people-actually-use-bj",
+          "title": "The Third Cup: Uneventful Days",
+          "url": "https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac",
+          "minutes": 6
+        },
+        {
+          "title": "Nobody Writes Epitaphs Anymore",
+          "url": "https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9",
           "minutes": 2
         },
         {
-          "title": "CATMAN: A Little Experiment with Rust and Ratatui 🦀",
-          "url": "https://dev.to/bekbrace/catman-a-little-experiment-with-rust-and-ratatui-3bi3",
-          "minutes": 1
+          "title": "Fixing slow Swift tests that sleep on ImmediateClock",
+          "url": "https://dev.to/puritanic/fixing-slow-swift-tests-that-sleep-on-immediateclock-529k",
+          "minutes": 7
         },
         {
-          "title": "You Stored the Meeting in UTC. The Government Moved It Anyway 🕰️",
-          "url": "https://dev.to/aheadkit/you-stored-the-meeting-in-utc-the-government-moved-it-anyway-165m",
-          "minutes": 8
+          "title": "JavaScript `Array.fromAsync`: Collecting Paginated Streams Without a Manual Loop",
+          "url": "https://dev.to/jsmanifest/javascript-arrayfromasync-collecting-paginated-streams-without-a-manual-loop-1ahf",
+          "minutes": 10
         },
         {
-          "title": "The User Clicked Once. You Charged Them Twice 💳",
-          "url": "https://dev.to/aheadkit/the-user-clicked-once-you-charged-them-twice-378f",
-          "minutes": 8
-        },
-        {
-          "title": "I built an MCP server before I knew that's what it was called",
-          "url": "https://dev.to/shannonianthe/i-built-an-mcp-server-before-i-knew-thats-what-it-was-called-56lh",
-          "minutes": 6
+          "title": "When SwiftUI's dismiss() closes the test app's window",
+          "url": "https://dev.to/puritanic/when-swiftuis-dismiss-closes-the-test-apps-window-2c3d",
+          "minutes": 7
         }
       ]
     }
