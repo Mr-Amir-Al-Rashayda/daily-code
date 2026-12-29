@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-28.md)
+[Open today's full issue →](digests/2026/12/2026-12-29.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes)
+### [hikayat-alquds](https://github.com/Mr-Amir-Al-Rashayda/hikayat-alquds)
 
-Explore the source and documentation for this project.
+Arabic-first Jerusalem heritage guide and living-memory archive, built with React, NestJS and reviewed-content AI. Team prototype.
 
-**Stack:** C · **Stars:** 0
+**Stack:** TypeScript · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-](https://github.com/Mr-Amir-Al-Rashayda/Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Claymation with Three.js](https://github.com/fournarin/claymation) — 101 points · [12 comments](https://news.ycombinator.com/item?id=51090336)
-- [OpenSSH 10.7](https://www.openssh.org/releasenotes.html) — 337 points · [76 comments](https://news.ycombinator.com/item?id=51087429)
-- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) — 153 points · [20 comments](https://news.ycombinator.com/item?id=51086990)
-- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) — 1000 points · [304 comments](https://news.ycombinator.com/item?id=51086611)
-- [A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html) — 87 points · [38 comments](https://news.ycombinator.com/item?id=51036649)
+- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — 418 points · [239 comments](https://news.ycombinator.com/item?id=51104011)
+- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) — 404 points · [225 comments](https://news.ycombinator.com/item?id=51102198)
+- [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main) — 103 points · [11 comments](https://news.ycombinator.com/item?id=51103319)
+- [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) — 45 points · [19 comments](https://news.ycombinator.com/item?id=51104266)
+- [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) — 104 points · [36 comments](https://news.ycombinator.com/item?id=51104148)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [The Third Cup: Uneventful Days](https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac) · 6 min read
-- [Nobody Writes Epitaphs Anymore](https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9) · 2 min read
-- [Fixing slow Swift tests that sleep on ImmediateClock](https://dev.to/puritanic/fixing-slow-swift-tests-that-sleep-on-immediateclock-529k) · 7 min read
-- [JavaScript \`Array.fromAsync\`: Collecting Paginated Streams Without a Manual Loop](https://dev.to/jsmanifest/javascript-arrayfromasync-collecting-paginated-streams-without-a-manual-loop-1ahf) · 10 min read
-- [When SwiftUI's dismiss() closes the test app's window](https://dev.to/puritanic/when-swiftuis-dismiss-closes-the-test-apps-window-2c3d) · 7 min read
+- [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d) · 4 min read
+- [“The Last Programmer Has Already Been Born.” Is It True?](https://dev.to/united-nations/the-last-programmer-has-already-been-born-is-it-true-12hb) · 4 min read
+- [Coding With AI: The Ideas We Can Finally Afford to Try](https://dev.to/manuelarte/coding-with-ai-the-ideas-we-can-finally-afford-to-try-4e0f) · 5 min read
+- [Claude Desktop umber-finch scanner: what it ran and what stays in CLI](https://dev.to/axrisi/claude-desktop-umber-finch-scanner-what-it-ran-and-what-stays-in-cli-h9h) · 11 min read
+- [AI Coding Tip 047 - Make the AI Show Its Proof](https://dev.to/mcsee/ai-coding-tip-047-make-the-ai-show-its-proof-5a72) · 7 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-28 17:46 UTC |
-| hacker_news | live | 2026-12-28 17:46 UTC |
-| dev | live | 2026-12-28 17:46 UTC |
+| github | live | 2026-12-29 15:45 UTC |
+| hacker_news | live | 2026-12-29 15:45 UTC |
+| dev | live | 2026-12-29 15:45 UTC |
 
 ## How it works
 

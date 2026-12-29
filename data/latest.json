@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-28 17:46 UTC",
+      "fetched_at": "2026-12-29 15:45 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-27T14:33:10Z"
+          "pushed_at": "2026-12-28T17:46:14Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -191,72 +191,72 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-28 17:46 UTC",
+      "fetched_at": "2026-12-29 15:45 UTC",
       "data": [
         {
-          "title": "Claymation with Three.js",
-          "url": "https://github.com/fournarin/claymation",
-          "discussion": "https://news.ycombinator.com/item?id=51090336",
-          "score": 101,
-          "comments": 12
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "discussion": "https://news.ycombinator.com/item?id=51104011",
+          "score": 418,
+          "comments": 239
         },
         {
-          "title": "OpenSSH 10.7",
-          "url": "https://www.openssh.org/releasenotes.html",
-          "discussion": "https://news.ycombinator.com/item?id=51087429",
-          "score": 337,
-          "comments": 76
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "discussion": "https://news.ycombinator.com/item?id=51102198",
+          "score": 404,
+          "comments": 225
         },
         {
-          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-          "discussion": "https://news.ycombinator.com/item?id=51086990",
-          "score": 153,
-          "comments": 20
+          "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+          "url": "https://github.com/constantterm/gln/tree/main",
+          "discussion": "https://news.ycombinator.com/item?id=51103319",
+          "score": 103,
+          "comments": 11
         },
         {
-          "title": "Anthropic is stealing researchers' work and banning their accounts?",
-          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-          "discussion": "https://news.ycombinator.com/item?id=51086611",
-          "score": 1000,
-          "comments": 304
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "url": "https://kantiai.com/",
+          "discussion": "https://news.ycombinator.com/item?id=51104266",
+          "score": 45,
+          "comments": 19
         },
         {
-          "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-          "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-          "discussion": "https://news.ycombinator.com/item?id=51036649",
-          "score": 87,
-          "comments": 38
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "discussion": "https://news.ycombinator.com/item?id=51104148",
+          "score": 104,
+          "comments": 36
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-28 17:46 UTC",
+      "fetched_at": "2026-12-29 15:45 UTC",
       "data": [
         {
-          "title": "The Third Cup: Uneventful Days",
-          "url": "https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac",
-          "minutes": 6
+          "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+          "url": "https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d",
+          "minutes": 4
         },
         {
-          "title": "Nobody Writes Epitaphs Anymore",
-          "url": "https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9",
-          "minutes": 2
+          "title": "“The Last Programmer Has Already Been Born.” Is It True?",
+          "url": "https://dev.to/united-nations/the-last-programmer-has-already-been-born-is-it-true-12hb",
+          "minutes": 4
         },
         {
-          "title": "Fixing slow Swift tests that sleep on ImmediateClock",
-          "url": "https://dev.to/puritanic/fixing-slow-swift-tests-that-sleep-on-immediateclock-529k",
-          "minutes": 7
+          "title": "Coding With AI: The Ideas We Can Finally Afford to Try",
+          "url": "https://dev.to/manuelarte/coding-with-ai-the-ideas-we-can-finally-afford-to-try-4e0f",
+          "minutes": 5
         },
         {
-          "title": "JavaScript `Array.fromAsync`: Collecting Paginated Streams Without a Manual Loop",
-          "url": "https://dev.to/jsmanifest/javascript-arrayfromasync-collecting-paginated-streams-without-a-manual-loop-1ahf",
-          "minutes": 10
+          "title": "Claude Desktop umber-finch scanner: what it ran and what stays in CLI",
+          "url": "https://dev.to/axrisi/claude-desktop-umber-finch-scanner-what-it-ran-and-what-stays-in-cli-h9h",
+          "minutes": 11
         },
         {
-          "title": "When SwiftUI's dismiss() closes the test app's window",
-          "url": "https://dev.to/puritanic/when-swiftuis-dismiss-closes-the-test-apps-window-2c3d",
+          "title": "AI Coding Tip 047 - Make the AI Show Its Proof",
+          "url": "https://dev.to/mcsee/ai-coding-tip-047-make-the-ai-show-its-proof-5a72",
           "minutes": 7
         }
       ]
