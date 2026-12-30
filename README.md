@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-29.md)
+[Open today's full issue →](digests/2026/12/2026-12-30.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [hikayat-alquds](https://github.com/Mr-Amir-Al-Rashayda/hikayat-alquds)
+### [jass-nabd-emergency-orchestration](https://github.com/Mr-Amir-Al-Rashayda/jass-nabd-emergency-orchestration)
 
-Arabic-first Jerusalem heritage guide and living-memory archive, built with React, NestJS and reviewed-content AI. Team prototype.
+MENA Ignite prototype exploring Nokia/CAMARA network APIs with deterministic eligibility checks and human-approved QoD.
 
-**Stack:** TypeScript · **Stars:** 0
+**Stack:** Not reported · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [gsg\_level\_3\_codes](https://github.com/Mr-Amir-Al-Rashayda/gsg_level_3_codes). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — 418 points · [239 comments](https://news.ycombinator.com/item?id=51104011)
-- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) — 404 points · [225 comments](https://news.ycombinator.com/item?id=51102198)
-- [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main) — 103 points · [11 comments](https://news.ycombinator.com/item?id=51103319)
-- [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) — 45 points · [19 comments](https://news.ycombinator.com/item?id=51104266)
-- [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) — 104 points · [36 comments](https://news.ycombinator.com/item?id=51104148)
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) — 660 points · [430 comments](https://news.ycombinator.com/item?id=51090202)
+- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) — 180 points · [106 comments](https://news.ycombinator.com/item?id=51117176)
+- [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color \[video\]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) — 30 points · [6 comments](https://news.ycombinator.com/item?id=51118740)
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) — 1257 points · [557 comments](https://news.ycombinator.com/item?id=51109070)
+- [A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html) — 40 points · [14 comments](https://news.ycombinator.com/item?id=51077779)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [try/catch Not Catching Async Errors? You Hung Up Too Soon](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d) · 4 min read
-- [“The Last Programmer Has Already Been Born.” Is It True?](https://dev.to/united-nations/the-last-programmer-has-already-been-born-is-it-true-12hb) · 4 min read
-- [Coding With AI: The Ideas We Can Finally Afford to Try](https://dev.to/manuelarte/coding-with-ai-the-ideas-we-can-finally-afford-to-try-4e0f) · 5 min read
-- [Claude Desktop umber-finch scanner: what it ran and what stays in CLI](https://dev.to/axrisi/claude-desktop-umber-finch-scanner-what-it-ran-and-what-stays-in-cli-h9h) · 11 min read
-- [AI Coding Tip 047 - Make the AI Show Its Proof](https://dev.to/mcsee/ai-coding-tip-047-make-the-ai-show-its-proof-5a72) · 7 min read
+- [Who’s at Your Table? Come Sit for a While at The Third Cup](https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c) · 3 min read
+- [Token-Efficient Agentic Development — Part 2: Where Are You Wasting Tokens?](https://dev.to/marxon/token-efficient-agentic-development-part-2-where-are-you-wasting-tokens-3efp) · 8 min read
+- [Refreshing a Core Data object when a save relies on an optimistic-locking conflict](https://dev.to/puritanic/refreshing-a-core-data-object-when-a-save-relies-on-an-optimistic-locking-conflict-4lbl) · 8 min read
+- [The Legend of Pascal](https://dev.to/thethirdcup/the-legend-of-pascal-1o7b) · 3 min read
+- [Stop Building Cloud Sync When Users Already Have Dropbox](https://dev.to/tomerbendavid/stop-building-cloud-sync-when-users-already-have-dropbox-3k8b) · 4 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-29 15:45 UTC |
-| hacker_news | live | 2026-12-29 15:45 UTC |
-| dev | live | 2026-12-29 15:45 UTC |
+| github | live | 2026-12-30 15:06 UTC |
+| hacker_news | live | 2026-12-30 15:06 UTC |
+| dev | live | 2026-12-30 15:06 UTC |
 
 ## How it works
 
