@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-30.md)
+[Open today's full issue →](digests/2026/12/2026-12-31.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [jass-nabd-emergency-orchestration](https://github.com/Mr-Amir-Al-Rashayda/jass-nabd-emergency-orchestration)
+### [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System)
 
-MENA Ignite prototype exploring Nokia/CAMARA network APIs with deterministic eligibility checks and human-approved QoD.
+Explore the source and documentation for this project.
 
-**Stack:** Not reported · **Stars:** 0
+**Stack:** Python · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) — 660 points · [430 comments](https://news.ycombinator.com/item?id=51090202)
-- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) — 180 points · [106 comments](https://news.ycombinator.com/item?id=51117176)
-- [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color \[video\]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) — 30 points · [6 comments](https://news.ycombinator.com/item?id=51118740)
-- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) — 1257 points · [557 comments](https://news.ycombinator.com/item?id=51109070)
-- [A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank](https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html) — 40 points · [14 comments](https://news.ycombinator.com/item?id=51077779)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — 883 points · [334 comments](https://news.ycombinator.com/item?id=51130170)
+- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — 25 points · [10 comments](https://news.ycombinator.com/item?id=51133672)
+- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) — 22 points · [8 comments](https://news.ycombinator.com/item?id=51132881)
+- [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) — 104 points · [19 comments](https://news.ycombinator.com/item?id=51131787)
+- [JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/) — 22 points · [18 comments](https://news.ycombinator.com/item?id=51119503)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Who’s at Your Table? Come Sit for a While at The Third Cup](https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c) · 3 min read
-- [Token-Efficient Agentic Development — Part 2: Where Are You Wasting Tokens?](https://dev.to/marxon/token-efficient-agentic-development-part-2-where-are-you-wasting-tokens-3efp) · 8 min read
-- [Refreshing a Core Data object when a save relies on an optimistic-locking conflict](https://dev.to/puritanic/refreshing-a-core-data-object-when-a-save-relies-on-an-optimistic-locking-conflict-4lbl) · 8 min read
-- [The Legend of Pascal](https://dev.to/thethirdcup/the-legend-of-pascal-1o7b) · 3 min read
-- [Stop Building Cloud Sync When Users Already Have Dropbox](https://dev.to/tomerbendavid/stop-building-cloud-sync-when-users-already-have-dropbox-3k8b) · 4 min read
+- [Maybe it's time to stop reading the code?](https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723) · 5 min read
+- [Modern C# Development: Union Types Are Here!](https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e) · 6 min read
+- [My AI Agent Didn't Fall for the Prompt Injection. My Approval Screen Did.](https://dev.to/steve-o/my-ai-agent-didnt-fall-for-the-prompt-injection-my-approval-screen-did-3kcc) · 7 min read
+- [They Say Half the Work of Reporting Is Writing SQL? Then This Is the Productivity Tool](https://dev.to/esproc_spl/they-say-half-the-work-of-reporting-is-writing-sql-then-this-is-the-productivity-tool-3898) · 3 min read
+- [How we rebuilt Last Signal, one press of E at a time](https://dev.to/inushathathsara/how-we-rebuilt-last-signal-one-press-of-e-at-a-time-1d0g) · 6 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-30 15:06 UTC |
-| hacker_news | live | 2026-12-30 15:06 UTC |
-| dev | live | 2026-12-30 15:06 UTC |
+| github | live | 2026-12-31 15:16 UTC |
+| hacker_news | live | 2026-12-31 15:16 UTC |
+| dev | live | 2026-12-31 15:16 UTC |
 
 ## How it works
 

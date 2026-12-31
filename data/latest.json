@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-30 15:06 UTC",
+      "fetched_at": "2026-12-31 15:16 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-29T15:45:54Z"
+          "pushed_at": "2026-12-30T15:06:32Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -191,73 +191,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-30 15:06 UTC",
+      "fetched_at": "2026-12-31 15:16 UTC",
       "data": [
         {
-          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-          "url": "https://news.ycombinator.com/item?id=51090202",
-          "discussion": "https://news.ycombinator.com/item?id=51090202",
-          "score": 660,
-          "comments": 430
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "discussion": "https://news.ycombinator.com/item?id=51130170",
+          "score": 883,
+          "comments": 334
         },
         {
-          "title": "Show HN: Websites that closed for the holidays for security reasons",
-          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-          "discussion": "https://news.ycombinator.com/item?id=51117176",
-          "score": 180,
-          "comments": 106
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "discussion": "https://news.ycombinator.com/item?id=51133672",
+          "score": 25,
+          "comments": 10
         },
         {
-          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-          "discussion": "https://news.ycombinator.com/item?id=51118740",
-          "score": 30,
-          "comments": 6
+          "title": "\"Good Enough\" Local Inference on Mac",
+          "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+          "discussion": "https://news.ycombinator.com/item?id=51132881",
+          "score": 22,
+          "comments": 8
         },
         {
-          "title": "A 26-year-old glibc bug that gives you root without a password",
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-          "discussion": "https://news.ycombinator.com/item?id=51109070",
-          "score": 1257,
-          "comments": 557
+          "title": "Performance Prompts",
+          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+          "discussion": "https://news.ycombinator.com/item?id=51131787",
+          "score": 104,
+          "comments": 19
         },
         {
-          "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-          "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-          "discussion": "https://news.ycombinator.com/item?id=51077779",
-          "score": 40,
-          "comments": 14
+          "title": "JD.com to train 100k engineers to run robots remotely",
+          "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+          "discussion": "https://news.ycombinator.com/item?id=51119503",
+          "score": 22,
+          "comments": 18
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-30 15:06 UTC",
+      "fetched_at": "2026-12-31 15:16 UTC",
       "data": [
         {
-          "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
-          "url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
+          "title": "Maybe it's time to stop reading the code?",
+          "url": "https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723",
+          "minutes": 5
+        },
+        {
+          "title": "Modern C# Development: Union Types Are Here!",
+          "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e",
+          "minutes": 6
+        },
+        {
+          "title": "My AI Agent Didn't Fall for the Prompt Injection. My Approval Screen Did.",
+          "url": "https://dev.to/steve-o/my-ai-agent-didnt-fall-for-the-prompt-injection-my-approval-screen-did-3kcc",
+          "minutes": 7
+        },
+        {
+          "title": "They Say Half the Work of Reporting Is Writing SQL? Then This Is the Productivity Tool",
+          "url": "https://dev.to/esproc_spl/they-say-half-the-work-of-reporting-is-writing-sql-then-this-is-the-productivity-tool-3898",
           "minutes": 3
         },
         {
-          "title": "Token-Efficient Agentic Development — Part 2: Where Are You Wasting Tokens?",
-          "url": "https://dev.to/marxon/token-efficient-agentic-development-part-2-where-are-you-wasting-tokens-3efp",
-          "minutes": 8
-        },
-        {
-          "title": "Refreshing a Core Data object when a save relies on an optimistic-locking conflict",
-          "url": "https://dev.to/puritanic/refreshing-a-core-data-object-when-a-save-relies-on-an-optimistic-locking-conflict-4lbl",
-          "minutes": 8
-        },
-        {
-          "title": "The Legend of Pascal",
-          "url": "https://dev.to/thethirdcup/the-legend-of-pascal-1o7b",
-          "minutes": 3
-        },
-        {
-          "title": "Stop Building Cloud Sync When Users Already Have Dropbox",
-          "url": "https://dev.to/tomerbendavid/stop-building-cloud-sync-when-users-already-have-dropbox-3k8b",
-          "minutes": 4
+          "title": "How we rebuilt Last Signal, one press of E at a time",
+          "url": "https://dev.to/inushathathsara/how-we-rebuilt-last-signal-one-press-of-e-at-a-time-1d0g",
+          "minutes": 6
         }
       ]
     }
