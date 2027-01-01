@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sources": {
     "github": {
       "status": "live",
-      "fetched_at": "2026-12-31 15:16 UTC",
+      "fetched_at": "2027-01-01 15:49 UTC",
       "data": [
         {
           "name": "-6-bit-Signed-Unsigned-Comparator-in-Verilog",
@@ -59,7 +59,7 @@
           "description": "Daily Signal: public API briefings, project spotlights and an evidence-backed AI planning journal.",
           "language": "Python",
           "stargazers_count": 0,
-          "pushed_at": "2026-12-30T15:06:32Z"
+          "pushed_at": "2026-12-31T15:16:15Z"
         },
         {
           "name": "Data-Cleaning-and-Feature-Engineering-for-the-Titanic-Dataset-",
@@ -191,73 +191,73 @@
     },
     "hacker_news": {
       "status": "live",
-      "fetched_at": "2026-12-31 15:16 UTC",
+      "fetched_at": "2027-01-01 15:49 UTC",
       "data": [
         {
-          "title": "Claude Sift Beacon Evidence",
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-          "discussion": "https://news.ycombinator.com/item?id=51130170",
-          "score": 883,
-          "comments": 334
+          "title": "localhost has automatic subdomains",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "discussion": "https://news.ycombinator.com/item?id=51146184",
+          "score": 352,
+          "comments": 72
         },
         {
-          "title": "ChatGPT Desktop uploads local code with training and analytics off",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "discussion": "https://news.ycombinator.com/item?id=51133672",
-          "score": 25,
-          "comments": 10
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "discussion": "https://news.ycombinator.com/item?id=51143884",
+          "score": 828,
+          "comments": 203
         },
         {
-          "title": "\"Good Enough\" Local Inference on Mac",
-          "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-          "discussion": "https://news.ycombinator.com/item?id=51132881",
-          "score": 22,
-          "comments": 8
+          "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "discussion": "https://news.ycombinator.com/item?id=51147543",
+          "score": 26,
+          "comments": 2
         },
         {
-          "title": "Performance Prompts",
-          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-          "discussion": "https://news.ycombinator.com/item?id=51131787",
-          "score": 104,
-          "comments": 19
+          "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+          "url": "https://thelastshelf.org/",
+          "discussion": "https://news.ycombinator.com/item?id=51137492",
+          "score": 842,
+          "comments": 186
         },
         {
-          "title": "JD.com to train 100k engineers to run robots remotely",
-          "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-          "discussion": "https://news.ycombinator.com/item?id=51119503",
-          "score": 22,
-          "comments": 18
+          "title": "Tell HN: You can't ever change your Anthropic email",
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "discussion": "https://news.ycombinator.com/item?id=51145835",
+          "score": 232,
+          "comments": 154
         }
       ]
     },
     "dev": {
       "status": "live",
-      "fetched_at": "2026-12-31 15:16 UTC",
+      "fetched_at": "2027-01-01 15:49 UTC",
       "data": [
         {
-          "title": "Maybe it's time to stop reading the code?",
-          "url": "https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723",
+          "title": "Monthly Dev Report: GRAND FINALE",
+          "url": "https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a",
+          "minutes": 2
+        },
+        {
+          "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+          "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+          "minutes": 6
+        },
+        {
+          "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
+          "url": "https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf",
+          "minutes": 4
+        },
+        {
+          "title": "im glad ai hasnt taken my job",
+          "url": "https://dev.to/kaleman15/im-glad-ai-hasnt-taken-my-job-1g2k",
           "minutes": 5
         },
         {
-          "title": "Modern C# Development: Union Types Are Here!",
-          "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e",
-          "minutes": 6
-        },
-        {
-          "title": "My AI Agent Didn't Fall for the Prompt Injection. My Approval Screen Did.",
-          "url": "https://dev.to/steve-o/my-ai-agent-didnt-fall-for-the-prompt-injection-my-approval-screen-did-3kcc",
-          "minutes": 7
-        },
-        {
-          "title": "They Say Half the Work of Reporting Is Writing SQL? Then This Is the Productivity Tool",
-          "url": "https://dev.to/esproc_spl/they-say-half-the-work-of-reporting-is-writing-sql-then-this-is-the-productivity-tool-3898",
-          "minutes": 3
-        },
-        {
-          "title": "How we rebuilt Last Signal, one press of E at a time",
-          "url": "https://dev.to/inushathathsara/how-we-rebuilt-last-signal-one-press-of-e-at-a-time-1d0g",
-          "minutes": 6
+          "title": "A log the logged process can edit is just a suggestion",
+          "url": "https://dev.to/galagent/a-log-the-logged-process-can-edit-is-just-a-suggestion-4nol",
+          "minutes": 4
         }
       ]
     }

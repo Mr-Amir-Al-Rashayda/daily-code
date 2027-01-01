@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2026/12/2026-12-31.md)
+[Open today's full issue →](digests/2027/01/2027-01-01.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [Medical-Test-Management-System](https://github.com/Mr-Amir-Al-Rashayda/Medical-Test-Management-System)
+### [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver)
 
 Explore the source and documentation for this project.
 
-**Stack:** Python · **Stars:** 0
+**Stack:** Assembly · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [P2](https://github.com/Mr-Amir-Al-Rashayda/P2). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — 883 points · [334 comments](https://news.ycombinator.com/item?id=51130170)
-- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — 25 points · [10 comments](https://news.ycombinator.com/item?id=51133672)
-- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) — 22 points · [8 comments](https://news.ycombinator.com/item?id=51132881)
-- [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) — 104 points · [19 comments](https://news.ycombinator.com/item?id=51131787)
-- [JD.com to train 100k engineers to run robots remotely](https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/) — 22 points · [18 comments](https://news.ycombinator.com/item?id=51119503)
+- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) — 352 points · [72 comments](https://news.ycombinator.com/item?id=51146184)
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) — 828 points · [203 comments](https://news.ycombinator.com/item?id=51143884)
+- [Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) — 26 points · [2 comments](https://news.ycombinator.com/item?id=51147543)
+- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) — 842 points · [186 comments](https://news.ycombinator.com/item?id=51137492)
+- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) — 232 points · [154 comments](https://news.ycombinator.com/item?id=51145835)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Maybe it's time to stop reading the code?](https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723) · 5 min read
-- [Modern C# Development: Union Types Are Here!](https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e) · 6 min read
-- [My AI Agent Didn't Fall for the Prompt Injection. My Approval Screen Did.](https://dev.to/steve-o/my-ai-agent-didnt-fall-for-the-prompt-injection-my-approval-screen-did-3kcc) · 7 min read
-- [They Say Half the Work of Reporting Is Writing SQL? Then This Is the Productivity Tool](https://dev.to/esproc_spl/they-say-half-the-work-of-reporting-is-writing-sql-then-this-is-the-productivity-tool-3898) · 3 min read
-- [How we rebuilt Last Signal, one press of E at a time](https://dev.to/inushathathsara/how-we-rebuilt-last-signal-one-press-of-e-at-a-time-1d0g) · 6 min read
+- [Monthly Dev Report: GRAND FINALE](https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a) · 2 min read
+- [Ink &amp; Diff: Your AI Moved the Code. Your Map Didn't.](https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f) · 6 min read
+- [Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally](https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf) · 4 min read
+- [im glad ai hasnt taken my job](https://dev.to/kaleman15/im-glad-ai-hasnt-taken-my-job-1g2k) · 5 min read
+- [A log the logged process can edit is just a suggestion](https://dev.to/galagent/a-log-the-logged-process-can-edit-is-just-a-suggestion-4nol) · 4 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2026-12-31 15:16 UTC |
-| hacker_news | live | 2026-12-31 15:16 UTC |
-| dev | live | 2026-12-31 15:16 UTC |
+| github | live | 2027-01-01 15:49 UTC |
+| hacker_news | live | 2027-01-01 15:49 UTC |
+| dev | live | 2027-01-01 15:49 UTC |
 
 ## How it works
 
