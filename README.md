@@ -3,7 +3,7 @@
 <p align="center"><strong>A living developer journal. Public APIs in, useful daily signals out.</strong></p>
 <p align="center"><a href="digests/README.md">Daily issues</a> · <a href="updates/README.md">Implemented changes</a> · <a href="plans/README.md">Historical proposals</a> · <a href="data/latest.json">Open data</a> · <a href="https://github.com/Mr-Amir-Al-Rashayda">My GitHub</a></p>
 
-[Open today's full issue →](digests/2027/01/2027-01-01.md)
+[Open today's full issue →](digests/2027/01/2027-01-02.md)
 
 ## Historical planning recommendation
 
@@ -51,35 +51,35 @@ Turn one foundational networking stub into a working, verifiable transport primi
 
 ## Project spotlight
 
-### [MIPS-Assembly-Project-Linear-Equations-Solver](https://github.com/Mr-Amir-Al-Rashayda/MIPS-Assembly-Project-Linear-Equations-Solver)
+### [NoteSpace](https://github.com/Mr-Amir-Al-Rashayda/NoteSpace)
 
-Explore the source and documentation for this project.
+Android notes app with user-scoped SQLite storage, search, tags, favorites and email sharing. Java, AndroidX and Material 3.
 
-**Stack:** Assembly · **Stars:** 0
+**Stack:** Java · **Stars:** 0
 
 ## One small portfolio improvement
 
-Add a one-line description to [P2](https://github.com/Mr-Amir-Al-Rashayda/P2). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
+Add a one-line description to [Palestinian-District-Data-Management](https://github.com/Mr-Amir-Al-Rashayda/Palestinian-District-Data-Management). Explain the problem it solves and its main technology. This is a suggestion; no changes were made to that project.
 
 ## Around the developer community
 
 Top Hacker News stories at collection time. Community links, not endorsements.
 
-- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) — 352 points · [72 comments](https://news.ycombinator.com/item?id=51146184)
-- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) — 828 points · [203 comments](https://news.ycombinator.com/item?id=51143884)
-- [Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) — 26 points · [2 comments](https://news.ycombinator.com/item?id=51147543)
-- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) — 842 points · [186 comments](https://news.ycombinator.com/item?id=51137492)
-- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) — 232 points · [154 comments](https://news.ycombinator.com/item?id=51145835)
+- [CoMaps release 2026.12.27 – Indoor maps](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/) — 63 points · [13 comments](https://news.ycombinator.com/item?id=51159838)
+- [3D cutaway of the USS Enterprise (NCC-1701-D)](https://42-decks.vercel.app/) — 97 points · [33 comments](https://news.ycombinator.com/item?id=51159201)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) — 683 points · [123 comments](https://news.ycombinator.com/item?id=51155532)
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) — 493 points · [182 comments](https://news.ycombinator.com/item?id=51156787)
+- [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8) — 159 points · [48 comments](https://news.ycombinator.com/item?id=51157653)
 
 ## Read & learn
 
 Popular programming articles on DEV. Original articles stay with their authors.
 
-- [Monthly Dev Report: GRAND FINALE](https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a) · 2 min read
-- [Ink &amp; Diff: Your AI Moved the Code. Your Map Didn't.](https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f) · 6 min read
 - [Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally](https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf) · 4 min read
-- [im glad ai hasnt taken my job](https://dev.to/kaleman15/im-glad-ai-hasnt-taken-my-job-1g2k) · 5 min read
-- [A log the logged process can edit is just a suggestion](https://dev.to/galagent/a-log-the-logged-process-can-edit-is-just-a-suggestion-4nol) · 4 min read
+- [Stop Treating Developers Like Prompt-Typing Machines](https://dev.to/united-nations/stop-treating-developers-like-prompt-typing-machines-4fjb) · 2 min read
+- [React useInsertionEffect: The Hook Only CSS-in-JS Authors Should Reach For](https://dev.to/jsmanifest/react-useinsertioneffect-the-hook-only-css-in-js-authors-should-reach-for-4li5) · 10 min read
+- [Raku 2026 Review](https://dev.to/lizmat/raku-2026-review-1fim) · 11 min read
+- [How Transformers Actually Read a Sentence](https://dev.to/tomerbendavid/how-transformers-actually-read-a-sentence-21jn) · 6 min read
 
 ## My public project mix
 
@@ -89,9 +89,9 @@ Popular programming articles on DEV. Original articles stay with their authors.
 
 | Source | Status | Last successful fetch (UTC) |
 | :-- | :-- | :-- |
-| github | live | 2027-01-01 15:49 UTC |
-| hacker_news | live | 2027-01-01 15:49 UTC |
-| dev | live | 2027-01-01 15:49 UTC |
+| github | live | 2027-01-02 14:27 UTC |
+| hacker_news | live | 2027-01-02 14:27 UTC |
+| dev | live | 2027-01-02 14:27 UTC |
 
 ## How it works
 
